@@ -4,6 +4,7 @@
 
 Classic backtracking problem includes [Eight Queen Puzzle](https://en.wikipedia.org/wiki/Eight_queens_puzzle) problem, where try to place eight queens on a chess board and no more than two queens share the same row, column and diagonal.
 
+The best thing about backtracking is that there is a template to solve most of the questions, see below:
 ```C++
 int foo(int n){
     vector<int> res;
@@ -19,6 +20,18 @@ void helper(int n, int cnt, vector<int> &res)
     }
 for(int j = 0; j < n; j++)
 {
+    ......
     helper(n - 1, j, res);
+    ......
 }
 ```
+
+Several typical questions are encourtered:
+1. find all sequences that match the certain criteria, for this kind of question, 
+
+* modify the target value in each recursion, instead of keep both fixed target and temp target in the function signature.
+* before the recursion, change the temp cache, but remember to change the temp cache back after the recursion. 
+
+typical question:
+leetcode #39 [combination sum](https://leetcode.com/problems/combination-sum/description/)
+
