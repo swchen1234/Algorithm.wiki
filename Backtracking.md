@@ -4,7 +4,7 @@
 
 Classic backtracking problem includes [Eight Queen Puzzle](https://en.wikipedia.org/wiki/Eight_queens_puzzle) problem, where try to place eight queens on a chess board and no more than two queens share the same row, column and diagonal.
 
-``C++
+```C++
 int foo(int n){
 vector<int> res;
 int cnt = 0;
@@ -21,4 +21,4 @@ for(int j = 0; j < n; j++)
 {
 helper(n - 1, j, res);
 }
-``
+```
