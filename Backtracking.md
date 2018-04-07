@@ -6,19 +6,19 @@ Classic backtracking problem includes [Eight Queen Puzzle](https://en.wikipedia.
 
 ```C++
 int foo(int n){
-vector<int> res;
-int cnt = 0;
-helper(n, cnt, res);
-return cnt;
+    vector<int> res;
+    int cnt = 0;
+    helper(n, cnt, res);
+    return cnt;
 }
 void helper(int n, int cnt, vector<int> &res)
 {
-if(n == 0){
-res.push_back(cnt);
-return;
-}
+    if(n == 0){
+        res.push_back(cnt);
+        return;
+    }
 for(int j = 0; j < n; j++)
 {
-helper(n - 1, j, res);
+    helper(n - 1, j, res);
 }
 ```
