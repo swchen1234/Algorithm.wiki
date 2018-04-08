@@ -4,34 +4,80 @@
 
 Classic backtracking problem includes [Eight Queen Puzzle](https://en.wikipedia.org/wiki/Eight_queens_puzzle) problem, where try to place eight queens on a chess board and no more than two queens share the same row, column and diagonal.
 
-The best thing about backtracking is that there is a template to solve most of the questions, see below:
-```C++
-int foo(int n){
-    vector<int> res;
-    int cnt = 0;
-    helper(n, cnt, res);
-    return cnt;
-}
-void helper(int n, int cnt, vector<int> &res)
-{
-    if(n == 0){
-        res.push_back(cnt);
-        return;
-    }
-for(int j = 0; j < n; j++)
-{
-    ......
-    helper(n - 1, j, res);
-    ......
-}
-```
+The best thing about backtracking is that there is a template to solve most of the questions:
+
+
+***
 
 Several typical questions are encourtered:
-1. find all sequences that match the certain criteria, for this kind of question, 
+1. find all sequences that match the certain criteria. The certain criteria can be:
 
-* modify the target value in each recursion, instead of keep both fixed target and temp target in the function signature.
-* before the recursion, change the temp cache, but remember to change the temp cache back after the recursion. 
+* sum value( [combination sum](https://leetcode.com/problems/combination-sum/description/))
+
+* the total length of subsequence([Combinations](https://leetcode.com/problems/combinations/description/))
+```C++
+int foo(target){
+    vector<int> temp;
+    vector<vector<int> > res;
+    helper(candidates, 0, target, temp, res);
+    return res;
+}
+void helper(const vector<int> &candidates, int startIdx, int target
+           vector<int> &temp, vector<vector<int> > &res)
+{
+    if(target == 0){
+      res.push_back(temp);
+      return;
+    }
+    res.push_back(temp);
+    for(int i = 0; i < candidates.size(); i++)
+    {
+        ......
+        temp.push_back(candidates[i]);
+        helper(candidates, i+ 1, target - candidates[i], temp, res);
+        temp.pop_back();
+    }
+}
+```
+The key thing to remember is:
+
+1. * modify the target value in each recursion, instead of keep both fixed target and temp target in the function signature.
+2. * before the recursion, change the temp cache, but remember to change the temp cache back after the recursion. 
 
 typical question:
 leetcode #39 [combination sum](https://leetcode.com/problems/combination-sum/description/)
 
+leetcode #77 [Combinations](https://leetcode.com/problems/combinations/description/)
+
+leetcode #78 [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/description/)
+***
+
+2. find all possible sequence, which means any search along the path is a valid result and need to be added to the final result. Typical question is find all subset. Here there is no target, so each search along the path is added to the result.
+
+```C++
+int foo(){
+    vector<int> temp;
+    vector<vector<int> > res;
+    helper(candidates, 0, temp, res);
+    return res;
+}
+void helper(const vector<int> &candidates, int startIdx, 
+           vector<int> &temp, vector<vector<int> > &res)
+{
+    res.push_back(temp);
+    for(int j = 0; j < n; j++)
+    {
+        ......
+        temp.push_back(candidates[i]);
+        helper(n - 1, j, res);
+        temp.pop_back();
+    }
+}
+```
+
+typical question:
+leetcode #78 [subset](https://leetcode.com/problems/subsets/description/)
+
+***
+
+3. Special case: candidates contain duplicate value. In this situation, only need to sort the candidates first and no need to recurse the duplicates except the first appearance. This is because the function skip the first appearance and contain the second (foo(candidates, firstAppearIdx + 1, temp, res), where temp doesn't contain the fist appearance) will be included in the function contains the first appearance and skip the second element(foo(candidates, firstAppearIdx + 1, temp, res), where temp contains the first appearance). If in the second level, the second element is not added to the temp, then it will be the same as the first case. 
