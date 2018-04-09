@@ -41,8 +41,9 @@ void helper(const vector<int> &candidates, int startIdx, int target
 ```
 The key thing to remember is:
 
-1. * modify the target value in each recursion, instead of keep both fixed target and temp target in the function signature.
-2. * before the recursion, change the temp cache, but remember to change the temp cache back after the recursion. 
+* modify the target value in each recursion, instead of keep both fixed target and temp target in the function signature.
+* before the recursion, change the temp cache, but remember to change the temp cache back after the recursion. 
+* in a sorted candidates situation, if current candidate already exceed the target, stop the for loop immediately, since all later candidates also exceed the target.This will save a lot of time computation.
 
 typical question:
 leetcode #39 [combination sum](https://leetcode.com/problems/combination-sum/description/)
@@ -81,3 +82,7 @@ leetcode #78 [subset](https://leetcode.com/problems/subsets/description/)
 ***
 
 3. Special case: candidates contain duplicate value. In this situation, only need to sort the candidates first and no need to recurse the duplicates except the first appearance. This is because the function skip the first appearance and contain the second (foo(candidates, firstAppearIdx + 1, temp, res), where temp doesn't contain the fist appearance) will be included in the function contains the first appearance and skip the second element(foo(candidates, firstAppearIdx + 1, temp, res), where temp contains the first appearance). If in the second level, the second element is not added to the temp, then it will be the same as the first case. 
+
+typical Question:
+
+leetcode #40 [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/description/)
