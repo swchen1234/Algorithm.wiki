@@ -15,6 +15,8 @@ Several typical questions are encourtered:
 * sum value( [combination sum](https://leetcode.com/problems/combination-sum/description/))
 
 * the total length of subsequence([Combinations](https://leetcode.com/problems/combinations/description/))
+
+* match certain sequence
 ```C++
 int foo(target){
     vector<int> temp;
@@ -53,6 +55,8 @@ leetcode #77 [Combinations](https://leetcode.com/problems/combinations/descripti
 leetcode #78 [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/description/)
 
 leetcode# 131 [Palindrome Partition](https://leetcode.com/problems/palindrome-partitioning/description/)
+
+leetcode# 79  [word search](https://leetcode.com/problems/word-search/description/)
 ***
 
 2. find all possible sequence, which means any search along the path is a valid result and need to be added to the final result. Typical question is find all subset. Here there is no target, so each search along the path is added to the result.
