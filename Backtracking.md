@@ -57,6 +57,8 @@ leetcode #78 [Letter Combinations of a Phone Number](https://leetcode.com/proble
 leetcode# 131 [Palindrome Partition](https://leetcode.com/problems/palindrome-partitioning/description/)
 
 leetcode# 79  [word search](https://leetcode.com/problems/word-search/description/)
+leetcode# 93 [Restore IP Address](https://leetcode.com/problems/restore-ip-addresses/description/)
+leetcod# 51 [N Queens](https://leetcode.com/problems/n-queens/description/)
 ***
 
 2. find all possible sequence, which means any search along the path is a valid result and need to be added to the final result. Typical question is find all subset. Here there is no target, so each search along the path is added to the result.
