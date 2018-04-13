@@ -95,3 +95,23 @@ typical Question:
 
 leetcode #40 [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/description/)
 leetcode #47 [Permutations II](https://leetcode.com/problems/permutations-ii/description/)
+
+4. Count the number of possible solutions.
+Except the function api is changed to the following, everything else is the same.
+```C++
+    int helper(int n, int idx, vector<int> &temp)
+    {
+        if(i == n)
+            return 1;
+        int sum = 0;
+        for(int i = idx; i < n; i++){
+            if(...){
+              // change temp
+              sum += helper(n, idx+1, temp)
+             // change temp back
+            }
+         }
+         return sum;
+    }
+```
+leetcode 52 [N-Queens II](https://leetcode.com/problems/n-queens-ii/description/)
