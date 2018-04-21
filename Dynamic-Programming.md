@@ -1,8 +1,8 @@
-#Like recursion, the key point is to figure out the sub problem and cache the result during recursion.
+# Like recursion, the key point is to figure out the sub problem and cache the result during recursion.
 
 ## 1. finding optimal set / counting ways on an array. The sub problem is typically solved by setting dp[i] = the answer ends/starts at index i, dp[i] = functionn(dp[i-1], ..). 
 
-## * Notice that dp[i], dp[i-1] can always been set to one variable, so that the memory is reduced from O(n) to O(1).
+* Notice that dp[* i], dp[i-1] can always been set to one variable, so that the memory is reduced from O(n) to O(1).
 
 [House Robber](https://leetcode.com/problems/house-robber/description/)
 dp[i] = max(dp[i-1], dp[i-2] + nums[i]);
