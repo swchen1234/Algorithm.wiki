@@ -9,6 +9,8 @@
        缺点： will also calculate unnecessary sub-problems.
 
 _       *** Notice that dp[* i], dp[i-1] can always been set to one variable, so that the memory is reduced from O(n) to O(1).***_
+
+
 2. the optimal solution is a combination of optimal solution of sub-problems.
 
 ### 1. finding optimal set / counting ways on an array. The sub problem is typically solved by setting dp[i] = the answer ends/starts at index i, dp[i] = functionn(dp[i-1], ..). 
