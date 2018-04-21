@@ -7,6 +7,7 @@
     2) bottom up(keep expanding the array)
 
        缺点： will also calculate unnecessary sub-problems.
+
 _       *** Notice that dp[* i], dp[i-1] can always been set to one variable, so that the memory is reduced from O(n) to O(1).***_
 2. the optimal solution is a combination of optimal solution of sub-problems.
 
