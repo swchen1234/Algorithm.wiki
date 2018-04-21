@@ -1,23 +1,34 @@
-### Like recursion, the key point is to figure out the sub problem and cache the result during recursion.Typically, two prerequisites can help us identify an dp problem:
-1. overlapping sub-problems.
-* This can be solved by recursion, but in dp, it is always solved through either of the two following
+# To solve a DP problem, usually there are four steps:
+## 1. Identify a DP Problem
+
+Like recursion, the key point is to figure out the sub problem and cache the result during recursion.Typically, two prerequisites can help us identify an dp problem:
+1) overlapping sub-problems.
+
+2) the optimal solution is a combination of optimal solution of sub-problems.
+
+## 2. Decide a state expression with least parameters
+
+DP problems are all about state and their transition. This is the most basic step which must be done very carefully because the state transition depends on the choice of state definition you make. 
+
+State A state can be defined as the set of parameters that can uniquely identify a certain position or standing in the given problem. This set of parameters should be as small as possible to reduce state space. For example, for an array problem, it can be the optimal value of items from range 0 to index.
+
+## 3. Formulate state relationship    
+
+This part is usually the hardest part. We try to build the connect between a smaller sub problem and the larger sub problem. Typically, it is in the form of state(i) = func(state(i-1) + nums[i]).
+
+## 4. Do tabulation (or add memoization)
+
+Once we set up the above recursion problem, we can relatively easy to finally solve the problem from either of the following two approaches:
     1) top down(Memorization)
 
-       缺点： overhead of function calls
-    2) bottom up(keep expanding the array)
+    2) bottom up(Tabulation)
 
-       缺点： will also calculate unnecessary sub-problems.
+_Notice that in tabulation dp[* i], dp[i-1] can always been set to one variable, so that the memory is reduced from O(n) to O(1)._
 
-_       *** Notice that dp[* i], dp[i-1] can always been set to one variable, so that the memory is reduced from O(n) to O(1).***_
-![comparison](algorithm/Tabulation-vs-Memoization-1.png)
-(https://github.com/swchen1234/algorithm/blob/master/Tabulation-vs-Memoization-1.png)(Tabulation vs Memorization)
+![comparison](https://github.com/swchen1234/algorithm/blob/master/Tabulation-vs-Memoization-1.png)
 
 
-2. the optimal solution is a combination of optimal solution of sub-problems.
-
-### 1. finding optimal set / counting ways on an array. The sub problem is typically solved by setting dp[i] = the answer ends/starts at index i, dp[i] = functionn(dp[i-1], ..). 
-
-
+### **Classical Tabulation problems**: It happens a lot in the one dimension array problems. The sub problem is typically solved by setting dp[i] = the answer ends/starts at index i, dp[i] = functionn(dp[i-1], ..). 
 
 [House Robber](https://leetcode.com/problems/house-robber/description/)
 dp[i] = max(dp[i-1], dp[i-2] + nums[i]);
