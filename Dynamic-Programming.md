@@ -1,6 +1,8 @@
 # To solve a DP problem, usually there are four steps:
 ## 1. Identify a DP Problem
 
+Typically, all the problems that require to maximize or minimize certain quantity or counting problems that say to count the arrangements under certain condition or certain probability problems can be solved by using Dynamic Programming.
+
 Like recursion, the key point is to figure out the sub problem and cache the result during recursion.Typically, two prerequisites can help us identify an dp problem:
 1) overlapping sub-problems.
 
@@ -19,16 +21,18 @@ This part is usually the hardest part. We try to build the connect between a sma
 ## 4. Do tabulation (or add memoization)
 
 Once we set up the above recursion problem, we can relatively easy to finally solve the problem from either of the following two approaches:
-    1) top down(Memorization)
 
-    2) bottom up(Tabulation)
+    1) bottom up(Tabulation)
 
 _Notice that in tabulation dp[* i], dp[i-1] can always been set to one variable, so that the memory is reduced from O(n) to O(1)._
+
+    2) top down(Memorization)
+
 
 ![comparison](https://github.com/swchen1234/algorithm/blob/master/Tabulation-vs-Memoization-1.png)
 
 
-### **Classical Tabulation problems**: It happens a lot in the one dimension array problems. The sub problem is typically solved by setting dp[i] = the answer ends/starts at index i, dp[i] = functionn(dp[i-1], ..). 
+**Classical Tabulation problems**: It happens a lot in the one dimension array problems. The sub problem is typically solved by setting dp[i] = the answer ends/starts at index i, dp[i] = functionn(dp[i-1], ..). 
 
 [House Robber](https://leetcode.com/problems/house-robber/description/)
 dp[i] = max(dp[i-1], dp[i-2] + nums[i]);
