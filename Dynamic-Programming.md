@@ -54,3 +54,9 @@ dp[i] = cost[i] + min(dp[i-1], dp[i-2])
 
 [Longest Increasing Sequence](https://leetcode.com/problems/longest-increasing-subsequence/description/)
 (This problem has a O(NlogN) solution using binary search compared with the O(N^2) using DP)
+
+** inputs questions are two strings, the subproblem can reduced to s1[:i], s2[:j], hence it turns into a 2-dim dp matrix. 
+
+[Longest Common Sequence](https://www.geeksforgeeks.org/longest-common-subsequence/)
+
+[Edit Distance](https://leetcode.com/problems/edit-distance/description/)
