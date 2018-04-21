@@ -60,3 +60,4 @@ dp[i] = cost[i] + min(dp[i-1], dp[i-2])
 [Longest Common Sequence](https://www.geeksforgeeks.org/longest-common-subsequence/)
 
 [Edit Distance](https://leetcode.com/problems/edit-distance/description/)
+(The memory usage can be further reduce down to O(min(m, n)) using tabulation approach)
