@@ -51,3 +51,6 @@ dp[i] = cost[i] + min(dp[i-1], dp[i-2])
 
 [Arithmetic Series](https://leetcode.com/problems/arithmetic-slices/description/)
 (if(difference with the previous == diff between prev and prev prev) dp[i] = dp[i-1] + 1)
+
+[Longest Increasing Sequence](https://leetcode.com/problems/longest-increasing-subsequence/description/)
+(This problem has a O(NlogN) solution using binary search compared with the O(N^2) using DP)
