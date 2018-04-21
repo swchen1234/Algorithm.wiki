@@ -1,6 +1,8 @@
-Like recursion, the key point is to figure out the sub problem and cache the result during recursion.
+#Like recursion, the key point is to figure out the sub problem and cache the result during recursion.
 
-1. Simple Recursion on a list, which can be simply adding a cache parameter in the function. The only different with recursion is checking if the queried element has already been cached, and put the result in the cache after each calculation.
+## 1. finding optimal set / counting ways on an array. The sub problem is typically solved by setting dp[i] = the answer ends/starts at index i, dp[i] = functionn(dp[i-1], ..). 
+
+## * Notice that dp[i], dp[i-1] can always been set to one variable, so that the memory is reduced from O(n) to O(1).
 
 [House Robber](https://leetcode.com/problems/house-robber/description/)
 dp[i] = max(dp[i-1], dp[i-2] + nums[i]);
@@ -16,3 +18,6 @@ dp[i] = cost[i] + min(dp[i-1], dp[i-2])
 
 [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/description/)
 (Basically, it equals to Fibonacci, where dp[i] = dp[i-1] + dp[i-2])
+
+[Arithmetic Series](https://leetcode.com/problems/arithmetic-slices/description/)
+(if(difference with the previous == diff between prev and prev prev) dp[i] = dp[i-1] + 1)
