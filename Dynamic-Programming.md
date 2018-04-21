@@ -10,7 +10,7 @@
 
 _       *** Notice that dp[* i], dp[i-1] can always been set to one variable, so that the memory is reduced from O(n) to O(1).***_
 
-[https://github.com/swchen1234/algorithm/blob/master/Tabulation-vs-Memoization-1.png](Tabulation vs Memorization)
+(https://github.com/swchen1234/algorithm/blob/master/Tabulation-vs-Memoization-1.png)(Tabulation vs Memorization)
 
 
 2. the optimal solution is a combination of optimal solution of sub-problems.
