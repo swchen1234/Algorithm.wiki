@@ -58,6 +58,9 @@ dp[i] = cost[i] + min(dp[i-1], dp[i-2])
 [Coin Change](https://leetcode.com/problems/coin-change/description/)
 (This textbook classic can also be solved by backtracking, but will be much more faster using tabulation.)
 
+[Matrix Multiplication](https://practice.geeksforgeeks.org/problems/matrix-chain-multiplication/0)
+(It is super painful for me to get the answer right, possibly because of the math issue:))
+
 ** inputs questions are two strings, the subproblem can reduced to s1[:i], s2[:j], hence it turns into a 2-dim dp matrix. 
 
 [Longest Common Sequence](https://www.geeksforgeeks.org/longest-common-subsequence/)
