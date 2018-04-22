@@ -61,3 +61,6 @@ dp[i] = cost[i] + min(dp[i-1], dp[i-2])
 
 [Edit Distance](https://leetcode.com/problems/edit-distance/description/)
 (The memory usage can be further reduce down to O(min(m, n)) using tabulation approach)
+
+[Min Path Sum](https://leetcode.com/problems/minimum-path-sum/description/)
+(This is very similar to Edit Distance question, which works on a 2dim matrix and the memory can be further reduced to O(n)).
