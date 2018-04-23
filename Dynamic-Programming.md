@@ -71,7 +71,7 @@ dp[i] = cost[i] + min(dp[i-1], dp[i-2])
 [Min Path Sum](https://leetcode.com/problems/minimum-path-sum/description/)
 (This is very similar to Edit Distance question, which works on a 2dim matrix and the memory can be further reduced to O(n)).
 
-3. Each element is a multi-dim array. In this case, always think about sorting element first and try to find ways to skip iterate all previous/later elements by utilizing the special feature of the problem. 
+3. Each element is a multi-dim array. In this case, always think about sorting element first and try to find ways to skip iterate all previous/later elements by utilizing the special feature of the problem. One textbook example is the stacking box problem. 
 
 For example: 
 
