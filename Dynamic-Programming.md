@@ -32,7 +32,7 @@ _Notice that in tabulation dp[* i], dp[i-1] can always been set to one variable,
 ![comparison](https://github.com/swchen1234/algorithm/blob/master/Tabulation-vs-Memoization-1.png)
 
 
-**Classical Tabulation problems**: It happens a lot in the one dimension array problems. The sub problem is typically solved by setting dp[i] = the answer ends/starts at index i, dp[i] = functionn(dp[i-1], ..). 
+1. One dimension array problems: always think about tabulation first. The sub problem is typically solved by setting dp[i] = the answer ends/starts at index i, dp[i] = functionn(dp[i-1], ..). 
 
 [House Robber](https://leetcode.com/problems/house-robber/description/)
 dp[i] = max(dp[i-1], dp[i-2] + nums[i]);
@@ -61,7 +61,7 @@ dp[i] = cost[i] + min(dp[i-1], dp[i-2])
 [Matrix Multiplication](https://practice.geeksforgeeks.org/problems/matrix-chain-multiplication/0)
 (It is super painful for me to get the answer right, possibly because of the math issue:))
 
-** inputs questions are two strings, the subproblem can reduced to s1[:i], s2[:j], hence it turns into a 2-dim dp matrix. 
+2. inputs questions are two strings, the subproblem can reduced to s1[:i], s2[:j], hence it turns into a 2-dim dp matrix. 
 
 [Longest Common Sequence](https://www.geeksforgeeks.org/longest-common-subsequence/)
 
@@ -70,3 +70,10 @@ dp[i] = cost[i] + min(dp[i-1], dp[i-2])
 
 [Min Path Sum](https://leetcode.com/problems/minimum-path-sum/description/)
 (This is very similar to Edit Distance question, which works on a 2dim matrix and the memory can be further reduced to O(n)).
+
+3. Each element is a multi-dim array. In this case, always think about sorting element first and try to find ways to skip iterate all previous/later elements by utilizing the special feature of the problem. 
+
+For example: 
+
+[Maximum Length of Pair Chain](https://leetcode.com/problems/maximum-length-of-pair-chain/description/)
+(Can be further reduce to O(n) using greedy + dp, with sorting at the begining)
