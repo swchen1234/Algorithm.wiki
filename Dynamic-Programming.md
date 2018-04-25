@@ -77,7 +77,10 @@ dp[i] = cost[i] + min(dp[i-1], dp[i-2])
 (This is very similar to Edit Distance question, which works on a 2dim matrix and the memory can be further reduced to O(n)).
 
 [Min ASCII Distance](https://leetcode.com/problems/minimum-ascii-delete-sum-for-two-strings/description/)
+(This is very similar to Edit Distance, except that the only operation here is delete)
 
+[Predict the Winner](https://leetcode.com/problems/predict-the-winner/description/)
+(This is very straightforward. The key point here is create a situation involving two parties.)
 ***
 
 3. Each element is a multi-dim array. In this case, always think about sorting element first and try to find ways to skip iterate all previous/later elements by utilizing the special feature of the problem. One textbook example is the stacking box problem. 
