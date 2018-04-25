@@ -64,6 +64,8 @@ dp[i] = cost[i] + min(dp[i-1], dp[i-2])
 [Matrix Multiplication](https://practice.geeksforgeeks.org/problems/matrix-chain-multiplication/0)
 (It is super painful for me to get the answer right, possibly because of the math issue:))
 
+***
+
 2. inputs questions are two strings, the subproblem can reduced to s1[:i], s2[:j], hence it turns into a 2-dim dp matrix. 
 
 [Longest Common Sequence](https://www.geeksforgeeks.org/longest-common-subsequence/)
@@ -76,9 +78,18 @@ dp[i] = cost[i] + min(dp[i-1], dp[i-2])
 
 [Min ASCII Distance](https://leetcode.com/problems/minimum-ascii-delete-sum-for-two-strings/description/)
 
+***
+
 3. Each element is a multi-dim array. In this case, always think about sorting element first and try to find ways to skip iterate all previous/later elements by utilizing the special feature of the problem. One textbook example is the stacking box problem. 
 
 For example: 
 
 [Maximum Length of Pair Chain](https://leetcode.com/problems/maximum-length-of-pair-chain/description/)
 (Can be further reduce to O(n) using greedy + dp, with sorting at the begining)
+
+
+***
+
+4. States status is a change length list, if using dp[i][j][k][]... then it will be a high-dim problem. In this case, it is better to convert the list to a integer.
+
+[Shopping Offers](https://leetcode.com/problems/shopping-offers/description/)
