@@ -46,6 +46,9 @@ dp[i] = cost[i] + min(dp[i-1], dp[i-2])
 [Best Time to Buy Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/description/)
 (it equals to dp[i] = max(dp[i-1], prices[i] - minPrice), where dp[i] contains the max profit up to date i)
 
+[Best Time to Buy Sell Stock with Fee](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/description/)
+(The key here is to separate into two arrays, keeping track of max profit holding at time t and not holding time at t)
+
 [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/description/)
 (Basically, it equals to Fibonacci, where dp[i] = dp[i-1] + dp[i-2])
 
