@@ -32,7 +32,7 @@ _Notice that in tabulation dp[* i], dp[i-1] can always been set to one variable,
 ![comparison](https://github.com/swchen1234/algorithm/blob/master/Tabulation-vs-Memoization-1.png)
 
 
-1. One dimension array problems: always think about tabulation first. The sub problem is typically solved by setting dp[i] = the answer ends/starts at index i, dp[i] = functionn(dp[i-1], ..). 
+### 1. One dimension array problems: always think about tabulation first. The sub problem is typically solved by setting dp[i] = the answer ends/starts at index i, dp[i] = functionn(dp[i-1], ..). 
 
 [House Robber](https://leetcode.com/problems/house-robber/description/)
 dp[i] = max(dp[i-1], dp[i-2] + nums[i]);
@@ -67,9 +67,11 @@ dp[i] = cost[i] + min(dp[i-1], dp[i-2])
 [Matrix Multiplication](https://practice.geeksforgeeks.org/problems/matrix-chain-multiplication/0)
 (It is super painful for me to get the answer right, possibly because of the math issue:))
 
+[Target Sum](https://leetcode.com/problems/target-sum/description/)
+(Another textbook classic)
 ***
 
-2. inputs questions are two strings, the subproblem can reduced to s1[:i], s2[:j], hence it turns into a 2-dim dp matrix. 
+### 2. inputs questions are two strings, the subproblem can reduced to s1[:i], s2[:j], hence it turns into a 2-dim dp matrix. 
 
 [Longest Common Sequence](https://www.geeksforgeeks.org/longest-common-subsequence/)
 
@@ -86,7 +88,7 @@ dp[i] = cost[i] + min(dp[i-1], dp[i-2])
 (This is very straightforward. The key point here is create a situation involving two parties.)
 ***
 
-3. Each element is a multi-dim array. In this case, always think about sorting element first and try to find ways to skip iterate all previous/later elements by utilizing the special feature of the problem. One textbook example is the stacking box problem. 
+### 3. Each element is a multi-dim array. In this case, always think about sorting element first and try to find ways to skip iterate all previous/later elements by utilizing the special feature of the problem. One textbook example is the stacking box problem. 
 
 For example: 
 
@@ -96,11 +98,11 @@ For example:
 
 ***
 
-4. States status is a change length list, if using dp[i][j][k][]... then it will be a high-dim problem. In this case, it is better to convert the list to a integer.
+### 4. States status is a change length list, if using dp[i][j][k][]... then it will be a high-dim problem. In this case, it is better to convert the list to a integer.
 
 [Shopping Offers](https://leetcode.com/problems/shopping-offers/description/)
 
-**** 5. Problem involves include or not in an array. The solution here is separate out into two arrays/variables, each keeps track of hold or not. 
+### 5. Problem involves include or not in an array. The solution here is separate out into two arrays/variables, each keeps track of hold or not. 
 
 [Delete And Earn](https://leetcode.com/problems/delete-and-earn/description/)
 
