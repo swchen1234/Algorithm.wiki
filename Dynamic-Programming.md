@@ -61,6 +61,9 @@ dp[i] = cost[i] + min(dp[i-1], dp[i-2])
 [Coin Change](https://leetcode.com/problems/coin-change/description/)
 (This textbook classic can also be solved by backtracking, but will be much more faster using tabulation.)
 
+[Coin Change 2](https://leetcode.com/problems/coin-change-2/description/)
+(This counts the number of ways to make up the given amount. dp[m][n] = dp[m][n-1] + dp[m-S[n]][n-1])
+
 [Matrix Multiplication](https://practice.geeksforgeeks.org/problems/matrix-chain-multiplication/0)
 (It is super painful for me to get the answer right, possibly because of the math issue:))
 
