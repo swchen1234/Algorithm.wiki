@@ -70,6 +70,10 @@ dp[i] = cost[i] + min(dp[i-1], dp[i-2])
 [Target Sum](https://leetcode.com/problems/target-sum/description/)
 (Another textbook classic)
 ***
+### 2. 2-dim Maze problem. usually can be decomposed into dp[i][j] = max(func(dp[i -1][j]), func(dp[i][j - 1])), and reduce the 2d dp to 1D dp memory.
+
+[Unique Paths](https://leetcode.com/problems/unique-paths/description/)
+(The most classic maze problem)
 
 ### 2. inputs questions are two strings, the subproblem can reduced to s1[:i], s2[:j], hence it turns into a 2-dim dp matrix. 
 
