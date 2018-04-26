@@ -99,3 +99,9 @@ For example:
 4. States status is a change length list, if using dp[i][j][k][]... then it will be a high-dim problem. In this case, it is better to convert the list to a integer.
 
 [Shopping Offers](https://leetcode.com/problems/shopping-offers/description/)
+
+**** 5. Problem involves include or not in an array. The solution here is separate out into two arrays/variables, each keeps track of hold or not. 
+
+[Delete And Earn](https://leetcode.com/problems/delete-and-earn/description/)
+
+[Best Time to Buy Sell Stock with Fee](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/description/)
