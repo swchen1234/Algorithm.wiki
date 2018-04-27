@@ -111,3 +111,8 @@ For example:
 [Delete And Earn](https://leetcode.com/problems/delete-and-earn/description/)
 
 [Best Time to Buy Sell Stock with Fee](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/description/)
+
+### 6. Convert the 1dim problem to 2dim, dp[idx][m]
+
+[Longest Palindromic Subsequence](https://leetcode.com/problems/longest-palindromic-subsequence/description/)
+(the first dim record the starting index, the second dim record the ending index)
