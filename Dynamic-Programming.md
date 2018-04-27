@@ -75,6 +75,9 @@ dp[i] = cost[i] + min(dp[i-1], dp[i-2])
 [Unique Paths](https://leetcode.com/problems/unique-paths/description/)
 (The most classic maze problem)
 
+[Knight Probability in Chess](https://leetcode.com/problems/knight-probability-in-chessboard/discuss/)
+(This looks really a tedious problem to me, but maybe i am not solving it favorably.)
+
 ### 2. inputs questions are two strings, the subproblem can reduced to s1[:i], s2[:j], hence it turns into a 2-dim dp matrix. 
 
 [Longest Common Sequence](https://www.geeksforgeeks.org/longest-common-subsequence/)
