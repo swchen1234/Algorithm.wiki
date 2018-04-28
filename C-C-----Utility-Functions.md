@@ -8,4 +8,7 @@ string to_string(int)
 string to_string(double)
 
 
+### char to ascii
+int("a")
+
 ***
