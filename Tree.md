@@ -7,7 +7,10 @@
 
 [Validate BST](https://leetcode.com/explore/interview/card/top-interview-questions-easy/94/trees/625/)
 
+[Convert Sorted Array to BST](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/description/)
+
 2. Queue Approach
+
 [Binary Tree Level Order Traverse](https://leetcode.com/problems/binary-tree-level-order-traversal/description/)
 
 
