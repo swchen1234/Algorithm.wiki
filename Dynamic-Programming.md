@@ -75,6 +75,9 @@ dp[i] = cost[i] + min(dp[i-1], dp[i-2])
 [Unique Paths](https://leetcode.com/problems/unique-paths/description/)
 (The most classic maze problem)
 
+[Unique Paths II](https://leetcode.com/problems/unique-paths-ii/description/)
+(The classic maze problem with obstacle, just need set the value of obstacle to be zero.)
+
 [Knight Probability in Chess](https://leetcode.com/problems/knight-probability-in-chessboard/discuss/)
 (This looks really a tedious problem to me, but maybe i am not solving it favorably.)
 
