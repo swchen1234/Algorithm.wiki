@@ -10,6 +10,9 @@
 [Path Sum II](https://leetcode.com/problems/path-sum-ii/description/)
 (remember to check the leaf through if(!root->left && !root->right && sum == root->val) at the beginning of the recursion function.)
 
+[Sum Root to Leaf Number](https://leetcode.com/problems/sum-root-to-leaf-numbers/description/)
+(same approach)
+
 ### 3. change the organization of the tree
 
 [Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/description/)
