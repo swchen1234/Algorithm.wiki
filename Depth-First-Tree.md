@@ -9,3 +9,8 @@
 [Path Sum](https://leetcode.com/problems/path-sum/description/)
 [Path Sum II](https://leetcode.com/problems/path-sum-ii/description/)
 (remember to check the leaf through if(!root->left && !root->right && sum == root->val) at the beginning of the recursion function.)
+
+### 3. change the organization of the tree
+
+[Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/description/)
+(This question really gives me a big headache when trying to correctly and concisely handle the null ptr in the recursion)
