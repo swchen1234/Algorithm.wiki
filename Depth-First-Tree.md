@@ -17,3 +17,7 @@
 
 [Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/description/)
 (This question really gives me a big headache when trying to correctly and concisely handle the null ptr in the recursion)
+
+### 4. Clone Tree
+[Clone Graph](https://leetcode.com/problems/clone-graph/description/)
+(use a hash table to storing the old node corresponding to the new node)
