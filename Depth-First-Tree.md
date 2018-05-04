@@ -21,3 +21,13 @@
 ### 4. Clone Tree
 [Clone Graph](https://leetcode.com/problems/clone-graph/description/)
 (use a hash table to storing the old node corresponding to the new node)
+
+### 5. Color Print Problems
+Usually by finding the qualified point, and DFS surrounding neighbours. Sometimes, involving converting result to a temprary value and convert back, in order to prevent duplicate works(loop).
+
+[Number of Islands](https://leetcode.com/problems/number-of-islands/description/)
+
+### 6. Topological Sort(Detect Cycle)
+Use two vectors, one is to record the nodes already visited in current path, the other is to record all notes have visited.
+
+[Course Schedule](https://leetcode.com/problems/course-schedule/description/)
