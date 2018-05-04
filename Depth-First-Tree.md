@@ -31,3 +31,6 @@ Usually by finding the qualified point, and DFS surrounding neighbours. Sometime
 Use two vectors, one is to record the nodes already visited in current path, the other is to record all notes have visited.
 
 [Course Schedule](https://leetcode.com/problems/course-schedule/description/)
+
+[Course Schedule II](https://leetcode.com/problems/course-schedule-ii/discuss/59316/20+-lines-C++-BFSDFS-Solutions)
+(same as above, except adding a path, after dfs the perequste, push back the dependent to the path.)
