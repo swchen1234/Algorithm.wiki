@@ -34,3 +34,6 @@ Use two vectors, one is to record the nodes already visited in current path, the
 
 [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/discuss/59316/20+-lines-C++-BFSDFS-Solutions)
 (same as above, except adding a path, after dfs the perequste, push back the dependent to the path.)
+
+[Reconstruct Iteneary](https://leetcode.com/problems/reconstruct-itinerary/description/)
+(Famous Hierholzer's algorithm to solve Eularian Path, see wiki. Basically, find a valid path first until can no longer goes further, and find nodes with extra loop backward, add the loops to the path.)
