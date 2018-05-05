@@ -13,6 +13,9 @@
 [Sum Root to Leaf Number](https://leetcode.com/problems/sum-root-to-leaf-numbers/description/)
 (same approach)
 
+[House Robber III](https://leetcode.com/problems/house-robber-iii/description/)
+(the simple DFS problem can be improved with DP map<treenode*, int>, or can be further reduced with two value for each tree node.)
+
 ### 3. change the organization of the tree
 
 [Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/description/)
