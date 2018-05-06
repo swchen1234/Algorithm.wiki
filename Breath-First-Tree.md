@@ -12,24 +12,25 @@ For Comparison between BFS and DFS, please see (https://www.geeksforgeeks.org/bf
 3. Time complexity is the same as DFS, O(n), since each node will be visited exactly once.
 
 ### Pseudo-code for DFS:
+```C++
+queue<> q;
+bool[] visit;
+q.push(root);
+foo(root);
+visit[root] = true;
 
-`````queue<>` q;```
-````bool[] visit;````
-````q.push(root);````
-````foo(root);````
-````visit[root] = true; ````
-
-`while(!q.empty()){`
-    `node = q.front();`
-    `q.pop();`
-    `foo(node);`
-    `visit[node] = true;`
-    `for(adjacentNode in node){`
-        `if(visit[adjacentNode] == false){`
-           `foo(adjacentNode);`
-           `q.push(adja`centNode);`
-       `}`
-   `}`
+while(!q.empty()){
+    node = q.front();
+    q.pop();
+    foo(node);
+    visit[node] = true;
+    for(adjacentNode in node){
+        if(visit[adjacentNode] == false){
+           foo(adjacentNode);
+           q.push(adja`centNode);
+       }
+   }
+```
 
 ### Pseudo-code for Bi-Directional Search:
 _1. Node that use two sets instead of queue, because it is easier for us to check if one node in one set is present in the other._
@@ -37,7 +38,8 @@ _1. Node that use two sets instead of queue, because it is easier for us to chec
 _2. One trick is always search the smaller set by swapping the two sets._
 
 
-`set<> start, end;
+```C++
+set<> start, end;
 set<> visited;
 start.insert(root);
 end.insert(target);
@@ -57,9 +59,9 @@ while(!start.empty()){
         }
     }
 }
-`
+```
 
-## ### Find Minimal Path between two points
+### Find Minimal Path between two points
 This kind of question can often be solved using bi-direction method, which reduce the time from O(e^d) to O(e^(d/2)), where e is the maximal edges connected to each node, d is the length of shortest path.
 
 [Open the Lock](https://leetcode.com/problems/open-the-lock/description/)
