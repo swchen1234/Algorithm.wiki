@@ -65,3 +65,9 @@ while(!start.empty()){
 This kind of question can often be solved using bi-direction method, which reduce the time from O(e^d) to O(e^(d/2)), where e is the maximal edges connected to each node, d is the length of shortest path.
 
 [Open the Lock](https://leetcode.com/problems/open-the-lock/description/)
+
+### Color Print
+It can also be solved by DFS. For BFS, enqueue all the qualified nodes, after each pop out, enqueue surrounding nodes.
+
+[0 1 Matrix](https://leetcode.com/problems/01-matrix/description/)
+(It is really painful for me to get the answer right, the key thing is to enqueue all the 0 nodes and spread around.)
