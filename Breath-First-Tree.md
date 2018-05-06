@@ -31,6 +31,33 @@ For Comparison between BFS and DFS, please see (https://www.geeksforgeeks.org/bf
        `}`
    `}`
 
+### Pseudo-code for Bi-Directional Search:
+_1. Node that use two sets instead of queue, because it is easier for us to check if one node in one set is present in the other._
+
+_2. One trick is always search the smaller set by swapping the two sets._
+
+
+`set<> start, end;
+set<> visited;
+start.insert(root);
+end.insert(target);
+visited[root] = true;
+visited[target] = true;
+
+while(!start.empty()){
+    if(start.size() < end.size())
+       swap(start, end);
+    set<> temp;
+    for(node in start){
+        if(node in end)
+           return;
+        if(visited[node] == false)
+             foo(each);
+             visited[node] = true;
+        }
+    }
+}
+`
 
 ## ### Find Minimal Path between two points
 This kind of question can often be solved using bi-direction method, which reduce the time from O(e^d) to O(e^(d/2)), where e is the maximal edges connected to each node, d is the length of shortest path.
