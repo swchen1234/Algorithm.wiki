@@ -1,8 +1,13 @@
 
-### 1. Although can be viewed as the stack implementation, it is much easier to realize through recursion. Remember to handle the duplicate visiting issue.
+### 1. **Just Recursion.
+
+_Although can be viewed as the stack implementation, it is much easier to realize through recursion. Remember to handle the duplicate visiting issue._
 
 [Max Area of Island](https://leetcode.com/problems/max-area-of-island/description/)
 (handle the duplicates through changing the original value to be zero.)
+
+[Decode String](https://leetcode.com/problems/decode-string/description/)
+
 
 ### 2. Tree problem.
 
@@ -29,6 +34,9 @@
 Usually by finding the qualified point, and DFS surrounding neighbours. Sometimes, involving converting result to a temprary value and convert back, in order to prevent duplicate works(loop).
 
 [Number of Islands](https://leetcode.com/problems/number-of-islands/description/)
+
+[Pacific Atlantic](https://leetcode.com/submissions/detail/152967969/)
+(This involves two colors, to prevent cycle, we can print one color first, and then the other.)
 
 ### 6. Topological Sort(Detect Cycle)
 Use two vectors, one is to record the nodes already visited in current path, the other is to record all notes have visited.
