@@ -1,6 +1,6 @@
 ## Pseudo - Code
 
-"""C++
+```C++
 DFS(node){
    if(!node)
        return;
@@ -10,7 +10,7 @@ DFS(node){
          DFS(each);
     }
 }
-"""
+```
 ### 1. **Just Recursion.
 
 _Although can be viewed as the stack implementation, it is much easier to realize through recursion. Remember to handle the duplicate visiting issue._
