@@ -5,8 +5,9 @@ DFS(node){
    if(!node)
        return;
    for(each in node adjacents){
-      if(visited[each] = false){
-         visited[each] = true;
+      foo(each);
+      visited[each] = true;
+      if(visited[each] = false)         
          DFS(each);
     }
 }
