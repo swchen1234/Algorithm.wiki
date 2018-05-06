@@ -8,6 +8,8 @@ _Although can be viewed as the stack implementation, it is much easier to realiz
 
 [Decode String](https://leetcode.com/problems/decode-string/description/)
 
+[Matchsticks to Square](https://leetcode.com/problems/matchsticks-to-square/description/)
+(This is actually solved by backtracking, NP complete. By adopting several tricks, NP problem can be solved much faster: 1. start from larger number first, so that those unqualified can be eliminated earlier. 2. avoid solving duplicated cases, for example, both sides have length 3, target length 5, then only need to add new element to one side and skip the similar operation for the second side.)
 
 ### 2. Tree problem.
 
