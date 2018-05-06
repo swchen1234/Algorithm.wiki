@@ -1,4 +1,16 @@
+## Pseudo - Code
 
+"""C++
+DFS(node){
+   if(!node)
+       return;
+   for(each in node adjacents){
+      if(visited[each] = false){
+         visited[each] = true;
+         DFS(each);
+    }
+}
+"""
 ### 1. **Just Recursion.
 
 _Although can be viewed as the stack implementation, it is much easier to realize through recursion. Remember to handle the duplicate visiting issue._
