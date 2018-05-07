@@ -75,6 +75,6 @@ It can also be solved by DFS. For BFS, enqueue all the qualified nodes, after ea
 ### 3. Find Minimal Path between two points with edge weight
 The fastest approach is Dijkstra's algo, which keeps a priority_queue with the unvisited cloeset node at top. Each time, pop out the top one, update the length of its adjacent nodes, and push all of them into the queue, marked the poped out node visited. time O(E + V * logV).
 
-A slower classic algo is Bellford, where V - 1 iteration is run, each time, for each node, its adjacent node is updated by val(adjacent node) = min(val(adjacent node), val(node) + edge(node, adjacent node)). run time O(V * E).
+A slower classic algo is Bellford, where V - 1 iteration is run, each time, for each node, its adjacent node is updated by val(adjacent node) = min(val(adjacent node), val(node) + edge(node, adjacent node)).  It's more commonly used when the graph has negative edges. run time O(V * E).
 
 [Network Delay Time](https://leetcode.com/problems/network-delay-time/description/)
