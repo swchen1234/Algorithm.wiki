@@ -77,4 +77,4 @@ The fastest approach is Dijkstra's algo, which keeps a priority_queue with the u
 
 A slower classic algo is Bellford, where V - 1 iteration is run, each time, for each node, its adjacent node is updated by val(adjacent node) = min(val(adjacent node), val(node) + edge(node, adjacent node)). run time O(V * E).
 
-[Network Delay Time](### 1. Find Minimal Path between two points without edge weight)
+[Network Delay Time](https://leetcode.com/problems/network-delay-time/description/)
