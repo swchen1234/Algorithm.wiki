@@ -75,6 +75,10 @@ It can also be solved by DFS. For BFS, enqueue all the qualified nodes, after ea
 [Mineweeper](https://leetcode.com/problems/minesweeper/description/)
 (This can be made less tedious by doing a for loop while find the surrounding eight points, only need to exclude the central one.)
 
+[Is Graph Bipartitie?](https://leetcode.com/problems/is-graph-bipartite/description/)
+(This is a variation of graph coloring problem, each time a different color if printed based on the previous node, so we need to maintain a list keeping track of the color of printed nodes.)
+
+ 
 ### 3. Find Minimal Path between two points with edge weight
 The fastest approach is Dijkstra's algo, which keeps a priority_queue with the unvisited cloeset node at top. Each time, pop out the top one, update the length of its adjacent nodes, and push all of them into the queue, marked the poped out node visited. time O(E + V * logV).
 
