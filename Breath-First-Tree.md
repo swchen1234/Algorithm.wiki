@@ -72,9 +72,19 @@ It can also be solved by DFS. For BFS, enqueue all the qualified nodes, after ea
 [0 1 Matrix](https://leetcode.com/problems/01-matrix/description/)
 (It is really painful for me to get the answer right, the key thing is to enqueue all the 0 nodes and spread around.)
 
+[Mineweeper](https://leetcode.com/problems/minesweeper/description/)
+(This can be made less tedious by doing a for loop while find the surrounding eight points, only need to exclude the central one.)
+
 ### 3. Find Minimal Path between two points with edge weight
 The fastest approach is Dijkstra's algo, which keeps a priority_queue with the unvisited cloeset node at top. Each time, pop out the top one, update the length of its adjacent nodes, and push all of them into the queue, marked the poped out node visited. time O(E + V * logV).
 
 A slower classic algo is Bellford, where V - 1 iteration is run, each time, for each node, its adjacent node is updated by val(adjacent node) = min(val(adjacent node), val(node) + edge(node, adjacent node)).  It's more commonly used when the graph has negative edges. run time O(V * E).
 
 [Network Delay Time](https://leetcode.com/problems/network-delay-time/description/)
+
+### 4. Topological Sort BFS
+For these kind of problem, we first create map containing the starting points and its corresponding ending points. For Undirected Graph, only one map is enough; while for DAG, two maps are needed for ingoing map and outgoing maps.
+
+Then we start with all points with no ingoing edges or only one edge, populating them into a queue, each time pop out an element, remove all edge connecting to this element(updating the map), if the connected element has one edge now, then populate into the queue, until the queue is empty.
+
+[Minimum Height Tree](https://leetcode.com/problems/minimum-height-trees/description/)
