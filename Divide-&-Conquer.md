@@ -8,3 +8,4 @@ Perform on Array, variants of merge sort, where the combination go through the a
 
 [Count of inversion in an array](coursera assignment)
 
+[Count of Range Sum](https://leetcode.com/problems/count-of-range-sum/description/)
