@@ -2,8 +2,9 @@ For Merge Sort, the worst time is 6n(log2_n + 1).
 
 [Majority Element] (https://leetcode.com/problems/majority-element/description/)
 
-Perform on Array
+Perform on Array, variants of merge sort, where the combination go through the all elements through two pointers in both halfs and return a sorted array.
 
 [Count of Smaller Number)(https://leetcode.com/problems/count-of-smaller-numbers-after-self/description/)
 
 [Count of inversion in an array](coursera assignment)
+
