@@ -60,6 +60,8 @@ leetcode# 79  [word search](https://leetcode.com/problems/word-search/descriptio
 leetcode# 93 [Restore IP Address](https://leetcode.com/problems/restore-ip-addresses/description/)
 leetcode# 51 [N Queens](https://leetcode.com/problems/n-queens/description/)
 leetcode# 37 [Sudoku Solver](https://leetcode.com/problems/sudoku-solver/description/) (Here, the idx are two dimensional, and the element to try in the for loop is the number to be put at the position).
+
+leetcode# 282 [Expression Add Operator] (https://leetcode.com/problems/expression-add-operators/description/)
 ***
 
 2. find all possible sequence, which means any search along the path is a valid result and need to be added to the final result. Typical question is find all subset. Here there is no target, so each search along the path is added to the result.
