@@ -10,3 +10,12 @@ There is another variation to that:
 2. One pointer starts from the beginning while the other pointer starts from the end.
 
 ## 2. dummy node trick
+
+```       
+int func(){
+    ListNode dummy(INT_MIN);
+    *tail = &dummy;
+    '''
+    return dummy->next;
+}
+```
