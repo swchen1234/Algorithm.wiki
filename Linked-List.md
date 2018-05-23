@@ -1,5 +1,5 @@
 
-[Two Pointer Techniques](https://leetcode.com/articles/two-pointer-technique/)
+## 1. [Two Pointer Techniques](https://leetcode.com/articles/two-pointer-technique/)
 
 These kind of problems usually involve two pointers:
 
@@ -9,3 +9,4 @@ There is another variation to that:
 
 2. One pointer starts from the beginning while the other pointer starts from the end.
 
+## 2. dummy node trick
