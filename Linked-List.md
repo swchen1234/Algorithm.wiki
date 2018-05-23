@@ -1,3 +1,6 @@
+
+[Two Pointer Techniques](https://leetcode.com/articles/two-pointer-technique/)
+
 These kind of problems usually involve two pointers:
 
 1. One slow-runner and the other fast-runner.
@@ -6,5 +9,3 @@ There is another variation to that:
 
 2. One pointer starts from the beginning while the other pointer starts from the end.
 
-
-[Two Pointer Techniques](https://leetcode.com/articles/two-pointer-technique/)
