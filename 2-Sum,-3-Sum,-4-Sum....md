@@ -8,3 +8,7 @@ Approach #1: Backtracking. To remove duplicate, if the first element is the same
 
 Approach #2: Two pointer, fix the first pointer, and two pointers in the right remaining subarray, until found the sum of the lo and hi matching the first element.
 
+## Combination Sum II[LeetCode 40]
+Given a collection of candidate numbers (candidates) and a target number (target), find all unique combinations in candidates where the candidate numbers sums to target.
+
+(https://leetcode.com/problems/combination-sum-ii/description/)
