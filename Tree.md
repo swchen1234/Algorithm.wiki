@@ -1,4 +1,5 @@
-# Binary Search Tree
+Tree is a special type of graphs, so the two usual techniques used to traverse a graph(DFS & BFS) are also applicable to trees.
+
 
 1. Recursion 
 [Max Depth](https://leetcode.com/explore/interview/card/top-interview-questions-easy/94/trees/555/)
