@@ -49,6 +49,9 @@ The key thing to remember is:
 
 typical question:
 leetcode #39 [combination sum](https://leetcode.com/problems/combination-sum/description/)
+leetcode #46 [Permutation](https://leetcode.com/problems/permutations/description/)
+
+This can be elegantly solved by swapping the current index element and later element, which definitely beat the way of insert and erase element from the previous construction.
 
 leetcode #77 [Combinations](https://leetcode.com/problems/combinations/description/)
 
