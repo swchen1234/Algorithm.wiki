@@ -121,3 +121,7 @@ Except the function api is changed to the following, everything else is the same
     }
 ```
 leetcode 52 [N-Queens II](https://leetcode.com/problems/n-queens-ii/description/)
+
+5. 2 dimension grid path search problem, which need to make sure the node is not visited twice. This can always be solved by mark the node temporary before the recursion and mark it back to the original value afterwards.
+
+leetcode 19 [word search] (https://leetcode.com/problems/word-search/description/) 
