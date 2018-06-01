@@ -10,13 +10,13 @@ The best thing about backtracking is that there is a template to solve most of t
 ***
 
 Several typical questions are encourtered:
-1. find all sequences that match the certain criteria. The certain criteria can be:
+## 1. find all sequences that match the certain criteria. The certain criteria can be:
 
-* sum value( [combination sum](https://leetcode.com/problems/combination-sum/description/))
+### * sum value( [combination sum](https://leetcode.com/problems/combination-sum/description/))
 
-* the total length of subsequence([Combinations](https://leetcode.com/problems/combinations/description/))
+### * the total length of subsequence([Combinations](https://leetcode.com/problems/combinations/description/))
 
-* match certain sequence
+### * match certain sequence
 ```C++
 int foo(target){
     vector<int> temp;
@@ -41,7 +41,7 @@ void helper(const vector<int> &candidates, int startIdx, int target
     }
 }
 ```
-The key thing to remember is:
+_The key thing to remember is:_
 
 * modify the target value in each recursion, instead of keep both fixed target and temp target in the function signature.
 * before the recursion, change the temp cache, but remember to change the temp cache back after the recursion. 
@@ -67,7 +67,7 @@ leetcode# 37 [Sudoku Solver](https://leetcode.com/problems/sudoku-solver/descrip
 leetcode# 282 [Expression Add Operator] (https://leetcode.com/problems/expression-add-operators/description/)
 ***
 
-2. find all possible sequence, which means any search along the path is a valid result and need to be added to the final result. Typical question is find all subset. Here there is no target, so each search along the path is added to the result.
+## 2. find all possible sequence, which means any search along the path is a valid result and need to be added to the final result. Typical question is find all subset. Here there is no target, so each search along the path is added to the result.
 
 ```C++
 int foo(){
@@ -95,14 +95,14 @@ leetcode #78 [subset](https://leetcode.com/problems/subsets/description/)
 
 ***
 
-3. Special case: candidates contain duplicate value. In this situation, only need to sort the candidates first and no need to recurse the duplicates except the first appearance. This is because the function skip the first appearance and contain the second (foo(candidates, firstAppearIdx + 1, temp, res), where temp doesn't contain the fist appearance) will be included in the function contains the first appearance and skip the second element(foo(candidates, firstAppearIdx + 1, temp, res), where temp contains the first appearance). If in the second level, the second element is not added to the temp, then it will be the same as the first case. 
+## 3. Special case: candidates contain duplicate value. In this situation, only need to sort the candidates first and no need to recurse the duplicates except the first appearance. This is because the function skip the first appearance and contain the second (foo(candidates, firstAppearIdx + 1, temp, res), where temp doesn't contain the fist appearance) will be included in the function contains the first appearance and skip the second element(foo(candidates, firstAppearIdx + 1, temp, res), where temp contains the first appearance). If in the second level, the second element is not added to the temp, then it will be the same as the first case. 
 
 typical Question:
 
 leetcode #40 [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/description/)
 leetcode #47 [Permutations II](https://leetcode.com/problems/permutations-ii/description/)
 
-4. Count the number of possible solutions.
+## 4. Count the number of possible solutions.
 Except the function api is changed to the following, everything else is the same.
 ```C++
     int helper(int n, int idx, vector<int> &temp)
