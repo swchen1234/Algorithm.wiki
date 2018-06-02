@@ -7,3 +7,5 @@ leetcode #75 [Sort Colors] (https://leetcode.com/problems/sort-colors/descriptio
 3. binary search. 
 
 leetcode # 162 [Find Peak Element] (https://leetcode.com/problems/find-peak-element/description/)
+
+leetcode #34 [Search for range] (https://leetcode.com/problems/search-for-a-range/description/)
