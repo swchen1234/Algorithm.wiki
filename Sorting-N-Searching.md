@@ -13,6 +13,21 @@ leetcode #34 [Search for range] (https://leetcode.com/problems/search-for-a-rang
 leetcode # 300 [Longest Common Sequence](https://leetcode.com/problems/longest-increasing-subsequence/description/)
 This question can be solved by DP in O(n^2), but can be solved more elegantly using binary search O(nLgn). This is done by maintaining an array of longest sequence, and update the element with smaller value or append larger element. 
 
+_To prevent from overflow, few tricks can be used in Binary Search:_
+
+1)
+```
+int mid = left + (right - left)/2;
+```
+
+instead of 
+```
+int mid = (left + right)/2;
+```
+
+2) use **long** instead of **int**.
+
+
 4. Perform sorting on multi-dim array based on one dimension.
 The code to compare in map / stl:
 ```
