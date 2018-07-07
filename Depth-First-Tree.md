@@ -24,6 +24,9 @@ _Although can be viewed as the stack implementation, it is much easier to realiz
 [Matchsticks to Square](https://leetcode.com/problems/matchsticks-to-square/description/)
 (This is actually solved by backtracking, NP complete. By adopting several tricks, NP problem can be solved much faster: 1. start from larger number first, so that those unqualified can be eliminated earlier. 2. avoid solving duplicated cases, for example, both sides have length 3, target length 5, then only need to add new element to one side and skip the similar operation for the second side. A related classic problem: (https://en.wikipedia.org/wiki/Partition_problem))
 
+[Longest Increasing Path in a Matrix](https://leetcode.com/problems/longest-increasing-path-in-a-matrix/description/)
+(Simply DFS recursion with memorization.)
+
 ### 2. Tree problem.
 
 [Path Sum](https://leetcode.com/problems/path-sum/description/)
