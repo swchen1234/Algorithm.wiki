@@ -59,7 +59,8 @@ Usually by finding the qualified point, and DFS surrounding neighbours. Sometime
 ### 6. Topological Sort(Detect Cycle)
 Use two vectors, one is to record the nodes already visited in current path, the other is to record all notes have visited.
 
-[Course Schedule](https://leetcode.com/problems/course-schedule/description/)
+[Course Schedule](https://leetcode.com/problems/course-schedule/description/) The problem can be solved through both DFS and BFS(Kahn's algo). In DFS, we maintain record both if the node has been visited or not, and if the node has been visited in the current path. We start from any arbitrary node, mark visited and currvisited at the same time, if we encounter some node has been visited in the current path, then we conclude there is a cycle. After all nodes in the current path is visited, then we find another node not been visited before, perform the same DFS search. Remember to set CurrentVisited to be false when we finish the DFS of the branch.<br/>
+Another method is through BFS. This is more intuitive by starting find the node with no incoming edges first and reduce the incoming edge number of its neighbors, and so on... When we cannot find any node with no incomding edges and not all nodes have been visited, we conclude there is cycle. O(m + n).
 
 [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/discuss/59316/20+-lines-C++-BFSDFS-Solutions)
 (same as above, except adding a path, after dfs the perequste, push back the dependent to the path.)
