@@ -37,6 +37,10 @@ bool comparison(Interval &a, Interval &b){
 sort(intervals.begin(), intervals.end(), comparison);
 ``` 
 
-
-
 leetcode #56[Merge Intervals] (https://leetcode.com/problems/merge-intervals/description/)
+
+5. Binary Search Tree
+
+[Count of Smaller Number After itself](https://leetcode.com/problems/count-of-smaller-numbers-after-self/description/)
+This question can be solved through constructing a binary search, when visiting each node reversely. We add a count of left subtree size in the tree node. When inserting element backward, the number of smaller number after itself = size of left size subtree + size of root(1 if element is not duplicate) + count value of recursively visit the right sub tree.
+It can also be solved through merge-sort style divide and conquer. 
