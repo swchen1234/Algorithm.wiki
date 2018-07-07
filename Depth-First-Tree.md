@@ -34,7 +34,7 @@ _Although can be viewed as the stack implementation, it is much easier to realiz
 (same approach)
 
 [House Robber III](https://leetcode.com/problems/house-robber-iii/description/)
-(the simple DFS problem can be improved with DP map<treenode*, int>, or can be further reduced with two value for each tree node.)</br>
+(the simple DFS problem can be improved with DP map<treenode*, int>, or can be further reduced with two value for each tree node.)<br/>
 [Binary Tree Max Path Sum](https://leetcode.com/explore/interview/card/top-interview-questions-hard/118/trees-and-graphs/845/)
 (This is a naive implementation of DFS on Tree. Only need to keep track of the maximal value seen so far. Two cases need to take care: 1. path make a turn at the root. 2. path start with the root.)</br>
 
