@@ -18,7 +18,7 @@ For Merge Sort, the worst time is 6n(log2_n + 1).
 1. Perform on Array, variants of merge sort, where the combination go through the all elements through two pointers in both halfs and return a sorted array.
 
 [Count of Smaller Number](https://leetcode.com/problems/count-of-smaller-numbers-after-self/description/)<br/>
-This is solved elegantly by Divide-Conquer, which can also be solved through BST. In DC approach, we take a similar merge sort style algo, sort both the left and right part in increasing order, and merge the two. During the merge, if all elements in left is smaller than right, than means no smaller number after itself. However, when we add an element $\alpha$ in left, while there is still elements remained in right part to be added, then means all these remaining elements are bigger than $\alpha$, and we increase the count of the $\x$ by the number of remaining elements in the right part.
+This is solved elegantly by Divide-Conquer, which can also be solved through BST. In DC approach, we take a similar merge sort style algo, sort both the left and right part in increasing order, and merge the two. During the merge, if all elements in left is smaller than right, than means no smaller number after itself. However, when we add an element $\alpha$ in left, while there is still elements remained in right part to be added, then means all these remaining elements are bigger than \alpha, and we increase the count of the \x by the number of remaining elements in the right part.
 
 [Count of inversion in an array](coursera assignment)
 
