@@ -59,12 +59,13 @@ leetcode #78 [Letter Combinations of a Phone Number](https://leetcode.com/proble
 
 leetcode# 131 [Palindrome Partition](https://leetcode.com/problems/palindrome-partitioning/description/)
 
-leetcode# 79  [word search](https://leetcode.com/problems/word-search/description/)
-leetcode# 93 [Restore IP Address](https://leetcode.com/problems/restore-ip-addresses/description/)
-leetcode# 51 [N Queens](https://leetcode.com/problems/n-queens/description/)
-leetcode# 37 [Sudoku Solver](https://leetcode.com/problems/sudoku-solver/description/) (Here, the idx are two dimensional, and the element to try in the for loop is the number to be put at the position).
+leetcode# 79  [word search](https://leetcode.com/problems/word-search/description/)<br/>
+leetcode# 93 [Restore IP Address](https://leetcode.com/problems/restore-ip-addresses/description/)<br/>
+leetcode# 51 [N Queens](https://leetcode.com/problems/n-queens/description/)<br/>
+leetcode# 37 [Sudoku Solver](https://leetcode.com/problems/sudoku-solver/description/) (Here, the idx are two dimensional, and the element to try in the for loop is the number to be put at the position).<br/>
+leetcode# 282 [Expression Add Operator] (https://leetcode.com/problems/expression-add-operators/description/)<br/>
+leetcode # 212[word search II](https://leetcode.com/problems/word-search-ii/description/)This problem is solved by backtracking on trie. All the words are used to build a trie, while during the backtracking, each starting board value is compared with the trie, and backtracking if match; To avoid return duplicated words, once a word is find, remove the endOfWord label for this word in the trie.<br/>
 
-leetcode# 282 [Expression Add Operator] (https://leetcode.com/problems/expression-add-operators/description/)
 ***
 
 ## 2. find all possible sequence, which means any search along the path is a valid result and need to be added to the final result. Typical question is find all subset. Here there is no target, so each search along the path is added to the result.
