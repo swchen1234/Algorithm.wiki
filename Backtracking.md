@@ -64,7 +64,9 @@ leetcode# 93 [Restore IP Address](https://leetcode.com/problems/restore-ip-addre
 leetcode# 51 [N Queens](https://leetcode.com/problems/n-queens/description/)<br/>
 leetcode# 37 [Sudoku Solver](https://leetcode.com/problems/sudoku-solver/description/) (Here, the idx are two dimensional, and the element to try in the for loop is the number to be put at the position).<br/>
 leetcode# 282 [Expression Add Operator] (https://leetcode.com/problems/expression-add-operators/description/)<br/>
-leetcode # 212[word search II](https://leetcode.com/problems/word-search-ii/description/)This problem is solved by backtracking on trie. All the words are used to build a trie, while during the backtracking, each starting board value is compared with the trie, and backtracking if match; To avoid return duplicated words, once a word is find, remove the endOfWord label for this word in the trie.<br/>
+
+
+leetcode 301 [Remove Invalid Parenthesis](https://leetcode.com/problems/remove-invalid-parentheses/description/) This problem seems no harder at all at first glance. But the first point is to find the minimal removal results. To do this, simply compare with the current minimal removal steps at eh end of backtracking and update is not enough. As it can potentially store all the possible results. A smart way to handle this is simply find result which only removes the extra parenthesis. For example, if we have two more ')' in the original expression, then when we not include one ')' in the path, then we are essentially reduce the extra right parenthsis by one. Oh the other hand, if we not include the non-extra parenthesis, than it is definitely not the optimal solution, and we can stop the search on the path immediately; Another issue we need to handle is the duplicates in the path, for the solution i submit, it is simply handled by a set. It is something to be further improved. <br/>
 
 ***
 
@@ -125,4 +127,5 @@ leetcode 52 [N-Queens II](https://leetcode.com/problems/n-queens-ii/description/
 
 ## 5. Two dimension grid path search problem, which need to make sure the node is not visited twice. This can always be solved by mark the node temporary before the recursion and mark it back to the original value afterwards.
 
-leetcode 19 [word search] (https://leetcode.com/problems/word-search/description/) 
+leetcode 19 [word search] (https://leetcode.com/problems/word-search/description/) <br/>
+leetcode # 212[word search II](https://leetcode.com/problems/word-search-ii/description/)This problem is solved by backtracking on trie. All the words are used to build a trie, while during the backtracking, each starting board value is compared with the trie, and backtracking if match; To avoid return duplicated words, once a word is find, remove the endOfWord label for this word in the trie.<br/>
