@@ -106,6 +106,9 @@ After the result F(n) should be the sum of different node as the roots, it is ve
 
 [Predict the Winner](https://leetcode.com/problems/predict-the-winner/description/)
 (This is very straightforward. The key point here is create a situation involving two parties.)
+
+[Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/description/)
+when I solve it for the first time, I spent a lot of time handling corner case using backtracking. After seeing the official solution, it becomes clearer to me. 1) The first if else happens at compare the character two pointers are pointing to. If matching, (a) we can either move both by one step, or (b) just increase the pointer of string by one, if the next pointer in pattern is '*'. 2). Second if-else happens when the next pointer in pattern is '*'. (c) if the character of two pointers not match, can increase the pointer of pattern by two. else do (b). More elegantly, the problem can be memorized using dp[i][j] = whether s[:i] and p[:j] match.
 ***
 
 ### 3. Each element is a multi-dim array. In this case, always think about sorting element first and try to find ways to skip iterate all previous/later elements by utilizing the special feature of the problem. One textbook example is the stacking box problem. 
