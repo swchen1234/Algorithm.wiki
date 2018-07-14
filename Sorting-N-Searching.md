@@ -52,6 +52,6 @@ Besides binary Search on index, we can also perform binary search on range. The 
 
 Leetcode 378. [Find Kth smallest Element in a sorted Matrix](https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/description/) It can be solved used the algo described above.
 
-* 7. Tri-Partition Problem
+# 7. Tri-Partition Problem
 
 [Wiggle Sort II](https://leetcode.com/problems/wiggle-sort-ii/description/) I spent almost two half days on this question, still cannot understand the solution using the tri-partition method. To be further investigated.
