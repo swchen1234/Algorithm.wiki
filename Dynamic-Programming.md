@@ -140,6 +140,9 @@ For example:
 
 [Best Time to Buy and Sell Stock with Cooldown](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/description/) The two lists holding here is buy[i] = max profit before time i if last transaction happened is buy. sell[i] = .... Noted that buy at the time i is not necessary.
 
+[Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/description/)Basically, we keep track of the max and min ending in arr[i], if next element is negative, then we swap the min and max.
+
+
 ### 6. Convert the 1dim problem to 2dim, dp[idx][m]
 
 [Longest Palindromic Subsequence](https://leetcode.com/problems/longest-palindromic-subsequence/description/)
