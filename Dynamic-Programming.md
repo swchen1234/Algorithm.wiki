@@ -76,6 +76,9 @@ dp[i] = cost[i] + min(dp[i-1], dp[i-2])
 [Unique BST](https://leetcode.com/problems/unique-binary-search-trees/description/)
 After the result F(n) should be the sum of different node as the roots, it is very useful to think of F(i, j) is the same as G(j - i). F(i, j) represent number of ways to construct BST starting from index i, and end at index j; while G(i) represent the ways to construct using number 0, 1, 2, ,,, i.
 
+[Perfect Squares](https://leetcode.com/problems/perfect-squares/description/)Use tabulation method to solve it from bottom up. dp[i] = min(dp[i - m * m] + 1).
+
+
 ***
 ### 2. 2-dim Maze problem. usually can be decomposed into dp[i][j] = max(func(dp[i -1][j]), func(dp[i][j - 1])), and reduce the 2d dp to 1D dp memory.
 
