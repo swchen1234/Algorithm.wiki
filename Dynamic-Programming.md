@@ -97,7 +97,7 @@ After the result F(n) should be the sum of different node as the roots, it is ve
 [Word Break](https://leetcode.com/problems/word-break/description/)This is straightforward, using a one-dim dp, although i can reduce memory from O(n) to O(1).
 
 
-### 2. inputs questions are two strings, the subproblem can reduced to s1[:i], s2[:j], hence it turns into a 2-dim dp matrix. 
+### 3. inputs questions are two strings, the subproblem can reduced to s1[:i], s2[:j], hence it turns into a 2-dim dp matrix. 
 
 [Longest Common Sequence](https://www.geeksforgeeks.org/longest-common-subsequence/)
 
@@ -119,9 +119,12 @@ when I solve it for the first time, I spent a lot of time handling corner case u
 [Wildcard Matching](https://leetcode.com/problems/wildcard-matching/description/)
 This is very similar to the Regular Expression Matching problem and also solved in the same way. 
 
+[Burst Ballon](https://leetcode.com/problems/burst-balloons/description/)
+Since the last ballon to be burst in the subarray is sure to adjacent to the the left and right end of the subarray, so it is better to think reversely : helper(left half) + helper(right half) + left end * last ballon * right end。
+
 ***
 
-### 3. Each element is a multi-dim array. In this case, always think about sorting element first and try to find ways to skip iterate all previous/later elements by utilizing the special feature of the problem. One textbook example is the stacking box problem. 
+### 4. Each element is a multi-dim array. In this case, always think about sorting element first and try to find ways to skip iterate all previous/later elements by utilizing the special feature of the problem. One textbook example is the stacking box problem. 
 
 For example: 
 
@@ -131,11 +134,11 @@ For example:
 
 ***
 
-### 4. States status is a change length list, if using dp[i][j][k][]... then it will be a high-dim problem. In this case, it is better to convert the list to a integer.
+### 5. States status is a change length list, if using dp[i][j][k][]... then it will be a high-dim problem. In this case, it is better to convert the list to a integer.
 
 [Shopping Offers](https://leetcode.com/problems/shopping-offers/description/)
 
-### 5. Problem involves include or not in an array. The solution here is separate out into two arrays/variables, each keeps track of hold or not. 
+### 6. Problem involves include or not in an array. The solution here is separate out into two arrays/variables, each keeps track of hold or not. 
 
 [Delete And Earn](https://leetcode.com/problems/delete-and-earn/description/)
 
@@ -146,7 +149,7 @@ For example:
 [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/description/)Basically, we keep track of the max and min ending in arr[i], if next element is negative, then we swap the min and max.
 
 
-### 6. Convert the 1dim problem to 2dim, dp[idx][m]
+### 7. Convert the 1dim problem to 2dim, dp[idx][m]
 
 [Longest Palindromic Subsequence](https://leetcode.com/problems/longest-palindromic-subsequence/description/)
 (the first dim record the starting index, the second dim record the ending index)
