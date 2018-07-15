@@ -71,7 +71,7 @@ dp[i] = cost[i] + min(dp[i-1], dp[i-2])
 (Another textbook classic)
 
 [Decode Ways](https://leetcode.com/problems/decode-ways/description/)
-(this is not a hard one, but great to practice for corner case thinking; it is better to staring from the end.)
+(this is not a hard one, but great to practice for corner case thinking; )
 
 [Unique BST](https://leetcode.com/problems/unique-binary-search-trees/description/)
 After the result F(n) should be the sum of different node as the roots, it is very useful to think of F(i, j) is the same as G(j - i). F(i, j) represent number of ways to construct BST starting from index i, and end at index j; while G(i) represent the ways to construct using number 0, 1, 2, ,,, i.
