@@ -5,3 +5,12 @@ Leetcode #4
 Leetcode #169
 [Majority Element](https://leetcode.com/problems/majority-element/description/)
 This is a divide and conquer classic, but can also be solved by a very smart O(n) approach. The approach is very similar to the buy stock problem, go through the list, keeping track of the current majority element and its count, but the number is different from the majority, reduce the cnt, otherwise, increase it. If the count reduce to zero, it means for all the elements we have visited, the majority takes half and the remaining element takes the same number totally. So we can forget about the previous elements visited and set count to zero. This can be proved through contradiction.
+
+## SkyLine Problem
+
+[Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/description/)
+This is a tricky one. All different approach have the same gist, that is the area of index i is determined by the min(left_max, right_max) - height[i]. With this in mind, one can come up with a smart two pointer approach, if the left_max < right_max, then the area of left must be upbounded by left_max, hence we can keep moving the left pointer, adding to the area and updating it until it is higher than the right max. 
+
+[The Skyline Problem](https://leetcode.com/problems/the-skyline-problem/description/)
+This problem can be solved so brilliantly with just one pass from left to right, by using a sorted array(implemented through multiset in C++) to keep track of the available highrise at given critical point. If we reach the left wall of the building, we add the its height to the multiset; we remove its height when we reach the right wall of it. Meanwhile, we return the maximal height in the multiset after the insertion and delete at each critical point. This idea is so intuitive and also easy to implement. <br/>
+The problem can also be solved through divide and conquer by keep tracking of the currLeftHeight and currRightHeight during merging.
