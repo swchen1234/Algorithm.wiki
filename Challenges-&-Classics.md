@@ -14,3 +14,7 @@ This is a tricky one. All different approach have the same gist, that is the are
 [The Skyline Problem](https://leetcode.com/problems/the-skyline-problem/description/)
 This problem can be solved so brilliantly with just one pass from left to right, by using a sorted array(implemented through multiset in C++) to keep track of the available highrise at given critical point. If we reach the left wall of the building, we add the its height to the multiset; we remove its height when we reach the right wall of it. Meanwhile, we return the maximal height in the multiset after the insertion and delete at each critical point. This idea is so intuitive and also easy to implement. <br/>
 The problem can also be solved through divide and conquer by keep tracking of the currLeftHeight and currRightHeight during merging.
+
+## Sorting Problems
+[Queue Reconstruction by Height](https://leetcode.com/problems/queue-reconstruction-by-height/description/)
+This question can be solved elegantly through a tricky way. The key point is to think reversely and use the fact that inserting short person won't impact the second value of higher person, but the opposite is not true. So we will construct the queue from the tallest person first.
