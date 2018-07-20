@@ -20,3 +20,8 @@ The problem can also be solved through divide and conquer by keep tracking of th
 ## Sorting Problems
 [Queue Reconstruction by Height](https://leetcode.com/problems/queue-reconstruction-by-height/description/)
 This question can be solved elegantly through a tricky way. The key point is to think reversely and use the fact that inserting short person won't impact the second value of higher person, but the opposite is not true. So we will construct the queue from the tallest person first.
+
+## Math/Number Problems
+[Large Number](https://leetcode.com/problems/largest-number/description/)
+This is not hard. the key is use the smart comparitor (s1 + s2 ? s2 + s1)
+
