@@ -25,3 +25,5 @@ This question can be solved elegantly through a tricky way. The key point is to 
 [Large Number](https://leetcode.com/problems/largest-number/description/)
 This is not hard. the key is use the smart comparitor (s1 + s2 ? s2 + s1)
 
+[Max Points on a Line](https://leetcode.com/problems/max-points-on-a-line/description/) This question is not hard, however, it has one of the fewest acceptance rate due to a lot of corner cases. The key point is to figure out how to store slope as key in map. If use double as key map, we can easily get wrong answer. To fix it, we use pair<int, int> to represent double by rational number. To get unique one, we use greatest common divisor to unify quotient.
+
