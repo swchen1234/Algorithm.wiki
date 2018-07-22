@@ -80,6 +80,7 @@ Create three hashtable for row, col, and block. Iterate each node on the board, 
 [Group Anagram](https://leetcode.com/problems/group-anagrams/description/)
 This is straight forward in hash map, where the key can be the sorted anagram, or the count of each charactor, and the value is a list of all matching anagrams.
 
+[Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/description/) This is also solved through hash set to keep tracking of the characters and its index between starting pointer i and ending pointer j. Any time, if the a[j] is already contained in the hash set with index jj(i < jj < j), then we set the starting pointer from i to jj + 1, and compare the length (j - jj ) with maxRes. Meanwhile, we need to reset the index of a[j] in the hash set from jj to j. O(n)
 
 ## 6. Solved by Bit-manipulation
 
