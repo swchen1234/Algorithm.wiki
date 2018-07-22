@@ -60,3 +60,8 @@ Four Approaches: 1) Burte Force, rotation k times. 2) Use Extra Array 3) Cyclic 
 ## 5. Solved by Hashtable
 
 [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/solution/)
+
+## 6. Solved by Bit-manipulation
+
+[Single Number](https://leetcode.com/explore/interview/card/top-interview-questions-easy/92/array/549/)
+This can be solved through bit-manipulation in O(N) time and O(1) space by XOR.
