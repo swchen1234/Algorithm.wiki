@@ -12,11 +12,6 @@ Simple two pointers, one read pointer & one write pointer is enough. No need for
 [3 sum](https://leetcode.com/problems/3sum/description/)
 This is solved through the same way as two sum on sorted array using two pointer pointing to the range start and range end. To handle the extra element, we can fix the starting element first, and search qualified remaining two elements int he right part of the start elements.
 
-[Increasing Triplet](https://leetcode.com/problems/increasing-triplet-subsequence/description/)
-This question can be solved extremely elegantly in O(n), by keep tracking of the minimum and second minimum element seen so far. It is nature to update the second largest element when going through the array, for updating the first element, it is not so obvious. The reason is that when the new element is smaller than the original first element, it won't change the second element if we update the first element(whether or not there is an increasing sequence will only be compared with the second element), and by doing so we can have a lower first element, so that a lower second element in the future.
-
-Another thing to keep in mind is every time we compare <= instead of <, because we don't we want to have an element exact same as the first one to update the second element, and similar for the exact same second element.
-
 ## 2. Subsequence Problem
 
 For most substring problem, we are given a string and need to find a sub string of it which satisfy some restrictions. A general way is to use a hash map assisted with two pointers. The key idea is moving fast pointer to find a qualified substring, and move slow pointer to shrink the size. O(N)The template is given below
@@ -57,6 +52,10 @@ Leetcode #76 [Minimum windwo substring](https://leetcode.com/problems/minimum-wi
 [Best Time to Buy and Sell Stock II](https://leetcode.com/explore/interview/card/top-interview-questions-easy/92/array/564/) Just add the increments.
 
 [Increasing Triplet Subsequence](https://leetcode.com/explore/interview/card/top-interview-questions-medium/103/array-and-strings/781/) Maintain two varialbe which always maintain the lowest and second lowest element seen so far. if an element is smaller than the lowest, just update it without change the second lowest element. Because when we decide if there is a qualified answer or not, we only compare it with the second lowest. The lowest is updated only to update the second lowest.
+
+* This question can be solved extremely elegantly in O(n), by keep tracking of the minimum and second minimum element seen so far. It is nature to update the second largest element when going through the array, for updating the first element, it is not so obvious. The reason is that when the new element is smaller than the original first element, it won't change the second element if we update the first element(whether or not there is an increasing sequence will only be compared with the second element), and by doing so we can have a lower first element, so that a lower second element in the future.
+
+Another thing to keep in mind is every time we compare <= instead of <, because we don't we want to have an element exact same as the first one to update the second element, and similar for the exact same second element.
 
 
 ## 4. Rotation Problems
