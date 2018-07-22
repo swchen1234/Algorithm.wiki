@@ -95,3 +95,7 @@ This can solved by setting the first row M[0][j] and first col M[i][0] to zero i
 ## 8. Others
 [Plus One](https://leetcode.com/problems/plus-one/description/)
 This is really straightforward.
+
+[Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/description/)
+This can be solved 1) DP 2).find longest palindrom around each center(i = 1,... n).
+
