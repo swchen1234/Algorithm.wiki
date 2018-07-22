@@ -61,7 +61,7 @@ Four Approaches: 1) Burte Force, rotation k times. 2) Use Extra Array 3) Cyclic 
 
 [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/solution/)
 [Intersection of Two Arrays II](https://leetcode.com/problems/intersection-of-two-arrays-ii/description/) 
-Create elements in the first array to a hash, and decrease it when iterating the second array.
+Create elements in the first array to a hash, and decrease it when iterating the second array. This can also be solved using two pointers on the two sorted arrays.
 
 ## 6. Solved by Bit-manipulation
 
