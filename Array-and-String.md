@@ -60,11 +60,21 @@ Leetcode #76 [Minimum windwo substring](https://leetcode.com/problems/minimum-wi
 [Rotate Array](https://leetcode.com/explore/interview/card/top-interview-questions-easy/92/array/646/)
 Four Approaches: 1) Burte Force, rotation k times. 2) Use Extra Array 3) Cyclic Rotation where each element is placed at right position exactly once. 4) Three times reverse.
 
+[Rotate Image](https://leetcode.com/problems/rotate-image/description/)
+First rotate up to down, then rotate along diagonal.
+
 ## 5. Solved by Hashtable
 
 [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/solution/)
 [Intersection of Two Arrays II](https://leetcode.com/problems/intersection-of-two-arrays-ii/description/) 
 Create elements in the first array to a hash, and decrease it when iterating the second array. This can also be solved using two pointers on the two sorted arrays.
+
+
+[Two Sum](https://leetcode.com/problems/two-sum/description/)
+This can be done straightforwardly in one pass.
+
+[Valid Sodoku](https://leetcode.com/problems/valid-sudoku/description/)
+Create three hashtable for row, col, and block. Iterate each node on the board, populate three hashtable, return false when it is already filled.
 
 ## 6. Solved by Bit-manipulation
 
