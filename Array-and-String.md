@@ -56,3 +56,7 @@ Leetcode #76 [Minimum windwo substring](https://leetcode.com/problems/minimum-wi
 
 [Rotate Array](https://leetcode.com/explore/interview/card/top-interview-questions-easy/92/array/646/)
 Four Approaches: 1) Burte Force, rotation k times. 2) Use Extra Array 3) Cyclic Rotation where each element is placed at right position exactly once. 4) Three times reverse.
+
+## 5. Solved by Hashtable
+
+[Contains Duplicate](https://leetcode.com/problems/contains-duplicate/solution/)
