@@ -47,3 +47,7 @@ int findSubstring(string s){
 ```
 
 Leetcode #76 [Minimum windwo substring](https://leetcode.com/problems/minimum-window-substring/description/)
+
+## 3. One pass array
+
+[Best Time to Buy and Sell Stock II](https://leetcode.com/explore/interview/card/top-interview-questions-easy/92/array/564/) Just add the increments.
