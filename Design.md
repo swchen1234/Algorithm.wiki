@@ -7,3 +7,6 @@ This is implemented through a map<key, iterator of list> to store the map betwee
 
 [Trie](https://leetcode.com/problems/implement-trie-prefix-tree/description/)
 It is the classics of classics. Create a seperate TrieNode stuct,, containing TrieNode*[26] and a boolean variable indicating whether the end of a word or not. Done.
+
+[Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/description/)
+Two easy data structure can keep it i O(lgn) time. (1) Through two heaps, one minHeap & one maxHeap. (2). Through a self-balanced tree with two pointers to the median_lo and median_hi. In C++, multiset can keep track of sorted array. 
