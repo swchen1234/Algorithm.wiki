@@ -82,6 +82,11 @@ Create three hashtable for row, col, and block. Iterate each node on the board, 
 [Single Number](https://leetcode.com/explore/interview/card/top-interview-questions-easy/92/array/549/)
 This can be solved through bit-manipulation in O(N) time and O(1) space by XOR.
 
-## 7. Others
+## 7. Solved by setting flag in place and then change back
+
+[Set Matrix Zero ](https://leetcode.com/problems/set-matrix-zeroes/description/)
+This can solved by setting the first row M[0][j] and first col M[i][0] to zero if M[i][j] == 0, and then change the whole row/col int he second iteration. To distinguish M[0][0] == 0 is caused by first row or first col, we use an extra boolean to indicate if there any zero in the first row.
+
+## 8. Others
 [Plus One](https://leetcode.com/problems/plus-one/description/)
 This is really straightforward.
