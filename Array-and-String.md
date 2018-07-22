@@ -10,6 +10,7 @@ Simple two pointers, one read pointer & one write pointer is enough. No need for
 
 
 [3 sum](https://leetcode.com/problems/3sum/description/)
+This is solved through the same way as two sum on sorted array using two pointer pointing to the range start and range end. To handle the extra element, we can fix the starting element first, and search qualified remaining two elements int he right part of the start elements.
 
 [Increasing Triplet](https://leetcode.com/problems/increasing-triplet-subsequence/description/)
 This question can be solved extremely elegantly in O(n), by keep tracking of the minimum and second minimum element seen so far. It is nature to update the second largest element when going through the array, for updating the first element, it is not so obvious. The reason is that when the new element is smaller than the original first element, it won't change the second element if we update the first element(whether or not there is an increasing sequence will only be compared with the second element), and by doing so we can have a lower first element, so that a lower second element in the future.
