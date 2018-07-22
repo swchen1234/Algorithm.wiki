@@ -52,9 +52,12 @@ int findSubstring(string s){
 
 Leetcode #76 [Minimum windwo substring](https://leetcode.com/problems/minimum-window-substring/description/)
 
-## 3. One pass array
+## 3. Smart One Pass
 
 [Best Time to Buy and Sell Stock II](https://leetcode.com/explore/interview/card/top-interview-questions-easy/92/array/564/) Just add the increments.
+
+[Increasing Triplet Subsequence](https://leetcode.com/explore/interview/card/top-interview-questions-medium/103/array-and-strings/781/) Maintain two varialbe which always maintain the lowest and second lowest element seen so far. if an element is smaller than the lowest, just update it without change the second lowest element. Because when we decide if there is a qualified answer or not, we only compare it with the second lowest. The lowest is updated only to update the second lowest.
+
 
 ## 4. Rotation Problems
 
