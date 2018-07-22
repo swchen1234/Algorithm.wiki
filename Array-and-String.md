@@ -67,3 +67,7 @@ Create elements in the first array to a hash, and decrease it when iterating the
 
 [Single Number](https://leetcode.com/explore/interview/card/top-interview-questions-easy/92/array/549/)
 This can be solved through bit-manipulation in O(N) time and O(1) space by XOR.
+
+## 7. Others
+[Plus One](https://leetcode.com/problems/plus-one/description/)
+This is really straightforward.
