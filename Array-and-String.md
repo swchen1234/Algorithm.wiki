@@ -6,6 +6,9 @@ Technique to solve varys, often involved other data structure or algorithm, such
 [Remove Duplicate in Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/description/)
 Simple two pointers, one read pointer & one write pointer is enough. No need for a prev element pointer.
 
+[Move Zeros](https://leetcode.com/problems/move-zeroes/description/)There is a faster version of two pointers solution, that optimizing the case when there are a lot of zeros in the end already. We simply swap the write pointer and read pointer when the read pointer pointing to a non-zero element.
+
+
 [3 sum](https://leetcode.com/problems/3sum/description/)
 
 [Increasing Triplet](https://leetcode.com/problems/increasing-triplet-subsequence/description/)
