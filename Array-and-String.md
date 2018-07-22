@@ -77,6 +77,10 @@ This can be done straightforwardly in one pass.
 [Valid Sodoku](https://leetcode.com/problems/valid-sudoku/description/)
 Create three hashtable for row, col, and block. Iterate each node on the board, populate three hashtable, return false when it is already filled.
 
+[Group Anagram](https://leetcode.com/problems/group-anagrams/description/)
+This is straight forward in hash map, where the key can be the sorted anagram, or the count of each charactor, and the value is a list of all matching anagrams.
+
+
 ## 6. Solved by Bit-manipulation
 
 [Single Number](https://leetcode.com/explore/interview/card/top-interview-questions-easy/92/array/549/)
