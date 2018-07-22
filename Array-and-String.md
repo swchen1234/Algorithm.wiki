@@ -51,3 +51,8 @@ Leetcode #76 [Minimum windwo substring](https://leetcode.com/problems/minimum-wi
 ## 3. One pass array
 
 [Best Time to Buy and Sell Stock II](https://leetcode.com/explore/interview/card/top-interview-questions-easy/92/array/564/) Just add the increments.
+
+## 4. Rotation Problems
+
+[Rotate Array](https://leetcode.com/explore/interview/card/top-interview-questions-easy/92/array/646/)
+Four Approaches: 1) Burte Force, rotation k times. 2) Use Extra Array 3) Cyclic Rotation where each element is placed at right position exactly once. 4) Three times reverse.
