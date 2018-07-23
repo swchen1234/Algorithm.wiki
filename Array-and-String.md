@@ -101,3 +101,6 @@ This is really straightforward.
 [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/description/)
 This can be solved 1) DP 2).find longest palindrom around each center(i = 1,... n).
 
+[Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/description/)
+Each value corresponding to the product of its left accumulative and right accumulative, so one forward and one back ward pass is enough.
+
