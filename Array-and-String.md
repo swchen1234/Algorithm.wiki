@@ -48,7 +48,7 @@ int findSubstring(string s){
   }
 ```
 
-Leetcode #76 [Minimum windwo substring](https://leetcode.com/problems/minimum-window-substring/description/)
+Leetcode #76 [Minimum window substring](https://leetcode.com/problems/minimum-window-substring/description/)
 
 ## 3. Smart One Pass
 
@@ -100,6 +100,9 @@ This can be solved through bit-manipulation in O(N) time and O(1) space by XOR.
 
 [Set Matrix Zero ](https://leetcode.com/problems/set-matrix-zeroes/description/)
 This can solved by setting the first row M[0][j] and first col M[i][0] to zero if M[i][j] == 0, and then change the whole row/col int he second iteration. To distinguish M[0][0] == 0 is caused by first row or first col, we use an extra boolean to indicate if there any zero in the first row.
+
+[Game of Life](https://leetcode.com/problems/game-of-life/description/)
+Notice there are four starting and ending status combination, to avoid confusing the new status with old status. We encode the changing status to other number and change it back after we visit all nodes.
 
 ## 8. Others
 [Plus One](https://leetcode.com/problems/plus-one/description/)
