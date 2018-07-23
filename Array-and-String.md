@@ -15,7 +15,58 @@ This is solved through the same way as two sum on sorted array using two pointer
 [Container With Most Water](https://leetcode.com/problems/container-with-most-water/description/)
 This also belongs to Skyline problems. One of the classics in Two Pointers, notice the height of the water is decided by the smaller of two walls, so in order to increase it, we need to replace the smaller wall by its next wall. 
 
-## 2. Subsequence Problem
+## 2. Solved by Hashtable
+
+[Contains Duplicate](https://leetcode.com/problems/contains-duplicate/solution/)
+[Intersection of Two Arrays II](https://leetcode.com/problems/intersection-of-two-arrays-ii/description/) 
+Create elements in the first array to a hash, and decrease it when iterating the second array. This can also be solved using two pointers on the two sorted arrays.
+
+
+[Two Sum](https://leetcode.com/problems/two-sum/description/)
+This can be done straightforwardly in one pass.
+
+[4Sum II)(https://leetcode.com/problems/4sum-ii/description/)
+This is an extension of Two Sum. This time the hash table store the sum of A and B, instead of the one element.
+
+
+[Valid Sodoku](https://leetcode.com/problems/valid-sudoku/description/)
+Create three hashtable for row, col, and block. Iterate each node on the board, populate three hashtable, return false when it is already filled.
+
+[Group Anagram](https://leetcode.com/problems/group-anagrams/description/)
+This is straight forward in hash map, where the key can be the sorted anagram, or the count of each charactor, and the value is a list of all matching anagrams.
+
+[Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/description/) This is also solved through hash set to keep tracking of the characters and its index between starting pointer i and ending pointer j. Any time, if the a[j] is already contained in the hash set with index jj(i < jj < j), then we set the starting pointer from i to jj + 1, and compare the length (j - jj ) with maxRes. Meanwhile, we need to reset the index of a[j] in the hash set from jj to j. O(n)
+
+[Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/description/)
+Use a hash set to store all values, and only check from the beginning of the consecutive sequence(the previous value is not in the set). For each such value, we search the set consecutive until we cannot find consecutive, then this is the length of subsequence starting at this value.
+
+
+## 3. Smart One Pass
+
+[Best Time to Buy and Sell Stock II](https://leetcode.com/explore/interview/card/top-interview-questions-easy/92/array/564/) Just add the increments.
+
+[Increasing Triplet Subsequence](https://leetcode.com/explore/interview/card/top-interview-questions-medium/103/array-and-strings/781/) Maintain two varialbe which always maintain the lowest and second lowest element seen so far. if an element is smaller than the lowest, just update it without change the second lowest element. Because when we decide if there is a qualified answer or not, we only compare it with the second lowest. The lowest is updated only to update the second lowest.
+
+* This question can be solved extremely elegantly in O(n), by keep tracking of the minimum and second minimum element seen so far. It is nature to update the second largest element when going through the array, for updating the first element, it is not so obvious. The reason is that when the new element is smaller than the original first element, it won't change the second element if we update the first element(whether or not there is an increasing sequence will only be compared with the second element), and by doing so we can have a lower first element, so that a lower second element in the future.
+
+Another thing to keep in mind is every time we compare <= instead of <, because we don't we want to have an element exact same as the first one to update the second element, and similar for the exact same second element.
+
+[Basic Calculator II](https://leetcode.com/problems/basic-calculator-ii/description/)
+This can be solved with a stack containing all elements to be added, when encounter a * or /, pop out the top, perform operation and push back to the stack. Can be further optimized by removing the stack.
+
+[Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/description/)
+This is solved super smart through deque, which only contains the potential maximal index in the deque. The front will pop out those passed by the moving window, while the back will pop out those smaller than the new element, since they will never become the max after seeing the new element.
+
+
+## 4. Rotation Problems
+
+[Rotate Array](https://leetcode.com/explore/interview/card/top-interview-questions-easy/92/array/646/)
+Four Approaches: 1) Burte Force, rotation k times. 2) Use Extra Array 3) Cyclic Rotation where each element is placed at right position exactly once. 4) Three times reverse.
+
+[Rotate Image](https://leetcode.com/problems/rotate-image/description/)
+First rotate up to down, then rotate along diagonal.
+
+## 5. Subsequence Problem
 
 For most substring problem, we are given a string and need to find a sub string of it which satisfy some restrictions. A general way is to use a hash map assisted with two pointers. The key idea is moving fast pointer to find a qualified substring, and move slow pointer to shrink the size. O(N)The template is given below
 
@@ -49,56 +100,6 @@ int findSubstring(string s){
 ```
 
 Leetcode #76 [Minimum window substring](https://leetcode.com/problems/minimum-window-substring/description/)
-
-## 3. Smart One Pass
-
-[Best Time to Buy and Sell Stock II](https://leetcode.com/explore/interview/card/top-interview-questions-easy/92/array/564/) Just add the increments.
-
-[Increasing Triplet Subsequence](https://leetcode.com/explore/interview/card/top-interview-questions-medium/103/array-and-strings/781/) Maintain two varialbe which always maintain the lowest and second lowest element seen so far. if an element is smaller than the lowest, just update it without change the second lowest element. Because when we decide if there is a qualified answer or not, we only compare it with the second lowest. The lowest is updated only to update the second lowest.
-
-* This question can be solved extremely elegantly in O(n), by keep tracking of the minimum and second minimum element seen so far. It is nature to update the second largest element when going through the array, for updating the first element, it is not so obvious. The reason is that when the new element is smaller than the original first element, it won't change the second element if we update the first element(whether or not there is an increasing sequence will only be compared with the second element), and by doing so we can have a lower first element, so that a lower second element in the future.
-
-Another thing to keep in mind is every time we compare <= instead of <, because we don't we want to have an element exact same as the first one to update the second element, and similar for the exact same second element.
-
-[Basic Calculator II](https://leetcode.com/problems/basic-calculator-ii/description/)
-This can be solved with a stack containing all elements to be added, when encounter a * or /, pop out the top, perform operation and push back to the stack. Can be further optimized by removing the stack.
-
-[Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/description/)
-This is solved super smart through deque, which only contains the potential maximal index in the deque. The front will pop out those passed by the moving window, while the back will pop out those smaller than the new element, since they will never become the max after seeing the new element.
-
-
-## 4. Rotation Problems
-
-[Rotate Array](https://leetcode.com/explore/interview/card/top-interview-questions-easy/92/array/646/)
-Four Approaches: 1) Burte Force, rotation k times. 2) Use Extra Array 3) Cyclic Rotation where each element is placed at right position exactly once. 4) Three times reverse.
-
-[Rotate Image](https://leetcode.com/problems/rotate-image/description/)
-First rotate up to down, then rotate along diagonal.
-
-## 5. Solved by Hashtable
-
-[Contains Duplicate](https://leetcode.com/problems/contains-duplicate/solution/)
-[Intersection of Two Arrays II](https://leetcode.com/problems/intersection-of-two-arrays-ii/description/) 
-Create elements in the first array to a hash, and decrease it when iterating the second array. This can also be solved using two pointers on the two sorted arrays.
-
-
-[Two Sum](https://leetcode.com/problems/two-sum/description/)
-This can be done straightforwardly in one pass.
-
-[4Sum II)(https://leetcode.com/problems/4sum-ii/description/)
-This is an extension of Two Sum. This time the hash table store the sum of A and B, instead of the one element.
-
-
-[Valid Sodoku](https://leetcode.com/problems/valid-sudoku/description/)
-Create three hashtable for row, col, and block. Iterate each node on the board, populate three hashtable, return false when it is already filled.
-
-[Group Anagram](https://leetcode.com/problems/group-anagrams/description/)
-This is straight forward in hash map, where the key can be the sorted anagram, or the count of each charactor, and the value is a list of all matching anagrams.
-
-[Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/description/) This is also solved through hash set to keep tracking of the characters and its index between starting pointer i and ending pointer j. Any time, if the a[j] is already contained in the hash set with index jj(i < jj < j), then we set the starting pointer from i to jj + 1, and compare the length (j - jj ) with maxRes. Meanwhile, we need to reset the index of a[j] in the hash set from jj to j. O(n)
-
-[Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/description/)
-Use a hash set to store all values, and only check from the beginning of the consecutive sequence(the previous value is not in the set). For each such value, we search the set consecutive until we cannot find consecutive, then this is the length of subsequence starting at this value.
 
 ## 6. Solved by Bit-manipulation
 
