@@ -76,6 +76,10 @@ Create elements in the first array to a hash, and decrease it when iterating the
 [Two Sum](https://leetcode.com/problems/two-sum/description/)
 This can be done straightforwardly in one pass.
 
+[4Sum II)(https://leetcode.com/problems/4sum-ii/description/)
+This is an extension of Two Sum. This time the hash table store the sum of A and B, instead of the one element.
+
+
 [Valid Sodoku](https://leetcode.com/problems/valid-sudoku/description/)
 Create three hashtable for row, col, and block. Iterate each node on the board, populate three hashtable, return false when it is already filled.
 
