@@ -12,6 +12,9 @@ Simple two pointers, one read pointer & one write pointer is enough. No need for
 [3 sum](https://leetcode.com/problems/3sum/description/)
 This is solved through the same way as two sum on sorted array using two pointer pointing to the range start and range end. To handle the extra element, we can fix the starting element first, and search qualified remaining two elements int he right part of the start elements.
 
+[Container With Most Water](https://leetcode.com/problems/container-with-most-water/description/)
+This also belongs to Skyline problems. One of the classics in Two Pointers, notice the height of the water is decided by the smaller of two walls, so in order to increase it, we need to replace the smaller wall by its next wall. 
+
 ## 2. Subsequence Problem
 
 For most substring problem, we are given a string and need to find a sub string of it which satisfy some restrictions. A general way is to use a hash map assisted with two pointers. The key idea is moving fast pointer to find a qualified substring, and move slow pointer to shrink the size. O(N)The template is given below
