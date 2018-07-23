@@ -104,3 +104,6 @@ This can be solved 1) DP 2).find longest palindrom around each center(i = 1,... 
 [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/description/)
 Each value corresponding to the product of its left accumulative and right accumulative, so one forward and one back ward pass is enough.
 
+[Spiral Matrix](https://leetcode.com/submissions/detail/157593105/)
+Four position boundary are used, top, down, left, right. First iterator outside circle, then second outside circle and so on. until top < down || left > right.
+
