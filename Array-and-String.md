@@ -91,6 +91,9 @@ This is straight forward in hash map, where the key can be the sorted anagram, o
 
 [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/description/) This is also solved through hash set to keep tracking of the characters and its index between starting pointer i and ending pointer j. Any time, if the a[j] is already contained in the hash set with index jj(i < jj < j), then we set the starting pointer from i to jj + 1, and compare the length (j - jj ) with maxRes. Meanwhile, we need to reset the index of a[j] in the hash set from jj to j. O(n)
 
+[Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/description/)
+Use a hash set to store all values, and only check from the beginning of the consecutive sequence(the previous value is not in the set). For each such value, we search the set consecutive until we cannot find consecutive, then this is the length of subsequence starting at this value.
+
 ## 6. Solved by Bit-manipulation
 
 [Single Number](https://leetcode.com/explore/interview/card/top-interview-questions-easy/92/array/549/)
