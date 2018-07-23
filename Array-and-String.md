@@ -104,7 +104,14 @@ This can solved by setting the first row M[0][j] and first col M[i][0] to zero i
 [Game of Life](https://leetcode.com/problems/game-of-life/description/)
 Notice there are four starting and ending status combination, to avoid confusing the new status with old status. We encode the changing status to other number and change it back after we visit all nodes.
 
-## 8. Others
+## 8. Solved by putting element at its right position
+[First Missing Element](https://leetcode.com/problems/first-missing-positive/description/)
+We iterate each element, if its not at right position, we put it, and put the newly swapped element at its right position, until we encounter an element already at its right position. Then we iterate the next element. No element will be moved twice, since if it is already at right position in previous cycle swap, then we just skip it.
+
+[Rotate Array](https://leetcode.com/explore/interview/card/top-interview-questions-easy/92/array/646/)
+Same idea also applied to rotate Array using cyclic rotation approach. Other elegant solution is done through two pointers in this chapter.
+
+## 9. Others
 [Plus One](https://leetcode.com/problems/plus-one/description/)
 This is really straightforward.
 
