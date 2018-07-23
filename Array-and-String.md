@@ -60,6 +60,9 @@ Leetcode #76 [Minimum window substring](https://leetcode.com/problems/minimum-wi
 
 Another thing to keep in mind is every time we compare <= instead of <, because we don't we want to have an element exact same as the first one to update the second element, and similar for the exact same second element.
 
+[Basic Calculator II](https://leetcode.com/problems/basic-calculator-ii/description/)
+This can be solved with a stack containing all elements to be added, when encounter a * or /, pop out the top, perform operation and push back to the stack. Can be further optimized by removing the stack.
+
 
 ## 4. Rotation Problems
 
