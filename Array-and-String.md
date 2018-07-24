@@ -136,3 +136,6 @@ Four position boundary are used, top, down, left, right. First iterator outside 
 
 [Find the Duplicated Number](https://leetcode.com/explore/interview/card/top-interview-questions-hard/116/array-and-strings/834/)
 This is actually a linked list cycle detection question. Famous Algo: Floyd Tortoise and Hare.
+
+[Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/)
+This can be solved multiple approaches, including horizontal scan, vertical scan, Divide & Conquer, Binary Search, Trie. 
