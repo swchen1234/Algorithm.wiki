@@ -12,6 +12,9 @@ There is another variation to that:
 [Palindrome Linked List](https://leetcode.com/explore/interview/card/top-interview-questions-easy/93/linked-list/772/)
 Fast pointer moves two step, slow pointer reverse when moving. When the fast pointer reaches the end, the slow pointer will be in the middle. And the comparison two direction.
 
+[Linked List Cycle](https://leetcode.com/explore/interview/card/top-interview-questions-easy/93/linked-list/773/)
+return false when fast ptr reaches the end.
+
 ## 2. dummy node trick
 
 ```       
