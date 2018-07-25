@@ -16,7 +16,7 @@ Fast pointer moves two step, slow pointer reverse when moving. When the fast poi
 return false when fast ptr reaches the end.
 
 [Intersection of Two Linked Lists](https://leetcode.com/explore/interview/card/top-interview-questions-medium/107/linked-list/785/)
-This is classics. Move the fast pointer to the start of slow pts, they are guaranteed to meet if there is cycle.
+This is classics. Move the fast pointer to the start of slow pts, they are guaranteed to meet if there is intersection.
 
 ## 2. dummy node trick
 
@@ -30,3 +30,5 @@ int func(){
 ```
 [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/description/)
 
+[Merge k Sorted Lists](https://leetcode.com/explore/interview/card/top-interview-questions-hard/117/linked-list/839/)
+Use a heap to store the current ptr of all lists, each time pop out the smallest, and push the next element of smallest back to heap.
