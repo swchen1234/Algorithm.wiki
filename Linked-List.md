@@ -9,6 +9,9 @@ There is another variation to that:
 
 2. One pointer starts from the beginning while the other pointer starts from the end.
 
+[Palindrome Linked List](https://leetcode.com/explore/interview/card/top-interview-questions-easy/93/linked-list/772/)
+Fast pointer moves two step, slow pointer reverse when moving. When the fast pointer reaches the end, the slow pointer will be in the middle. And the comparison two direction.
+
 ## 2. dummy node trick
 
 ```       
@@ -19,3 +22,5 @@ int func(){
     return dummy->next;
 }
 ```
+[Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/description/)
+
