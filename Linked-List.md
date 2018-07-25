@@ -38,6 +38,5 @@ Use a heap to store the current ptr of all lists, each time pop out the smallest
 Solved by merge sort obviously.
 
 ## 3. Solved by duplicate the linked list and separate out two lists
-[Copy List With Random Pointer](https://leetcode.com/explore/interview/card/top-interview-questions-hard/117/linked-
-list/841/)
+[Copy List With Random Pointer](https://leetcode.com/explore/interview/card/top-interview-questions-hard/117/linked-list/841/)
 This can be solved smartly by duplicate nodes like nodeOld1 -> nodeNew1 -> nodeOld2 -> nodeNew2 ->..., so that easier to set up duplicate for both next ptr and random ptr. Then we just separate out the nodeOld and nodeNew.
