@@ -18,8 +18,9 @@ return false when fast ptr reaches the end.
 [Intersection of Two Linked Lists](https://leetcode.com/explore/interview/card/top-interview-questions-medium/107/linked-list/785/)
 This is classics. Move the fast pointer to the start of slow pts, they are guaranteed to meet if there is intersection.
 
-## 2. dummy node trick
 
+## 2. dummy node trick
+Nearly 90% of the linked list question is solved with this trick.
 ```       
 int func(){
     ListNode dummy(INT_MIN);
@@ -32,3 +33,11 @@ int func(){
 
 [Merge k Sorted Lists](https://leetcode.com/explore/interview/card/top-interview-questions-hard/117/linked-list/839/)
 Use a heap to store the current ptr of all lists, each time pop out the smallest, and push the next element of smallest back to heap.
+
+[Sort List](https://leetcode.com/explore/interview/card/top-interview-questions-hard/117/linked-list/840/)
+Solved by merge sort obviously.
+
+## 3. Solved by duplicate the linked list and separate out two lists
+[Copy List With Random Pointer](https://leetcode.com/explore/interview/card/top-interview-questions-hard/117/linked-
+list/841/)
+This can be solved smartly by duplicate nodes like nodeOld1 -> nodeNew1 -> nodeOld2 -> nodeNew2 ->..., so that easier to set up duplicate for both next ptr and random ptr. Then we just separate out the nodeOld and nodeNew.
