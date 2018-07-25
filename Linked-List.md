@@ -15,6 +15,9 @@ Fast pointer moves two step, slow pointer reverse when moving. When the fast poi
 [Linked List Cycle](https://leetcode.com/explore/interview/card/top-interview-questions-easy/93/linked-list/773/)
 return false when fast ptr reaches the end.
 
+[Intersection of Two Linked Lists](https://leetcode.com/explore/interview/card/top-interview-questions-medium/107/linked-list/785/)
+This is classics. Move the fast pointer to the start of slow pts, they are guaranteed to meet if there is cycle.
+
 ## 2. dummy node trick
 
 ```       
