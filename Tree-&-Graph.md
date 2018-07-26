@@ -7,14 +7,18 @@ Tree is a special type of graphs, so the two usual techniques used to traverse a
 [Max Depth](https://leetcode.com/explore/interview/card/top-interview-questions-easy/94/trees/555/)
 
 [Symmetric Tree](https://leetcode.com/explore/interview/card/top-interview-questions-easy/94/trees/627/)
+Recursion over sym(left->left, right->right) && sym(left->right, right->left)
 
 [Validate BST](https://leetcode.com/explore/interview/card/top-interview-questions-easy/94/trees/625/)
+keep track of last visited node in order traverse; This can also be solved by InOrderTraverse and output a sorted array.
 
 [Convert Sorted Array to BST](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/description/)
+Recursion by picking up the median element each time.
 
 2. Queue Approach
 
 [Binary Tree Level Order Traverse](https://leetcode.com/problems/binary-tree-level-order-traversal/description/)
+Use a queue to keep track of the nodes each level.
 
 3. Stack Approach
 
