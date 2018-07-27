@@ -18,6 +18,9 @@ Recursion by picking up the median element each time.
 [Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/explore/interview/card/top-interview-questions-medium/108/trees-and-graphs/788/)
 Solved it recursively by finding the root node in Inorder array, and break it to two halves.
 
+[Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/description/)
+In order traverse, each visit reduce the global count by one. If called often, add the count filed in the node.
+
 2. Queue Approach
 
 [Binary Tree Level Order Traverse](https://leetcode.com/problems/binary-tree-level-order-traversal/description/)
@@ -44,7 +47,7 @@ It is better to use treeNote *prev as the starting previous node, instead of INT
 [Validate BST](https://leetcode.com/explore/interview/card/top-interview-questions-easy/94/trees/625/)
 
 # Graph
-Union Find
+### Union Find
 
 Two Steps:<br/>
 1. ** Find ** Initiate the leader vector with each node pointing to itself, update the leader later.
@@ -68,3 +71,7 @@ int findTopLeader(int idx, vector<int> &leader){
     return idx;
 }
 ```
+
+### Color Print Problems
+[Number of Islands]
+Traverse all nodes, when meet island, add cnt by one and paint all adjacent islands to zero. continue Traverse.
