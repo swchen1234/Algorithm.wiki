@@ -15,6 +15,9 @@ keep track of last visited node in order traverse; This can also be solved by In
 [Convert Sorted Array to BST](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/description/)
 Recursion by picking up the median element each time.
 
+[Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/explore/interview/card/top-interview-questions-medium/108/trees-and-graphs/788/)
+Solved it recursively by finding the root node in Inorder array, and break it to two halves.
+
 2. Queue Approach
 
 [Binary Tree Level Order Traverse](https://leetcode.com/problems/binary-tree-level-order-traversal/description/)
@@ -23,8 +26,11 @@ Use a queue to keep track of the nodes each level.
 3. Stack Approach
 
 [Binary Tree In Order Traverse](https://leetcode.com/problems/binary-tree-inorder-traversal/description/)
-
 The solution is very tricky, using a stack keep tracking of the nodes to be visited while doing in order traverse. Each time pop out a node, visit the root node and put the right node into the stack.
+
+[Binary Tree Zigzag Level Order Traversal](https://leetcode.com/problems/binary-tree-zigzag-level-order-
+traversal/description/)
+Each level pop out element from the old stack, push it to the new stack. Whether left or right kid first depends on the odd/even number of level.
 
 4. Use dummy node to hold the head of each level.
 
