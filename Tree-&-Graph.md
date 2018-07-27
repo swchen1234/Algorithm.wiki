@@ -36,7 +36,7 @@ Each level pop out element from the old stack, push it to the new stack. Whether
 
 [Populating next right pointer in each level](https://leetcode.com/problems/populating-next-right-pointers-in-each-node/description/)
 
-This can be solved very elegantly by iterating through each level, each time moving the parent in the top level, while connected the children at the next level until reach the each of the parent row, then the children's row become the parent row, and connect the next level grandchildren's row.
+This can be solved very elegantly by iterating through each level, each time moving the parent in the top level, while connected the children at the next level until reach the each of the parent row, then the children's row become the parent row, and connect the next level grandchildren's row. Recursion approach also works.
 
 ### corner cases handling
 It is better to use treeNote *prev as the starting previous node, instead of INT_MIN, INT_MAX, otherwise, you will easily ends up writing long code fixing bugs.
