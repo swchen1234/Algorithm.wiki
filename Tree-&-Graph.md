@@ -101,7 +101,9 @@ int findTopLeader(int idx, vector<int> &leader){
 Keep on visited boolean list, and a current visited boolean list to keep track of nodes visited on the current search in DFS if visit a node already visited in the current path, then there is a cycle.
 
 [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/description/)
-Similarly, use a visited boolean vector to keep track of nodes visited, and a current boolean vector to record the nodes on path. If meet the node on curr path during DFS, then a cycle is found. Otherwise, add node to the result when no adjacent visited hasn't not been visited.
+Similarly, use a visited boolean vector to keep track of nodes visited, and a current boolean vector to record the nodes on path. If meet the node on curr path during DFS, then a cycle is found. Otherwise, add node to the result when no adjacent visited hasn't not been visited;
+
+This can also be solved via Kahn's algo, by only adding the nodes with no incoming nodes.
 
 ## Color Print Problems
 [Number of Islands]
