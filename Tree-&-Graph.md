@@ -58,12 +58,13 @@ It is better to use treeNote *prev as the starting previous node, instead of INT
 
 ### bi-directional BFS
 
+This is suitable for there is no edge length.
 [Word Ladder](https://leetcode.com/explore/interview/card/top-interview-questions-hard/118/trees-and-graphs/842/)
 Use Two Queues to store the frontier nodes of the two ends. In each iteration, only traverse the queue with less elements.
 
-* Dijistra's Algo(also a greedy algo)
+## Dijistra's Algo(also a greedy algo)
 
-### Union Find
+## Union Find
 
 Two Steps:<br/>
 1. ** Find ** Initiate the leader vector with each node pointing to itself, update the leader later.
@@ -94,8 +95,15 @@ int findTopLeader(int idx, vector<int> &leader){
     return idx;
 }
 ```
+## Topological Sort(DFS)
 
-### Color Print Problems
+[Course Schedule](https://leetcode.com/explore/interview/card/top-interview-questions-hard/118/trees-and-graphs/847/)
+Keep on visited boolean list, and a current visited boolean list to keep track of nodes visited on the current search in DFS if visit a node already visited in the current path, then there is a cycle.
+
+[Course Schedule II](https://leetcode.com/problems/course-schedule-ii/description/)
+Similarly, use a visited boolean vector to keep track of nodes visited, and a current boolean vector to record the nodes on path. If meet the node on curr path during DFS, then a cycle is found. Otherwise, add node to the result when no adjacent visited hasn't not been visited.
+
+## Color Print Problems
 [Number of Islands]
 Traverse all nodes, when meet island, add cnt by one and paint all adjacent islands to zero. continue Traverse.
 
