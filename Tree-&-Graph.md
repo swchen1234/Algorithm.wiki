@@ -95,7 +95,7 @@ int findTopLeader(int idx, vector<int> &leader){
     return idx;
 }
 ```
-## Topological Sort(DFS)
+## Topological Sort/DFS
 
 [Course Schedule](https://leetcode.com/explore/interview/card/top-interview-questions-hard/118/trees-and-graphs/847/)
 Keep on visited boolean list, and a current visited boolean list to keep track of nodes visited on the current search in DFS if visit a node already visited in the current path, then there is a cycle.
@@ -104,6 +104,9 @@ Keep on visited boolean list, and a current visited boolean list to keep track o
 Similarly, use a visited boolean vector to keep track of nodes visited, and a current boolean vector to record the nodes on path. If meet the node on curr path during DFS, then a cycle is found. Otherwise, add node to the result when no adjacent visited hasn't not been visited;
 
 This can also be solved via Kahn's algo, by only adding the nodes with no incoming nodes.
+
+[Longest Increasing Path in a Matrix](https://leetcode.com/problems/longest-increasing-path-in-a-matrix/description/)
+Go through each element find the shortest path starting from it and memorize it. 
 
 ## Color Print Problems
 [Number of Islands]
