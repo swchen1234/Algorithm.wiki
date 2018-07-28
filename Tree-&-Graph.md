@@ -3,7 +3,8 @@
 Tree is a special type of graphs, so the two usual techniques used to traverse a graph(DFS & BFS) are also applicable to trees.
 
 
-1. Recursion 
+## 1. Recursion 
+
 [Max Depth](https://leetcode.com/explore/interview/card/top-interview-questions-easy/94/trees/555/)
 
 [Symmetric Tree](https://leetcode.com/explore/interview/card/top-interview-questions-easy/94/trees/627/)
@@ -21,12 +22,18 @@ Solved it recursively by finding the root node in Inorder array, and break it to
 [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/description/)
 In order traverse, each visit reduce the global count by one. If called often, add the count filed in the node.
 
-2. Queue Approach
+[Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/description/)
+If both left kid and right kid return itself, then return root; If one return, then return the one; stops when root equal either of the two given nodes or root is empty.
+
+[Binary Tree Maximum Path Sum](https://leetcode.com/explore/interview/card/top-interview-questions-hard/118/trees-and-graphs/845/)
+The maximal path is either from top to down path, or a path with highest node in the middle. During recursion, return the max path starting from the node, and update the maxValue = max(maxValue, path from the node, pathLeft + node->val + pathRight).
+
+## 2. Queue Approach
 
 [Binary Tree Level Order Traverse](https://leetcode.com/problems/binary-tree-level-order-traversal/description/)
 Use a queue to keep track of the nodes each level.
 
-3. Stack Approach
+## 3. Stack Approach
 
 [Binary Tree In Order Traverse](https://leetcode.com/problems/binary-tree-inorder-traversal/description/)
 The solution is very tricky, using a stack keep tracking of the nodes to be visited while doing in order traverse. Each time pop out a node, visit the root node and put the right node into the stack.
@@ -35,7 +42,7 @@ The solution is very tricky, using a stack keep tracking of the nodes to be visi
 traversal/description/)
 Each level pop out element from the old stack, push it to the new stack. Whether left or right kid first depends on the odd/even number of level.
 
-4. Use dummy node to hold the head of each level.
+## 4. Use dummy node to hold the head of each level.
 
 [Populating next right pointer in each level](https://leetcode.com/problems/populating-next-right-pointers-in-each-node/description/)
 
