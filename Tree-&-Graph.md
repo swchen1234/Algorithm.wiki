@@ -47,6 +47,15 @@ It is better to use treeNote *prev as the starting previous node, instead of INT
 [Validate BST](https://leetcode.com/explore/interview/card/top-interview-questions-easy/94/trees/625/)
 
 # Graph
+## Shortest Path between two nodes
+
+### bi-directional BFS
+
+[Word Ladder](https://leetcode.com/explore/interview/card/top-interview-questions-hard/118/trees-and-graphs/842/)
+Use Two Queues to store the frontier nodes of the two ends. In each iteration, only traverse the queue with less elements.
+
+* Dijistra's Algo(also a greedy algo)
+
 ### Union Find
 
 Two Steps:<br/>
@@ -75,3 +84,6 @@ int findTopLeader(int idx, vector<int> &leader){
 ### Color Print Problems
 [Number of Islands]
 Traverse all nodes, when meet island, add cnt by one and paint all adjacent islands to zero. continue Traverse.
+
+[Surrounded Regions](https://leetcode.com/explore/interview/card/top-interview-questions-hard/118/trees-and-graphs/843/)
+Set all regions connected to the boarder to some temporary variables, then mark all remaining 0 to x, then turned the temporary ones back to 0.
