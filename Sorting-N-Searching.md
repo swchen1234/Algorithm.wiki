@@ -45,7 +45,8 @@ This problem is very hard for me. The solution is tricky in the sense that some 
 
 [Count of Smaller Number After itself](https://leetcode.com/problems/count-of-smaller-numbers-after-self/description/)
 This question can be solved through constructing a binary search, when visiting each node reversely. We add a count of left subtree size in the tree node. When inserting element backward, the number of smaller number after itself = size of left size subtree + size of root(1 if element is not duplicate) + count value of recursively visit the right sub tree.
-It can also be solved through merge-sort style divide and conquer. 
+It can also be solved through merge-sort style divide and conquer. The reason starting reversely is that, if constructing tree from left to right, then each time there is small element comes in, the worst case is to update all the previous nodes, O(n^2). 
+
 
 # 6. Binary Search on Range
 Besides binary Search on index, we can also perform binary search on range. The lo, hi are set to be the lowest of the array, and highest number of the array. mid is the average of the two. For example, if we want to find kth element, we can count the number of elements smaller than mid, and compare with k. if smaller than k, than we set lo = mid. Otherwise, we set hi = mid, and repeat until lo >= hi.
