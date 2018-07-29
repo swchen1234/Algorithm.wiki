@@ -117,7 +117,7 @@ After the result F(n) should be the sum of different node as the roots, it is ve
 when I solve it for the first time, I spent a lot of time handling corner case using backtracking. After seeing the official solution, it becomes clearer to me. 1) The first if else happens at compare the character two pointers are pointing to. If matching, (a) we can either move both by one step, or (b) just increase the pointer of string by one, if the next pointer in pattern is '*'. 2). Second if-else happens when the next pointer in pattern is '*'. (c) if the character of two pointers not match, can increase the pointer of pattern by two. else do (b). More elegantly, the problem can be memorized using dp[i][j] = whether s[:i] and p[:j] match.
 
 [Wildcard Matching](https://leetcode.com/problems/wildcard-matching/description/)
-This is very similar to the Regular Expression Matching problem and also solved in the same way. 
+This is very similar to the Regular Expression Matching problem and also solved in the same way. Similarly, this can also be solved through backtracking with memorization. The key point is to address the p[0] == *, in this case, dp[1, ... n][0] = true. when p[j] == '*', dp[i][j] = dp[i+1][j] || dp[i][j+1].
 
 [Burst Ballon](https://leetcode.com/problems/burst-balloons/description/)
 Since the last ballon to be burst in the subarray is sure to adjacent to the the left and right end of the subarray, so it is better to think reversely : helper(left half) + helper(right half) + left end * last ballon * right end。
