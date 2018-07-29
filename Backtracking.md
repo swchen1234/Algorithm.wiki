@@ -54,6 +54,9 @@ leetcode #46 [Permutation](https://leetcode.com/problems/permutations/descriptio
 This can be elegantly solved by swapping the current index element and later element, which definitely beat the way of insert and erase element from the previous construction.
 
 leetcode #77 [Combinations](https://leetcode.com/problems/combinations/description/)
+leetcode $46 [Permutation](https://leetcode.com/problems/permutations/description/)
+Each iteration insert indexed element to all possible positions of temp, until index reaches the end.
+
 
 leetcode #78 [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/description/)
 
