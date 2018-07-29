@@ -130,5 +130,7 @@ leetcode 52 [N-Queens II](https://leetcode.com/problems/n-queens-ii/description/
 
 ## 5. Two dimension grid path search problem, which need to make sure the node is not visited twice. This can always be solved by mark the node temporary before the recursion and mark it back to the original value afterwards.
 
-leetcode 19 [word search] (https://leetcode.com/problems/word-search/description/) <br/>
+leetcode 19 [word search] (https://leetcode.com/problems/word-search/description/)
+This looks very much like the color print problem solved by DFS. To me, it is almost brute force by matching the head and compare one by one.
+
 leetcode # 212[word search II](https://leetcode.com/problems/word-search-ii/description/)This problem is solved by backtracking on trie. All the words are used to build a trie, while during the backtracking, each starting board value is compared with the trie, and backtracking if match; To avoid return duplicated words, once a word is find, remove the endOfWord label for this word in the trie.<br/>
