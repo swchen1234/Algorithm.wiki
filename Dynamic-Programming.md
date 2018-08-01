@@ -94,7 +94,7 @@ After the result F(n) should be the sum of different node as the roots, it is ve
 [Triangle](https://leetcode.com/problems/triangle/description/)
 (Using O(n) space, it is pretty simple.)
 
-[Word Break](https://leetcode.com/problems/word-break/description/)This is straightforward, using a one-dim dp, although i can reduce memory from O(n) to O(1).
+[Word Break](https://leetcode.com/problems/word-break/description/)This is straightforward, using a one-dim dp, although i can reduce memory from O(n) to O(1)(How?? I forget.).
 
 
 ### 3. inputs questions are two strings, the subproblem can reduced to s1[:i], s2[:j], hence it turns into a 2-dim dp matrix. 
