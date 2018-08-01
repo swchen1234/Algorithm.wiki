@@ -96,6 +96,8 @@ After the result F(n) should be the sum of different node as the roots, it is ve
 
 [Word Break](https://leetcode.com/problems/word-break/description/)This is straightforward, using a one-dim dp, although i can reduce memory from O(n) to O(1)(How?? I forget.).
 
+[Word Break II](https://leetcode.com/problems/word-break-ii/description/)
+ReConstruct the optimal solution from the dp[] created in Word break. So basically brute force. Not sure if any better solution.
 
 ### 3. inputs questions are two strings, the subproblem can reduced to s1[:i], s2[:j], hence it turns into a 2-dim dp matrix. 
 
