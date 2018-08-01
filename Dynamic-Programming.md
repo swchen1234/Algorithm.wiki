@@ -56,7 +56,7 @@ dp[i] = cost[i] + min(dp[i-1], dp[i-2])
 (if(difference with the previous == diff between prev and prev prev) dp[i] = dp[i-1] + 1)
 
 [Longest Increasing Sequence](https://leetcode.com/problems/longest-increasing-subsequence/description/)
-(This problem has a O(NlogN) solution using binary search compared with the O(N^2) using DP)
+(This problem has a O(NlogN) solution using binary search compared with the O(N^2) using DP. In binary search method, the idea is similar to use a stack to maintain a sorted array for elements visited so far. When we encounter an element bigger than the end of the stack, we push it back to the stack. Otherwise, we put it in the right position by override the old one. The way to find the right position is to use a binary search, that's also why we use a vector instead of stack in the implementation.)
 
 [Coin Change](https://leetcode.com/problems/coin-change/description/)
 (This textbook classic can also be solved by backtracking, but will be much more faster using tabulation.)
