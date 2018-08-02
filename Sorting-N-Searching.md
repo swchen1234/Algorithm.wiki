@@ -31,6 +31,10 @@ leetcode #75 [Sort Colors](https://leetcode.com/problems/sort-colors/description
 [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/discuss/81623/Simple-C++-solution-using-hash-table-and-bucket-sort)
 First, create the hash table with element as the key, and count as the value; then convert it to a second hash table(bucket), with count as key. Then reversely visit the bucket add element to the res one by one, until the size is k.
 
+## 6. Heap Sort
+[Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/discuss/)
+Although famous for sorting by random partition.
+
 # Searching
 ## 1. binary search. 
 
