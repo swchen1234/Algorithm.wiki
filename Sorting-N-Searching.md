@@ -44,6 +44,7 @@ leetcode # 162 [Find Peak Element](https://leetcode.com/problems/find-peak-eleme
 Use Binary Search to find it in O(lgn). Every time we, compare mid with mid + 1, if mid +1 is bigger, we can imply that the peak is at right side, otherwise, it is at left side. This also works for monotonic series.
 
 leetcode #34 [Search for range] (https://leetcode.com/problems/search-for-a-range/description/)
+We first find the start of the range through binary search, this time, we only care about lo, and will only reset it when nums[mid] < target; in the second binary search, we only search on the right part of nums[lo], and only care about hi, which represent the end of the range. 
 
 leetcode # 300 [Longest Common Sequence](https://leetcode.com/problems/longest-increasing-subsequence/description/)
 This question can be solved by DP in O(n^2), but can be solved more elegantly using binary search O(nLgn). This is done by maintaining an array of longest sequence, and update the element with smaller value or append larger element. 
