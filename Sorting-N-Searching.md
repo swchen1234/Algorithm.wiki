@@ -40,7 +40,7 @@ Although famous for sorting by random partition.
 
 [First Bad Version](https://leetcode.com/explore/interview/card/top-interview-questions-easy/96/sorting-and-searching/774/)
 
-leetcode # 162 [Find Peak Element] (https://leetcode.com/problems/find-peak-element/description/)
+leetcode # 162 [Find Peak Element](https://leetcode.com/problems/find-peak-element/description/)
 Use Binary Search to find it in O(lgn). Every time we, compare mid with mid + 1, if mid +1 is bigger, we can imply that the peak is at right side, otherwise, it is at left side. This also works for monotonic series.
 
 leetcode #34 [Search for range] (https://leetcode.com/problems/search-for-a-range/description/)
