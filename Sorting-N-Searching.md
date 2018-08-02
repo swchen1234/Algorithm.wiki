@@ -27,6 +27,10 @@ leetcode #75 [Sort Colors](https://leetcode.com/problems/sort-colors/description
 ## 4. Merge Sort
 [Merge Sorted Array](https://leetcode.com/explore/interview/card/top-interview-questions-easy/96/sorting-and-searching/587/)
 
+## 5. Bucket Sort
+[Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/discuss/81623/Simple-C++-solution-using-hash-table-and-bucket-sort)
+First, create the hash table with element as the key, and count as the value; then convert it to a second hash table(bucket), with count as key. Then reversely visit the bucket add element to the res one by one, until the size is k.
+
 # Searching
 ## 1. binary search. 
 
