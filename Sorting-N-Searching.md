@@ -17,6 +17,7 @@ This problem is very hard for me. The solution is tricky in the sense that some 
 
 
 ## 3. Tri-Partition Problem
+This is the famous [Dutch Flag Problem](https://en.wikipedia.org/wiki/Dutch_national_flag_problem), by keeping the lower, upper and curr pointer. All elements on the left of lower and right of upper has been visited and positioned, what is left to do is swap(lower, curr) if curr < mid; swap(lower, upper) if curr > mid; else curr++.
 
 [Wiggle Sort II](https://leetcode.com/problems/wiggle-sort-ii/description/) I spent almost two half days on this question, still cannot understand the solution using the tri-partition method. To be further investigated.
 * In C++, the data structure to keep track of a sorted rolling window is through "multiset", which is implemented through a self-balanced tree(Red Black Tree).
