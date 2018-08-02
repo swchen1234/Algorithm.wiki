@@ -1,10 +1,34 @@
-# 1. Hash table 
+# Sorting
+## 1. Hash table 
 
-# 2. two pointers from the two ends of the array, swapping elements when necessary, until they meet.
+
+# 2. Perform sorting on multi-dim array based on one dimension.
+The code to compare in map / stl:
+```
+bool comparison(Interval &a, Interval &b){
+    return a.start < b.start;
+}
+sort(intervals.begin(), intervals.end(), comparison);
+``` 
+
+Leetcode #56[Merge Intervals] (https://leetcode.com/problems/merge-intervals/description/)<br/>
+Leetcode #4[Median of Two Sorted Array](https://leetcode.com/problems/median-of-two-sorted-arrays/description/)
+This problem is very hard for me. The solution is tricky in the sense that some math is needed, as well as corner case handling. The idea is very smart, we stack the two array and chop them into left half and right half. We label the starting index of the right half of two arrays to be i, j separately. Two requirements need to be met: 1) size of left half equal to size of right half. 2) all elements in left half <= elements in right half. Acknowledging this, we start by setting i to be the middle of first array, and j's value follows. if A[i - 1] > B[j], then we should have higher i and lower j. so i should be within the range of its right. and we continue search by setting i to be the middle of the range. until criteria is met.  
+
+
+# 3. Tri-Partition Problem
+
+[Wiggle Sort II](https://leetcode.com/problems/wiggle-sort-ii/description/) I spent almost two half days on this question, still cannot understand the solution using the tri-partition method. To be further investigated.
+
+### In C++, the data structure to keep track of a sorted rolling window is through "multiset", which is implemented through a self-balanced tree(Red Black Tree).
+
+# Searching
+## 1. two pointers from the two ends of the array, swapping elements when necessary, until they meet.
 
 leetcode #75 [Sort Colors] (https://leetcode.com/problems/sort-colors/description/)
 
-# 3. binary search. 
+
+# 2. binary search. 
 
 leetcode # 162 [Find Peak Element] (https://leetcode.com/problems/find-peak-element/description/)
 
@@ -28,33 +52,14 @@ int mid = (left + right)/2;
 2) use **long** instead of **int**.
 
 
-# 4. Perform sorting on multi-dim array based on one dimension.
-The code to compare in map / stl:
-```
-bool comparison(Interval &a, Interval &b){
-    return a.start < b.start;
-}
-sort(intervals.begin(), intervals.end(), comparison);
-``` 
-
-Leetcode #56[Merge Intervals] (https://leetcode.com/problems/merge-intervals/description/)<br/>
-Leetcode #4[Median of Two Sorted Array](https://leetcode.com/problems/median-of-two-sorted-arrays/description/)
-This problem is very hard for me. The solution is tricky in the sense that some math is needed, as well as corner case handling. The idea is very smart, we stack the two array and chop them into left half and right half. We label the starting index of the right half of two arrays to be i, j separately. Two requirements need to be met: 1) size of left half equal to size of right half. 2) all elements in left half <= elements in right half. Acknowledging this, we start by setting i to be the middle of first array, and j's value follows. if A[i - 1] > B[j], then we should have higher i and lower j. so i should be within the range of its right. and we continue search by setting i to be the middle of the range. until criteria is met.  
-
-# 5. Binary Search Tree
+# 3. Binary Search Tree
 
 [Count of Smaller Number After itself](https://leetcode.com/problems/count-of-smaller-numbers-after-self/description/)
 This question can be solved through constructing a binary search, when visiting each node reversely. We add a count of left subtree size in the tree node. When inserting element backward, the number of smaller number after itself = size of left size subtree + size of root(1 if element is not duplicate) + count value of recursively visit the right sub tree.
 It can also be solved through merge-sort style divide and conquer. The reason starting reversely is that, if constructing tree from left to right, then each time there is small element comes in, the worst case is to update all the previous nodes, O(n^2). 
 
 
-# 6. Binary Search on Range
+# 4. Binary Search on Range
 Besides binary Search on index, we can also perform binary search on range. The lo, hi are set to be the lowest of the array, and highest number of the array. mid is the average of the two. For example, if we want to find kth element, we can count the number of elements smaller than mid, and compare with k. if smaller than k, than we set lo = mid. Otherwise, we set hi = mid, and repeat until lo >= hi.
 
 Leetcode 378. [Find Kth smallest Element in a sorted Matrix](https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/description/) It can be solved used the algo described above.
-
-# 7. Tri-Partition Problem
-
-[Wiggle Sort II](https://leetcode.com/problems/wiggle-sort-ii/description/) I spent almost two half days on this question, still cannot understand the solution using the tri-partition method. To be further investigated.
-
-### In C++, the data structure to keep track of a sorted rolling window is through "multiset", which is implemented through a self-balanced tree(Red Black Tree).
