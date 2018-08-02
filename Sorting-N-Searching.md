@@ -21,16 +21,13 @@ This problem is very hard for me. The solution is tricky in the sense that some 
 [Wiggle Sort II](https://leetcode.com/problems/wiggle-sort-ii/description/) I spent almost two half days on this question, still cannot understand the solution using the tri-partition method. To be further investigated.
 * In C++, the data structure to keep track of a sorted rolling window is through "multiset", which is implemented through a self-balanced tree(Red Black Tree).
 
+leetcode #75 [Sort Colors](https://leetcode.com/problems/sort-colors/description/)two pointers from the two ends of the array, swapping elements when necessary, until they meet.
+
 ## 4. Merge Sort
 [Merge Sorted Array](https://leetcode.com/explore/interview/card/top-interview-questions-easy/96/sorting-and-searching/587/)
 
 # Searching
-## 1. two pointers from the two ends of the array, swapping elements when necessary, until they meet.
-
-leetcode #75 [Sort Colors] (https://leetcode.com/problems/sort-colors/description/)
-
-
-## 2. binary search. 
+## 1. binary search. 
 
 [First Bad Version](https://leetcode.com/explore/interview/card/top-interview-questions-easy/96/sorting-and-searching/774/)
 
