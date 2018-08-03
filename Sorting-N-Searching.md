@@ -81,3 +81,7 @@ It can also be solved through merge-sort style divide and conquer. The reason st
 Besides binary Search on index, we can also perform binary search on range. The lo, hi are set to be the lowest of the array, and highest number of the array. mid is the average of the two. For example, if we want to find kth element, we can count the number of elements smaller than mid, and compare with k. if smaller than k, than we set lo = mid. Otherwise, we set hi = mid, and repeat until lo >= hi.
 
 Leetcode 378. [Find Kth smallest Element in a sorted Matrix](https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/description/) It can be solved used the algo described above.
+
+## 4. Line Search
+[Search a 2D Matrix II](https://leetcode.com/explore/interview/card/top-interview-questions-medium/110/sorting-and-searching/806/)
+Starting from upper right corner, searching down and left until find.
