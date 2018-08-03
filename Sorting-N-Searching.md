@@ -49,6 +49,9 @@ Use Binary Search to find it in O(lgn). Every time we, compare mid with mid + 1,
 leetcode #34 [Search for range] (https://leetcode.com/problems/search-for-a-range/description/)
 We first find the start of the range through binary search, this time, we only care about lo, and will only reset it when nums[mid] < target; in the second binary search, we only search on the right part of nums[lo], and only care about hi, which represent the end of the range. 
 
+[Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/description/)
+Compare the mid with left and right, and decide which half is sorted. update hi or lo by comparing target with the two ends and mid.
+
 leetcode # 300 [Longest Common Sequence](https://leetcode.com/problems/longest-increasing-subsequence/description/)
 This question can be solved by DP in O(n^2), but can be solved more elegantly using binary search O(nLgn). This is done by maintaining an array of longest sequence, and update the element with smaller value or append larger element. 
 
@@ -67,14 +70,14 @@ int mid = (left + right)/2;
 2) use **long** instead of **int**.
 
 
-## 3. Binary Search Tree
+## 2. Binary Search Tree
 
 [Count of Smaller Number After itself](https://leetcode.com/problems/count-of-smaller-numbers-after-self/description/)
 This question can be solved through constructing a binary search, when visiting each node reversely. We add a count of left subtree size in the tree node. When inserting element backward, the number of smaller number after itself = size of left size subtree + size of root(1 if element is not duplicate) + count value of recursively visit the right sub tree.
 It can also be solved through merge-sort style divide and conquer. The reason starting reversely is that, if constructing tree from left to right, then each time there is small element comes in, the worst case is to update all the previous nodes, O(n^2). 
 
 
-## 4. Binary Search on Range
+## 3. Binary Search on Range
 Besides binary Search on index, we can also perform binary search on range. The lo, hi are set to be the lowest of the array, and highest number of the array. mid is the average of the two. For example, if we want to find kth element, we can count the number of elements smaller than mid, and compare with k. if smaller than k, than we set lo = mid. Otherwise, we set hi = mid, and repeat until lo >= hi.
 
 Leetcode 378. [Find Kth smallest Element in a sorted Matrix](https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/description/) It can be solved used the algo described above.
