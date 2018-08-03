@@ -14,10 +14,6 @@ sort(intervals.begin(), intervals.end(), comparison);
 [Merge Intervals](https://leetcode.com/explore/interview/card/top-interview-questions-medium/110/sorting-and-searching/803/)
 This is not as hard as it seems. Not even using divide and conquer. Just sort the element by the first value, and visit each element one by one. if the next start is smaller than the current end, then update end. otherwise, create new interval.
 
-Leetcode #4[Median of Two Sorted Array](https://leetcode.com/problems/median-of-two-sorted-arrays/description/)
-This problem is very hard for me. The solution is tricky in the sense that some math is needed, as well as corner case handling. The idea is very smart, we stack the two array and chop them into left half and right half. We label the starting index of the right half of two arrays to be i, j separately. Two requirements need to be met: 1) size of left half equal to size of right half. 2) all elements in left half <= elements in right half. Acknowledging this, we start by setting i to be the middle of first array, and j's value follows. if A[i - 1] > B[j], then we should have higher i and lower j. so i should be within the range of its right. and we continue search by setting i to be the middle of the range. until criteria is met.  
-
-
 ## 3. Tri-Partition Problem
 This is the famous [Dutch Flag Problem](https://en.wikipedia.org/wiki/Dutch_national_flag_problem), by keeping the lower, upper and curr pointer. All elements on the left of lower and right of upper has been visited and positioned, what is left to do is swap(lower, curr) if curr < mid; swap(lower, upper) if curr > mid; else curr++.
 
@@ -55,8 +51,8 @@ Compare the mid with left and right, and decide which half is sorted. update hi 
 leetcode # 300 [Longest Common Sequence](https://leetcode.com/problems/longest-increasing-subsequence/description/)
 This question can be solved by DP in O(n^2), but can be solved more elegantly using binary search O(nLgn). This is done by maintaining an array of longest sequence, and update the element with smaller value or append larger element. 
 
-[Median of Two Sorted Arrays](https://leetcode.com/articles/median-of-two-sorted-arrays/)
-This is very tricky. The key point is to separate the two arrays to left part and right part. All elements in left are smaller than right. find the partition generate equal size of left and right part. when i is fixed, j is determined by ( m + n + 1) / 2 - i. So only search i is enough and this is done by binary search.
+Leetcode #4[Median of Two Sorted Array](https://leetcode.com/problems/median-of-two-sorted-arrays/description/)
+This problem is very hard for me. The solution is tricky in the sense that some math is needed, as well as corner case handling. The idea is very smart, we stack the two array and chop them into left half and right half. We label the starting index of the right half of two arrays to be i, j separately. Two requirements need to be met: 1) size of left half equal to size of right half. 2) all elements in left half <= elements in right half. Acknowledging this, we start by setting i to be the middle of first array, when i is fixed, j is determined by ( m + n + 1) / 2 - i. So only search i is enough and this is done by binary search. if A[i - 1] > B[j], then we should have higher i and lower j. so i should be within the range of its right. and we continue search by setting i to be the middle of the range. until criteria is met.  
 
 **_To prevent from overflow, few tricks can be used in Binary Search:_**
 
