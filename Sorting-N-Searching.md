@@ -11,7 +11,9 @@ bool comparison(Interval &a, Interval &b){
 sort(intervals.begin(), intervals.end(), comparison);
 ``` 
 
-Leetcode #56[Merge Intervals] (https://leetcode.com/problems/merge-intervals/description/)<br/>
+[Merge Intervals](https://leetcode.com/explore/interview/card/top-interview-questions-medium/110/sorting-and-searching/803/)
+This is not as hard as it seems. Not even using divide and conquer. Just sort the element by the first value, and visit each element one by one. if the next start is smaller than the current end, then update end. otherwise, create new interval.
+
 Leetcode #4[Median of Two Sorted Array](https://leetcode.com/problems/median-of-two-sorted-arrays/description/)
 This problem is very hard for me. The solution is tricky in the sense that some math is needed, as well as corner case handling. The idea is very smart, we stack the two array and chop them into left half and right half. We label the starting index of the right half of two arrays to be i, j separately. Two requirements need to be met: 1) size of left half equal to size of right half. 2) all elements in left half <= elements in right half. Acknowledging this, we start by setting i to be the middle of first array, and j's value follows. if A[i - 1] > B[j], then we should have higher i and lower j. so i should be within the range of its right. and we continue search by setting i to be the middle of the range. until criteria is met.  
 
@@ -26,6 +28,7 @@ leetcode #75 [Sort Colors](https://leetcode.com/problems/sort-colors/description
 
 ## 4. Merge Sort
 [Merge Sorted Array](https://leetcode.com/explore/interview/card/top-interview-questions-easy/96/sorting-and-searching/587/)
+
 
 ## 5. Bucket Sort
 [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/discuss/81623/Simple-C++-solution-using-hash-table-and-bucket-sort)
