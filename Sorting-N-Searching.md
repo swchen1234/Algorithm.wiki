@@ -55,6 +55,9 @@ Compare the mid with left and right, and decide which half is sorted. update hi 
 leetcode # 300 [Longest Common Sequence](https://leetcode.com/problems/longest-increasing-subsequence/description/)
 This question can be solved by DP in O(n^2), but can be solved more elegantly using binary search O(nLgn). This is done by maintaining an array of longest sequence, and update the element with smaller value or append larger element. 
 
+[Median of Two Sorted Arrays](https://leetcode.com/articles/median-of-two-sorted-arrays/)
+This is very tricky. The key point is to separate the two arrays to left part and right part. All elements in left are smaller than right. find the partition generate equal size of left and right part. when i is fixed, j is determined by ( m + n + 1) / 2 - i. So only search i is enough and this is done by binary search.
+
 **_To prevent from overflow, few tricks can be used in Binary Search:_**
 
 1)
