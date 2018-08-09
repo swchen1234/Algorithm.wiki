@@ -5,6 +5,9 @@ Mark out multipliers from the bottom up.
 [Fraction to Recurring Decimal](https://leetcode.com/explore/interview/card/top-interview-questions-medium/113/math/821/)
 This is an unpleasant experience.
 
+[Evaluate Reverse Polish Notation](https://leetcode.com/explore/interview/card/top-interview-questions-medium/114/others/823/)
+Use a stack to do the work.
+
 [Largest Number](https://leetcode.com/explore/interview/card/top-interview-questions-hard/123/math/872/)
 Intuitively, sort the element from big to small. But 9 will still be smaller than 12. A smart comparison function is compare s1 + s2 vs s2 + s1. Finally, handle the trailing zeros.
 
@@ -17,6 +20,21 @@ This is sort of brute force. compute the slopes of all pair from i = 1... N, j =
 cnt += x&1 every time and x >> 1. 
 
 [Hamming Distance](https://leetcode.com/explore/interview/card/top-interview-questions-easy/99/others/762/)
-while(n) { n &=(n - 1); cnt++;}  can be used to count the number of bit 1 in n.
+while(n) { n &=(n - 1); cnt++;}  can be used to count the number of bit 1 in n, since n &=(n - 1) clear the last 1 in n.
+
+[Reverse Bits](https://leetcode.com/explore/interview/card/top-interview-questions-easy/99/others/648/)
+n >> 1; and reverse << 1 at the same time.
+
+[Sum of Two Integers](https://leetcode.com/explore/interview/card/top-interview-questions-medium/114/others/822/)
+a ^ b represent sum of a, and b without carry; (a & b) << 1 represent carry of sum. repeat until carry is zero.
+
+## Other Others
+[Majority Elements](https://leetcode.com/explore/interview/card/top-interview-questions-medium/114/others/824/)
+This equals to draw line x-y panel, if same as current majority cnt++, else cnt--; when cnt < 0, reset majority.
+
+[Task Scheduler](https://leetcode.com/explore/interview/card/top-interview-questions-medium/114/others/826/)
+This is also majority count problem. The least steps is mostly decided by the count of the element appears most, lower bounded by the number of tasks(this happens when if count other than majority dominate cooldown). Also, when there is tie of majority element, the last line of task needs to handle it specifically.
+
+
 
 
