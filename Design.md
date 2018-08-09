@@ -17,3 +17,8 @@ Use a stack to store the element at initialzation reversely. When call hasNext, 
 [Shuffle An Array](https://leetcode.com/explore/interview/card/top-interview-questions-easy/98/design/670/)
 In order to reset, need to maintain both curr array and orig array.
 
+[Min Stack](https://leetcode.com/explore/interview/card/top-interview-questions-easy/98/design/562/)
+Similar to shuffle array, need to maintain both stack and min Stack.
+
+[Serialize and Deserialize Binary Tree](https://leetcode.com/explore/interview/card/top-interview-questions-medium/112/design/812/)
+Use a queue to serialize a tree, each time pop out a node, add to string and push its children to the series; Also use a queue to deserialize, push the first number to the queue, then each time pop out the front of the queue, assign the stoi(strNum) to the children of the node, and push these children to the queue.
