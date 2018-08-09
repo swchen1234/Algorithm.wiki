@@ -13,3 +13,7 @@ Two easy data structure can keep it i O(lgn) time. (1) Through two heaps, one mi
 
 [Flatten Nested List Iterator](https://leetcode.com/problems/flatten-nested-list-iterator/description/)
 Use a stack to store the element at initialzation reversely. When call hasNext, if the top is a list, then pop out the list and push all its element back to stack, if the top element is still a list, then do the same thing, until the tap of the stack is an integer. When call getnext, just return the top of the stack(it is guaranteed to be an integer. 
+
+[Shuffle An Array](https://leetcode.com/explore/interview/card/top-interview-questions-easy/98/design/670/)
+In order to reset, need to maintain both curr array and orig array.
+
