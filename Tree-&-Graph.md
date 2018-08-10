@@ -28,6 +28,10 @@ If both left kid and right kid return itself, then return root; If one return, t
 [Binary Tree Maximum Path Sum](https://leetcode.com/explore/interview/card/top-interview-questions-hard/118/trees-and-graphs/845/)
 The maximal path is either from top to down path, or a path with highest node in the middle. During recursion, return the max path starting from the node, and update the maxValue = max(maxValue, path from the node, pathLeft + node->val + pathRight).
 
+[Inorder Successor in BST](https://leetcode.com/problems/inorder-successor-in-bst/description/)
+This can be solved very succinctly by only updating the successor when searching left.
+
+
 ## 2. Queue Approach
 
 [Binary Tree Level Order Traverse](https://leetcode.com/problems/binary-tree-level-order-traversal/description/)
