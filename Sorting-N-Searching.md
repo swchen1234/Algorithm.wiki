@@ -14,6 +14,10 @@ sort(intervals.begin(), intervals.end(), comparison);
 [Merge Intervals](https://leetcode.com/explore/interview/card/top-interview-questions-medium/110/sorting-and-searching/803/)
 This is not as hard as it seems. Not even using divide and conquer. Just sort the element by the first value, and visit each element one by one. if the next start is smaller than the current end, then update end. otherwise, create new interval.
 
+[Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii/description/)
+Use a min heap to keep track the open rooms and each meeting end time.
+
+
 ## 3. Tri-Partition Problem
 This is the famous [Dutch Flag Problem](https://en.wikipedia.org/wiki/Dutch_national_flag_problem), by keeping the lower, upper and curr pointer. All elements on the left of lower and right of upper has been visited and positioned, what is left to do is swap(lower, curr) if curr < mid; swap(lower, upper) if curr > mid; else curr++.
 
