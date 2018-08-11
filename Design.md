@@ -14,6 +14,10 @@ Two easy data structure can keep it i O(lgn) time. (1) Through two heaps, one mi
 [Flatten Nested List Iterator](https://leetcode.com/problems/flatten-nested-list-iterator/description/)
 Use a stack to store the element at initialzation reversely. When call hasNext, if the top is a list, then pop out the list and push all its element back to stack, if the top element is still a list, then do the same thing, until the tap of the stack is an integer. When call getnext, just return the top of the stack(it is guaranteed to be an integer. 
 
+[Flatten 2D vector](https://leetcode.com/problems/flatten-2d-vector/description/)
+It is trivial to use a queue to implement. But the question ask to use iterator instead, which I haven't figure out how.
+
+
 [Shuffle An Array](https://leetcode.com/explore/interview/card/top-interview-questions-easy/98/design/670/)
 In order to reset, need to maintain both curr array and orig array.
 
@@ -22,3 +26,6 @@ Similar to shuffle array, need to maintain both stack and min Stack.
 
 [Serialize and Deserialize Binary Tree](https://leetcode.com/explore/interview/card/top-interview-questions-medium/112/design/812/)
 Use a queue to serialize a tree, each time pop out a node, add to string and push its children to the series; Also use a queue to deserialize, push the first number to the queue, then each time pop out the front of the queue, assign the stoi(strNum) to the children of the node, and push these children to the queue.
+
+[Design Tic-Tac-Toe](https://leetcode.com/problems/design-tic-tac-toe/)
+One smart way is just store the number of player 1 per row, col, (anti)diag. When meet player 2's move, reduce the values by 1. if find some row/col/diag with sum == size or sum == -1 * size, return either player 1 or player 2.
