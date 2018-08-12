@@ -55,6 +55,8 @@ This can be solved with a stack containing all elements to be added, when encoun
 [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/description/)
 This is solved super smart through deque, which only contains the potential maximal index in the deque. The front will pop out those passed by the moving window, while the back will pop out those smaller than the new element, since they will never become the max after seeing the new element.
 
+[Longest Substring with At Most K Distinct Characters](https://leetcode.com/problems/longest-substring-with-at-most-k-distinct-characters/description/)
+Again, using two pointers to represent sliding window. No need to use a set and a count vector to represent the unique elements. A count vector is enough. 
 
 ## 4. Rotation Problems
 
