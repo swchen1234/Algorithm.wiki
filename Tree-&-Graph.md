@@ -121,6 +121,9 @@ This can also be solved via Kahn's algo, by only adding the nodes with no incomi
 [Longest Increasing Path in a Matrix](https://leetcode.com/problems/longest-increasing-path-in-a-matrix/description/)
 Go through each element find the shortest path starting from it and memorize it. 
 
+[Alien Dictionary](https://leetcode.com/problems/alien-dictionary/description/)
+Create node graph by comparing the character order of adjacent words, including node precede itself. Then simply apply topo sort on the created graph.
+
 ## Color Print Problems
 [Number of Islands]
 Traverse all nodes, when meet island, add cnt by one and paint all adjacent islands to zero. continue Traverse.
