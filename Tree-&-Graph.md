@@ -3,7 +3,7 @@
 Tree is a special type of graphs, so the two usual techniques used to traverse a graph(DFS & BFS) are also applicable to trees.
 
 
-## 1. Recursion 
+## 1. Binary Search Tree
 
 [Max Depth](https://leetcode.com/explore/interview/card/top-interview-questions-easy/94/trees/555/)
 
@@ -56,6 +56,15 @@ This can be solved very elegantly by iterating through each level, each time mov
 It is better to use treeNote *prev as the starting previous node, instead of INT_MIN, INT_MAX, otherwise, you will easily ends up writing long code fixing bugs.
 
 [Validate BST](https://leetcode.com/explore/interview/card/top-interview-questions-easy/94/trees/625/)
+
+## 5. Binary Index Tree & Segment Tree
+Binary Index Tree use bit feature to store the sum up to index i. 
+Segment Tree store the sum with range [i, j].
+
+[Range Sum Query - Mutable](https://leetcode.com/problems/range-sum-query-mutable/description/)
+
+[Range Sum Query 2D - Mutable](https://leetcode.com/problems/range-sum-query-2d-mutable/description/)
+This is 2D vairants.
 
 # Graph
 ## Shortest Path between two nodes
