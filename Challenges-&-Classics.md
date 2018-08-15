@@ -17,6 +17,12 @@ The problem can also be solved through divide and conquer by keep tracking of th
 
 [Largest Rectangle in Histogram](https://leetcode.com/explore/interview/card/top-interview-questions-hard/124/others/877/)This is a tricky one, can be solved using stack in O(N). At all times, we maintain the stack only contained sorted elements with biggest on top. We visit each rectangle and pushed into stack exactly once, if it is smaller than the top of the stack, in order to maintain the stack sorted, we need to pop out all elements bigger than it until we are able push it into the stack. each time we pop out elements, we calculate the area under it. Actually, we are getting the maximal rectangle with this element as the smallest height. Finally, we handle the remaining elements in the stack, they are all ending in the last right side. 
 
+[Maximal Rectangle](https://leetcode.com/problems/maximal-rectangle/description/)
+Can be solved by DP by going through each row, keep track left most, right most and height for each column. left[c] represent the left most column if the rectangle contains the consecutive bin above matrix[r][c], and height[c] also represent the length of the consecutive bin above matrix[r][c];
+Can also be solved similarly as largest Rectangle in Histogram by considering each row as the ground level, construct the largest histogram on to this level. So it equals solve the largest histogram row number of times.
+
+
+
 ## Sorting Problems
 [Queue Reconstruction by Height](https://leetcode.com/problems/queue-reconstruction-by-height/description/)
 This question can be solved elegantly through a tricky way. The key point is to think reversely and use the fact that inserting short person won't impact the second value of higher person, but the opposite is not true. So we will construct the queue from the tallest person first.
