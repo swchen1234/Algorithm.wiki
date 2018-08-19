@@ -155,3 +155,7 @@ For example:
 
 [Longest Palindromic Subsequence](https://leetcode.com/problems/longest-palindromic-subsequence/description/)
 (the first dim record the starting index, the second dim record the ending index)
+
+### 8. Others
+[Sentence Screen Fitting](https://leetcode.com/problems/sentence-screen-fitting/description/)
+This is solved super smart by memorizing the dp[word index starting current row] = word index starting next row. And the dp table is also created by a very smart rolling window approach.
