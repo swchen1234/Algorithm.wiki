@@ -103,6 +103,10 @@ I created a 2D DP array to cache the subtree root initially, but it doesn't work
 [Word Break II](https://leetcode.com/problems/word-break-ii/description/)
 ReConstruct the optimal solution from the dp[] created in Word break. So basically brute force. Not sure if any better solution.
 
+[Bond Enemy](https://leetcode.com/problems/bomb-enemy/description/)
+For each empty cell, we need to count the number of reachable enemy along row and col, The key point is to realize that we enermies between any two walls will be the same, So no need to update the enermy row; Same logic applies to cols. the count of enermies along rows and cols for each cell is cached, so => DP
+As a matter of fact, the more space DP representation can be rowCnt[i][j] = max(rowCnt[i][j-1] if grid[i][j-1] is not wall, 0)
+
 ### 3. inputs questions are two strings, the subproblem can reduced to s1[:i], s2[:j], hence it turns into a 2-dim dp matrix. 
 
 [Longest Common Sequence](https://www.geeksforgeeks.org/longest-common-subsequence/)
