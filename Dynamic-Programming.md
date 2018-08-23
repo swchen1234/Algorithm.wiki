@@ -167,3 +167,8 @@ For example:
 ### 8. Others
 [Sentence Screen Fitting](https://leetcode.com/problems/sentence-screen-fitting/description/)
 This is solved super smart by memorizing the dp[word index starting current row] = word index starting next row. And the dp table is also created by a very smart rolling window approach.
+
+[Maximum Sum of 3 Non-Overlapping Subarrays](https://leetcode.com/problems/maximum-sum-of-3-non-overlapping-
+subarrays/description/)
+I am even not sure if this question falls into DP. The key is to reduce the problem from searching optimal i, j, l to just searching the middle index j and caching the position of largest left window before index j and the position of largest left window after index j.
+
