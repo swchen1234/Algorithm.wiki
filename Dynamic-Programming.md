@@ -107,6 +107,9 @@ ReConstruct the optimal solution from the dp[] created in Word break. So basical
 For each empty cell, we need to count the number of reachable enemy along row and col, The key point is to realize that we enermies between any two walls will be the same, So no need to update the enermy row; Same logic applies to cols. the count of enermies along rows and cols for each cell is cached, so => DP
 As a matter of fact, the more space DP representation can be rowCnt[i][j] = max(rowCnt[i][j-1] if grid[i][j-1] is not wall, 0)
 
+[Minimum Window Subsequence](https://leetcode.com/problems/minimum-window-subsequence/description/)
+This is a hard question, but still can be solved with traditional dp. dp[i][j] represent the starting Idx of the matching if T[:j] is a subsequent of S[:i] and T[j] == S[i]. The remaining is just update the dp value by row. 
+
 ### 3. inputs questions are two strings, the subproblem can reduced to s1[:i], s2[:j], hence it turns into a 2-dim dp matrix. 
 
 [Longest Common Sequence](https://www.geeksforgeeks.org/longest-common-subsequence/)
