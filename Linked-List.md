@@ -18,6 +18,11 @@ return false when fast ptr reaches the end.
 [Intersection of Two Linked Lists](https://leetcode.com/explore/interview/card/top-interview-questions-medium/107/linked-list/785/)
 This is classics. Move the fast pointer to the start of slow pts, they are guaranteed to meet if there is intersection.
 
+3. Two pointers starts from the beginning same time. One pointer stops at some condition, while the other only go through the list one time.
+
+[Plus One Linked List](https://leetcode.com/problems/plus-one-linked-list/description/)
+It takes me a while to figure it right. the key point is have the toAdd pointer always precede the running pointer, until the running pointer hits the end. if running pointer meets 9, than toAdd pointer will stops before 9 starts and running pointer will end after 9 stops.
+
 
 ## 2. dummy node trick
 Nearly 90% of the linked list question is solved with this trick.
