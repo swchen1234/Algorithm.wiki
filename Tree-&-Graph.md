@@ -71,6 +71,9 @@ public List<Integer> inorderTraversal(TreeNode root) {
 
 This can be solved very elegantly by iterating through each level, each time moving the parent in the top level, while connected the children at the next level until reach the each of the parent row, then the children's row become the parent row, and connect the next level grandchildren's row. Recursion approach also works.
 
+[Populating Next Right Pointers in Each Node II](https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/description/)
+Very similar to the previous question. But I couldn't figure out a way to solve it recursively, since only BFS instead DFS is applicable here.
+
 ### corner cases handling
 It is better to use treeNote *prev as the starting previous node, instead of INT_MIN, INT_MAX, otherwise, you will easily ends up writing long code fixing bugs.
 
