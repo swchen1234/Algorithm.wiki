@@ -16,21 +16,22 @@ keep track of last visited node in order traverse; This can also be solved by In
 [Convert Sorted Array to BST](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/description/)
 Recursion by picking up the median element each time.
 
-[Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/explore/interview/card/top-interview-questions-medium/108/trees-and-graphs/788/)
-Solved it recursively by finding the root node in Inorder array, and break it to two halves.
-
 [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/description/)
 In order traverse, each visit reduce the global count by one. If called often, add the count filed in the node.
 
+
+[Inorder Successor in BST](https://leetcode.com/problems/inorder-successor-in-bst/description/)
+This can be solved very succinctly by only updating the successor when searching left.
+
+## 2. Binary Tree
 [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/description/)
 If both left kid and right kid return itself, then return root; If one return, then return the one; stops when root equal either of the two given nodes or root is empty.
 
 [Binary Tree Maximum Path Sum](https://leetcode.com/explore/interview/card/top-interview-questions-hard/118/trees-and-graphs/845/)
 The maximal path is either from top to down path, or a path with highest node in the middle. During recursion, return the max path starting from the node, and update the maxValue = max(maxValue, path from the node, pathLeft + node->val + pathRight).
 
-[Inorder Successor in BST](https://leetcode.com/problems/inorder-successor-in-bst/description/)
-This can be solved very succinctly by only updating the successor when searching left.
-
+[Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/explore/interview/card/top-interview-questions-medium/108/trees-and-graphs/788/)
+Solved it recursively by finding the root node in Inorder array, and break it to two halves.
 
 ## 2. Queue Approach
 
