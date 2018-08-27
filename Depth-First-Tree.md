@@ -27,6 +27,9 @@ _Although can be viewed as the stack implementation, it is much easier to realiz
 [Longest Increasing Path in a Matrix](https://leetcode.com/problems/longest-increasing-path-in-a-matrix/description/)
 (Simply DFS recursion with memorization.)
 
+[Walls and Gates](https://leetcode.com/problems/walls-and-gates/description/)
+Can also be solved by DFS. The key is to start searching from gate. 
+
 ### 2. Tree problem.
 
 [Path Sum](https://leetcode.com/problems/path-sum/description/)
