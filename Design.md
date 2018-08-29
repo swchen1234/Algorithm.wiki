@@ -29,3 +29,7 @@ Use a queue to serialize a tree, each time pop out a node, add to string and pus
 
 [Design Tic-Tac-Toe](https://leetcode.com/problems/design-tic-tac-toe/)
 One smart way is just store the number of player 1 per row, col, (anti)diag. When meet player 2's move, reduce the values by 1. if find some row/col/diag with sum == size or sum == -1 * size, return either player 1 or player 2.
+
+[Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/description/)
+Use a substring length as a prefix when concatenating, also these length needs to be unified to the same length.
+
