@@ -53,7 +53,7 @@ Another thing to keep in mind is every time we compare <= instead of <, because 
 This can be solved with a stack containing all elements to be added, when encounter a * or /, pop out the top, perform operation and push back to the stack. Can be further optimized by removing the stack.
 
 [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/description/)
-This is solved super smart through deque, which only contains the potential maximal index in the deque. The front will pop out those passed by the moving window, while the back will pop out those smaller than the new element, since they will never become the max after seeing the new element.
+This is solved super smart through deque, which only contains the potential maximal index in the deque. The front will pop out those passed by the moving window, while the back will pop out those smaller than the new element, since they will never become the max after seeing the new element. It can also be solved through multiset in C++ and heap.
 
 [Longest Substring with At Most K Distinct Characters](https://leetcode.com/problems/longest-substring-with-at-most-k-distinct-characters/description/)
 Again, using two pointers to represent sliding window. No need to use a set and a count vector to represent the unique elements. A count vector is enough. 
