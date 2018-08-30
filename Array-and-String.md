@@ -138,8 +138,8 @@ Each value corresponding to the product of its left accumulative and right accum
 [Spiral Matrix](https://leetcode.com/submissions/detail/157593105/)
 Four position boundary are used, top, down, left, right. First iterator outside circle, then second outside circle and so on. until top < down || left > right.
 
-[Find the Duplicated Number](https://leetcode.com/explore/interview/card/top-interview-questions-hard/116/array-and-strings/834/)
-This is actually a linked list cycle detection question. Famous Algo: Floyd Tortoise and Hare.
+[Find the Duplicate Number](https://leetcode.com/explore/interview/card/top-interview-questions-hard/116/array-and-strings/834/)
+This is actually a question looking for the start of the cycle. Famous Algo: Floyd Tortoise and Hare, where a hare and a tortoise pointer is used. when the two meet, move the hare to the beginning and let them move at the same speed until meets again.
 
 [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/)
 This can be solved multiple approaches, including horizontal scan, vertical scan, Divide & Conquer, Binary Search, Trie. 
