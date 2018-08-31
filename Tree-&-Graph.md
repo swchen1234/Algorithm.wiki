@@ -19,9 +19,11 @@ Recursion by picking up the median element each time.
 [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/description/)
 In order traverse, each visit reduce the global count by one. If called often, add the count filed in the node.
 
-
 [Inorder Successor in BST](https://leetcode.com/problems/inorder-successor-in-bst/description/)
 This can be solved very succinctly by only updating the successor when searching left.
+
+[Closest Binary Search Tree Value](https://leetcode.com/problems/closest-binary-search-tree-value/description/)
+searched down the BST and compare the difference between target and node value for each node passed.
 
 ## 2. Binary Tree
 [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/description/)
