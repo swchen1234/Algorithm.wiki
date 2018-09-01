@@ -106,9 +106,12 @@ Use Two Queues to store the frontier nodes of the two ends. In each iteration, o
 
 Two Steps:<br/>
 1. ** Find ** Initiate the leader vector with each node pointing to itself, update the leader later.
-2. ** Union** When meeting an edge connecting two groups, update the leader of the smaller group to be the leader of the bigger group.
+2. ** Union** When meeting an edge connecting two groups, update the leader of the smaller group to be the leader of the other group.
 
 [Friend Circle](https://leetcode.com/problems/friend-circles/description/)This problem can be solved both through DFS and Union-Find. When use DFS, use a visited node to keep track of node visited; When use Union-Find, initiate the group number to be the number of nodes, reduce the group number by one when doing union.
+
+[Graph Valid Tree](https://leetcode.com/problems/graph-valid-tree/description/)
+Solved using almost the same algo.
 
 ```
 for edge in edges:
