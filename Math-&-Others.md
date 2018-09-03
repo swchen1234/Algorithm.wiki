@@ -36,7 +36,7 @@ This equals to draw line x-y panel, if same as current majority cnt++, else cnt-
 This is also majority count problem. The least steps is mostly decided by the count of the element appears most, lower bounded by the number of tasks(this happens when if count other than majority dominate cooldown). Also, when there is tie of majority element, the last line of task needs to handle it specifically.
 
 [Finding Celebrity](https://leetcode.com/problems/find-the-celebrity/description/)
-The key point is to realize that there can be at most one celebrity. Acknowledging this, find the potential celebrity candidate, and verify whether it is a real celebrity.
+The key point is to realize that there can be at most one celebrity. Acknowledging this, find the potential celebrity candidate, and verify whether it is a real celebrity. To find the potential celeb, no need to create the bool array, only maintain one celb candidate is enough, iterate i = 1...n, when find knows(celb, i), replace celb with i, continue the i ieration without reset i.
 
 
 
