@@ -32,35 +32,6 @@ while(!q.empty()){
    }
 ```
 
-### Pseudo-code for Bi-Directional Search:
-_1. Node that use two sets instead of queue, because it is easier for us to check if one node in one set is present in the other._
-
-_2. One trick is always search the smaller set by swapping the two sets._
-
-
-```C++
-set<> start, end;
-set<> visited;
-start.insert(root);
-end.insert(target);
-visited[root] = true;
-visited[target] = true;
-
-while(!start.empty()){
-    if(start.size() < end.size())
-       swap(start, end);
-    set<> temp;
-    for(node in start){
-        if(node in end)
-           return;
-        if(visited[node] == false)
-             foo(each);
-             visited[node] = true;
-        }
-    }
-}
-```
-
 ### 1. Find Minimal Path between two points without edge weight
 This kind of question can often be solved using bi-direction method, which reduce the time from O(e^d) to O(e^(d/2)), where e is the maximal edges connected to each node, d is the length of shortest path.
 
@@ -92,3 +63,39 @@ For these kind of problem, we first create map containing the starting points an
 Then we start with all points with no ingoing edges or only one edge, populating them into a queue, each time pop out an element, remove all edge connecting to this element(updating the map), if the connected element has one edge now, then populate into the queue, until the queue is empty.
 
 [Minimum Height Tree](https://leetcode.com/problems/minimum-height-trees/description/)
+
+### 5. Bidirectional BFS
+
+This is Cool. The time complexity is reduced from O(k^d) to 2 * O(k ^ (d/2)).
+
+#### Pseudo-code for Bi-Directional Search:
+_1. Node that use two sets instead of queue, because it is easier for us to check if one node in one set is present in the other._
+
+_2. One trick is always search the smaller set by swapping the two sets._
+
+
+```C++
+set<> start, end;
+set<> visited;
+start.insert(root);
+end.insert(target);
+visited[root] = true;
+visited[target] = true;
+
+while(!start.empty()){
+    if(start.size() < end.size())
+       swap(start, end);
+    set<> temp;
+    for(node in start){
+        if(node in end)
+           return;
+        if(visited[node] == false)
+             foo(each);
+             visited[node] = true;
+        }
+    }
+}
+```
+
+
+[Word Ladder II](https://leetcode.com/problems/word-ladder-ii/description/) This of course can be solved by two-way BFS. however, i had a hard time constructing the path, so I ends up solved it with one-way BFS and construct the path with backtracking.
