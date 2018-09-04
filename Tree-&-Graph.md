@@ -126,6 +126,13 @@ for edge in edges:
 int findTopLeader(int idx, vector<int> &leader){
    while(leader[idx] != idx)
         idx = leader[idx];
+        // set all the leader of all index along the path to be idx, which can tremendously boost speed.
+        int nextIdx;
+        while(leader[origIdx] != idx){
+            nextIdx = leader[origIdx];
+            leader[origIdx] = idx;
+            origIdx = nextIdx;
+        }   
     return idx;
 }
 ```
