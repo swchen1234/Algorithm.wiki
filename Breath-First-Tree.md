@@ -97,5 +97,7 @@ while(!start.empty()){
 }
 ```
 
+[Word Ladder](https://leetcode.com/explore/interview/card/top-interview-questions-hard/118/trees-and-graphs/842/)
+Use Two Queues to store the frontier nodes of the two ends. In each iteration, only traverse the queue with less elements.
 
 [Word Ladder II](https://leetcode.com/problems/word-ladder-ii/description/) This of course can be solved by two-way BFS. however, i had a hard time constructing the path, so I ends up solved it with one-way BFS and construct the path with backtracking.
