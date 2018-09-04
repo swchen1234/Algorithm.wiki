@@ -126,13 +126,6 @@ for edge in edges:
 int findTopLeader(int idx, vector<int> &leader){
    while(leader[idx] != idx)
         idx = leader[idx];
-// set all leader along the searching path to be idx
-        int nextIdx;
-        while(leader[origIdx] != idx){
-            nextIdx = leader[origIdx];
-            leader[origIdx] = idx;
-            origIdx = nextIdx;
-        }   
     return idx;
 }
 ```
