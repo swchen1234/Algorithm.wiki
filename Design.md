@@ -27,6 +27,9 @@ Similar to shuffle array, need to maintain both stack and min Stack.
 [Serialize and Deserialize Binary Tree](https://leetcode.com/explore/interview/card/top-interview-questions-medium/112/design/812/)
 Use a queue to serialize a tree, each time pop out a node, add to string and push its children to the series; Also use a queue to deserialize, push the first number to the queue, then each time pop out the front of the queue, assign the stoi(strNum) to the children of the node, and push these children to the queue.
 
+[Serialize and Deserialize BST](https://leetcode.com/problems/serialize-and-deserialize-bst/description/)
+This is easier than the previous one, since a BST can be represented as a preorder string uniquely. To further save memory, use 4 byte to encode int, instead of use comma. (See https://leetcode.com/problems/serialize-and-deserialize-bst/discuss/93167/Concise-C++-19ms-solution-beating-99.4)
+
 [Design Tic-Tac-Toe](https://leetcode.com/problems/design-tic-tac-toe/)
 One smart way is just store the number of player 1 per row, col, (anti)diag. When meet player 2's move, reduce the values by 1. if find some row/col/diag with sum == size or sum == -1 * size, return either player 1 or player 2.
 
