@@ -25,6 +25,9 @@ This can be solved very succinctly by only updating the successor when searching
 [Closest Binary Search Tree Value](https://leetcode.com/problems/closest-binary-search-tree-value/description/)
 searched down the BST and compare the difference between target and node value for each node passed.
 
+[Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator/description/)
+Use a stack to store the node to be returned next. 
+
 ## 2. Binary Tree
 [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/description/)
 If both left kid and right kid return itself, then return root; If one return, then return the one; stops when root equal either of the two given nodes or root is empty.
