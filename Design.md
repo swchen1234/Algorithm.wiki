@@ -36,3 +36,5 @@ One smart way is just store the number of player 1 per row, col, (anti)diag. Whe
 [Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/description/)
 Use a substring length as a prefix when concatenating, also these length needs to be unified to the same length.
 
+[Design Hit Counter](https://leetcode.com/problems/design-hit-counter/description/)
+I use a queue to cache hit time within the 300 window, while use a dictionary to track the hit frequency at each time.
