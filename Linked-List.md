@@ -29,12 +29,22 @@ This is inspired by Plus One Linked List by keep tracking of the last not-9 posi
 ## 2. dummy node trick
 Nearly 90% of the linked list question is solved with this trick.
 ```       
+// if needs to return dummy
 ListNode* func(){
-    ListNode *dummy = new ListNode(0);
-    ListNode *tail = &dummy;
+    ListNode *dummy = new ListNode(0); 
+    ListNode *tail = dummy;
     '''
     return dummy->next;
 }
+
+// if doesn't need to return dummy
+ListNode* func(){
+    ListNode dummy(0); 
+    ListNode *tail = &dummy;
+    '''
+    return dummy.next;
+}
+
 ```
 [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/description/)
 
