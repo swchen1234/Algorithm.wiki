@@ -31,7 +31,7 @@ Nearly 90% of the linked list question is solved with this trick.
 ```       
 ListNode* func(){
     ListNode *dummy = new ListNode(0);
-    *tail = &dummy;
+    ListNode *tail = &dummy;
     '''
     return dummy->next;
 }
