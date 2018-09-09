@@ -23,12 +23,14 @@ This is classics. Move the fast pointer to the start of slow pts, they are guara
 [Plus One Linked List](https://leetcode.com/problems/plus-one-linked-list/description/)
 It takes me a while to figure it right. the key point is have the toAdd pointer always precede the running pointer, until the running pointer hits the end. if running pointer meets 9, than toAdd pointer will stops before 9 starts and running pointer will end after 9 stops.
 
+[Add Two Numbers II](https://leetcode.com/problems/add-two-numbers-ii/description/)
+This is inspired by Plus One Linked List by keep tracking of the last not-9 position and current position. Of course, the problem needs to be start with count the difference of the two LL and swap them to make sure the first LL is always longer.
 
 ## 2. dummy node trick
 Nearly 90% of the linked list question is solved with this trick.
 ```       
-int func(){
-    ListNode dummy(INT_MIN);
+ListNode* func(){
+    ListNode *dummy = new ListNode(0);
     *tail = &dummy;
     '''
     return dummy->next;
