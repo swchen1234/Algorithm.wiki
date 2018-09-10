@@ -162,3 +162,7 @@ Traverse all nodes, when meet island, add cnt by one and paint all adjacent isla
 
 [Surrounded Regions](https://leetcode.com/explore/interview/card/top-interview-questions-hard/118/trees-and-graphs/843/)
 Set all regions connected to the boarder to some temporary variables, then mark all remaining 0 to x, then turned the temporary ones back to 0.
+
+## Solved By Hashing
+[Clone Graph](https://leetcode.com/explore/interview/card/microsoft/31/trees-and-graphs/210/)
+Solved the hash the mapping from original node to new node and dfs.
