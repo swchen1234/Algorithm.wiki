@@ -58,6 +58,8 @@ Compare the mid with left and right, and decide which half is sorted. update hi 
 [Search in Rotated Sorted Array II](https://leetcode.com/problems/search-in-rotated-sorted-array-ii/description/)
 This is similar to the first one except duplicate values, which can be solved by checking if num[left] == num[mid] == num[right], if so, increase left until it no longer equals mid.
 
+[Find Minimum in Rotated Sorted Array II](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array-ii/description/) I spend almost an hour to make it right by considering all the six corner cases. However, it turns it can be solved so elegantly. The key point is only compare the right part, so that even when the sequence is strict increasing, we don't need special handling of it. And a more import key point is to just decrease hi when nums[mid] == nums[hi]. This will lead to O(n) in worst case, but cannot be avoided.
+
 leetcode # 300 [Longest Common Sequence](https://leetcode.com/problems/longest-increasing-subsequence/description/)
 This question can be solved by DP in O(n^2), but can be solved more elegantly using binary search O(nLgn). This is done by maintaining an array of longest sequence, and update the element with smaller value or append larger element. 
 
