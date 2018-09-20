@@ -35,6 +35,9 @@ The maximal path is either from top to down path, or a path with highest node in
 [Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/explore/interview/card/top-interview-questions-medium/108/trees-and-graphs/788/)
 Solved it recursively by finding the root node in Inorder array, and break it to two halves.
 
+[Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/description/)
+not hard, but need to remember set the left tree to be NULL.
+
 ## 2. Queue Approach
 
 [Binary Tree Level Order Traverse](https://leetcode.com/problems/binary-tree-level-order-traversal/description/)
