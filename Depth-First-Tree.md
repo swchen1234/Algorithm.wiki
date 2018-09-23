@@ -30,6 +30,9 @@ _Although can be viewed as the stack implementation, it is much easier to realiz
 [Walls and Gates](https://leetcode.com/problems/walls-and-gates/description/)
 Can also be solved by DFS. The key is to start searching from gate. 
 
+[Robot Room Cleaner](https://leetcode.com/problems/robot-room-cleaner/description/)
+Simply DFS from the starting node while keep tracking of the visited status of node position relative to the starting point.
+
 ### 2. Tree problem.
 
 [Path Sum](https://leetcode.com/problems/path-sum/description/)
