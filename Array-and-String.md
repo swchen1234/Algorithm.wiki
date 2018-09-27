@@ -143,3 +143,6 @@ This is actually a question looking for the start of the cycle. Famous Algo: Flo
 
 [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/)
 This can be solved multiple approaches, including horizontal scan, vertical scan, Divide & Conquer, Binary Search, Trie. 
+
+[Maximum Sum of 3 Non-Overlapping Subarrays](https://leetcode.com/problems/maximum-sum-of-3-non-overlapping-subarrays/description/)
+The official solution sounds like brute force, but actually in O(n). The idea is very innovative, since the size of the subarray must be k, we can create left[] keep tracking of the best sum of k-size subarray up to index i. and similarly for right[], have these two arrays, we just need to search the middle k-size array within [k, windowSize - k], if the sum of it plus left[] and right[] smaller than the optimal so far, update it.
