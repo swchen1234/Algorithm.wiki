@@ -38,3 +38,9 @@ Use a substring length as a prefix when concatenating, also these length needs t
 
 [Design Hit Counter](https://leetcode.com/problems/design-hit-counter/description/)
 I use a queue to cache hit time within the 300 window, while use a dictionary to track the hit frequency at each time.
+
+[Read N Characters Given Read4 II - Call multiple times](https://leetcode.com/problems/read-n-characters-given-read4-ii-call-multiple-times/description/)
+It takes me a while to understand the question, as the I am not familiar with the read ptr in C. The solution is to use a buffer to contain the element read from read4 and use a counter and ptr to keep track of the size of the buffer and the last reading position of buffer. The buf in the function call is an output to be filled, instead of an input. For further explanation, see(https://leetcode.com/problems/read-n-characters-given-read4-ii-call-multiple-times/discuss/49607/The-missing-clarification-you-wish-the-question-provided).
+
+
+
