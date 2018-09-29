@@ -14,6 +14,10 @@ Intuitively, sort the element from big to small. But 9 will still be smaller tha
 [Max Points On a Line](https://leetcode.com/explore/interview/card/top-interview-questions-hard/123/math/873/)
 This is sort of brute force. compute the slopes of all pair from i = 1... N, j = i + 1, ...N. and store the slope : count in a hash map. In addition, needs to add the duplicate count in the cnt. 
 
+[Sparse Matrix Multiplication](https://leetcode.com/problems/sparse-matrix-multiplication/discuss/)
+This is surprisingly easier than my approach. No need to compress the matrix first, since we only care about speed here, not memory usage. So simply, we just notice that if A[i][j] != 0, it must contribute to the calculation of res[i][k] (k = 0, ..., col).
+
+
 # Others
 ## Bit Manipulation
 [Number of 1 Bits](https://leetcode.com/explore/interview/card/top-interview-questions-easy/99/others/565/)
