@@ -6,7 +6,14 @@ This requires us to think about the optimal data structure behind a database, wh
 This is implemented through a map<key, iterator of list> to store the map between key and its position in the list, and a list<pair<value, key> > to store the actual value. To realize only keeping most recent elements, the list is actually a double linked list and always push from front and pop from back if bigger than the capacity. hashMap<key, iterator> is used when searching by key; list<value, key> is used when putting at the front and pop at back. Why the list need to store pairs of <value, key>? To get(key) and put(key, value), only list[value] is enough, but when we are out of capacity and we want to delete not only list last element, but also the hash element. To where it is in hash, only know the iterator is not enough, we need to know the key, so we also store the key in the pair.
 
 [Trie](https://leetcode.com/problems/implement-trie-prefix-tree/description/)
-It is the classics of classics. Create a seperate TrieNode stuct,, containing TrieNode*[26] and a boolean variable indicating whether the end of a word or not. Done.
+It is the classics of classics. Create a seperate TrieNode stuct,, containing TrieNode*[26] and a boolean variable indicating whether the end of a word or not. Done. ** Remember to put memset in the constructor to avoid memory misalignment.
+```
+    Trie() {
+        wordEnd = false;
+        memset(node,0,sizeof(Trie*)*26);
+    }
+```
+
 
 [Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/description/)
 Two easy data structure can keep it i O(lgn) time. (1) Through two heaps, one minHeap & one maxHeap. (2). Through a self-balanced tree with two pointers to the median_lo and median_hi. In C++, multiset can keep track of sorted array. 
