@@ -132,6 +132,10 @@ This is really straightforward.
 [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/description/)
 This can be solved 1) DP 2).find longest palindrom around each center(i = 1,... n).
 
+[Palindrome Pairs](https://leetcode.com/problems/palindrome-pairs/description/)
+Use a harsh table to store all words, then for each word i, remove its palindromic preffix, compare the reverse remaining with the hashtable, if exisit, add [j, i] to the result. Do similar thing for the suffix.
+
+
 [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/description/)
 Each value corresponding to the product of its left accumulative and right accumulative, so one forward and one back ward pass is enough.
 
