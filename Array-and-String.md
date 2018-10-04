@@ -10,6 +10,15 @@ Technique to solve varys, often involved other data structure or algorithm, such
 * Some time just allocate array of size n + 1 to simplify the indexing.
 ******
 
+```
+//Allocating and Instantiation an array and vector:
+vector<int> A = {1, 2, 3}
+array<int, 3> A = {1, 2, 3}
+
+//Allocating and Instantiation an 2D array and vector:
+vector<vector<int>> A = {{1,2},{3,4}, {5,6}}
+array<array<int, 2>, 3> A = {{1,2},{3,4}, {5,6}}
+```
 
 ## 1. Two pointers
 [Remove Duplicate in Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/description/)
