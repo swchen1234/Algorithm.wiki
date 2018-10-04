@@ -2,6 +2,15 @@ These are probably the most frequent questions asked during an interview.
 
 Technique to solve varys, often involved other data structure or algorithm, such as hash table, dynamic programming. Common techniques include following,
 
+*** Tips from EPI ***
+* Array problem often have simple solution using O(n) space, but there are subtler solution that use the array itself to reduce space complexity to O(1).
+* Filling an array is slow => write value from the back.
+* Integer represented in array => process from the back.
+* It is very easy to make off-by-1, past-by-one mistake.
+* Some time just allocate array of size n + 1 to simplify the indexing.
+******
+
+
 ## 1. Two pointers
 [Remove Duplicate in Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/description/)
 Simple two pointers, one read pointer & one write pointer is enough. No need for a prev element pointer.
