@@ -153,6 +153,8 @@ This can be solved 1) DP 2).find longest palindrom around each center(i = 1,... 
 [Palindrome Pairs](https://leetcode.com/problems/palindrome-pairs/description/)
 Use a harsh table to store all words, then for each word i, remove its palindromic preffix, compare the reverse remaining with the hashtable, if exisit, add [j, i] to the result. Do similar thing for the suffix.
 
+[Shortest Palindrome](https://leetcode.com/problems/shortest-palindrome/description/)
+This is a hard problem, but can be solved in O(n) with KMP algo. The problem can be converted to find the longest palindrome starting from index 0, and add the reverse of the remaining to the front. How to find the longest palindrome? once we find the longest matching prefix of s and suffix of reverse s ending at the last element, then that is a palindrome. It can be solved by construct s + '#' + reverse_s, and use the KMP algo to construct the suffix/prefix matching table.
 
 [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/description/)
 Each value corresponding to the product of its left accumulative and right accumulative, so one forward and one back ward pass is enough.
