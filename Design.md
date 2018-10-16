@@ -8,6 +8,10 @@ This is implemented through a map<key, iterator of list> to store the map betwee
 [LFU Cache](https://leetcode.com/problems/lfu-cache/description/)
 It takes me a while to get it right. Similar to LRU, need to have map<key, <count, value>> key2Cnt, map<count, list<key>> cnt2Key, and for the purpose of quick lookup when trying to delete key in cnt2Key, we use a map<key, list<key>::iterator> to keep track of the position. To know which count is the min, we use a variable called minCount to track it.
 
+[Insert Delete GetRandom O(1) - Duplicates allowed](https://leetcode.com/problems/insert-delete-getrandom-o1-duplicates-allowed/description/)
+Use a map<key, set<position> and vecotr<int> to store the result.
+
+
 [Trie](https://leetcode.com/problems/implement-trie-prefix-tree/description/)
 It is the classics of classics. Create a seperate TrieNode stuct,, containing TrieNode*[26] and a boolean variable indicating whether the end of a word or not. Done. ** Remember to put memset in the constructor to avoid memory misalignment.
 ```
