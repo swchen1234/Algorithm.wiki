@@ -143,6 +143,9 @@ We iterate each element, if its not at right position, we put it, and put the ne
 [Rotate Array](https://leetcode.com/explore/interview/card/top-interview-questions-easy/92/array/646/)
 Same idea also applied to rotate Array using cyclic rotation approach. Other elegant solution is done through two pointers in this chapter.
 
+[Next Greater Element III](https://leetcode.com/problems/next-greater-element-iii/description/)
+This is said to be equivalent to next_permutation(a STL function). I originally use a multiset to maintain the sorted order when visiting from the back. But no extra data structure is needed actually. The reason is that, the point is to find the first descreasing element from back to end, so all the visited elemnents are in increasing order. Once we find the first descreasing element, we swap it with the fist element bigger than it in the elements later than it. and the remaining is garuanteed to be in decreasing order, we just need to reverse it. Done!
+
 ## 9. Others
 [Plus One](https://leetcode.com/problems/plus-one/description/)
 This is really straightforward.
