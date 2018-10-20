@@ -59,3 +59,7 @@ Solved by merge sort obviously.
 This can be solved smartly by duplicate nodes like nodeOld1 -> nodeNew1 -> nodeOld2 -> nodeNew2 ->..., so that easier to set up duplicate for both next ptr and random ptr. Then we just separate out the nodeOld and nodeNew.
 
 [Odd Even List](https://leetcode.com/explore/interview/card/top-interview-questions-medium/107/linked-list/784/)
+
+## 4. Solved by Recursion
+[Reverse Nodes in k-groups](https://leetcode.com/problems/reverse-nodes-in-k-group/)
+Construct the reverse nodes at first k - 1 nodes and call func(kth node) recursively.
