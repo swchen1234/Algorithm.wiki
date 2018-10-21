@@ -15,10 +15,16 @@ Use a map<key, set<position> and vecotr<int> to store the result.
 [Trie](https://leetcode.com/problems/implement-trie-prefix-tree/description/)
 It is the classics of classics. Create a seperate TrieNode stuct,, containing TrieNode*[26] and a boolean variable indicating whether the end of a word or not. Done. ** Remember to put memset in the constructor to avoid memory misalignment.
 ```
-    Trie() {
+struct TrieNode{
+public:    
+    TrieNode(){
         wordEnd = false;
-        memset(node,0,sizeof(Trie*)*26);
+         memset(node,0,sizeof(TrieNode*)*26);
     }
+
+    TrieNode* node[26];
+    bool wordEnd;
+};
 ```
 
 
