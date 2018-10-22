@@ -33,3 +33,7 @@ This is not hard. the key is use the smart comparitor (s1 + s2 ? s2 + s1)
 
 [Max Points on a Line](https://leetcode.com/problems/max-points-on-a-line/description/) This question is not hard, however, it has one of the fewest acceptance rate due to a lot of corner cases. The key point is to figure out how to store slope as key in map. If use double as key map, we can easily get wrong answer. To fix it, we use pair<int, int> to represent double by rational number. To get unique one, we use greatest common divisor to unify quotient.
 
+## Sliding Window Problem
+[K Empty Slot](https://leetcode.com/problems/k-empty-slots/submissions/)
+The trick is to convert the days->flower to flower->days. then apply the sliding window approach to find the earliest day with all k elements in the middle bigger than the two ends.
+In the official solution, two approaches for sliding window: 1) use a deque to always keep the window in increasing order. 2) An more simpler approach is just to compare each element with the left and right, whenever i smaller, update the left to be i, and right adjusted accordingly. 
