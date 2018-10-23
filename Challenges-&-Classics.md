@@ -37,3 +37,7 @@ This is not hard. the key is use the smart comparitor (s1 + s2 ? s2 + s1)
 [K Empty Slot](https://leetcode.com/problems/k-empty-slots/submissions/)
 The trick is to convert the days->flower to flower->days. then apply the sliding window approach to find the earliest day with all k elements in the middle bigger than the two ends.
 In the official solution, two approaches for sliding window: 1) use a deque to always keep the window in increasing order. 2) An more simpler approach is just to compare each element with the left and right, whenever i smaller, update the left to be i, and right adjusted accordingly. 
+
+[Longest Substring With At Most Two distinct Characters](https://leetcode.com/problems/longest-substring-with-at-most-two-distinct-characters/)
+It can be solved by using a hash table to store the unique char in the sliding window, and their last occurences. Whenever we find a new element not in the hash table, we find the key with the smallest last occurance, and remove it from the hash table, and moving the left pointer of the sliding window to the one to the right of the removed char value.
+
