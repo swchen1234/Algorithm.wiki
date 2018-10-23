@@ -41,3 +41,6 @@ In the official solution, two approaches for sliding window: 1) use a deque to a
 [Longest Substring With At Most Two distinct Characters](https://leetcode.com/problems/longest-substring-with-at-most-two-distinct-characters/)
 It can be solved by using a hash table to store the unique char in the sliding window, and their last occurences. Whenever we find a new element not in the hash table, we find the key with the smallest last occurance, and remove it from the hash table, and moving the left pointer of the sliding window to the one to the right of the removed char value.
 
+[Longest Substring With At Most k distinct Characters](https://leetcode.com/problems/longest-substring-with-at-most-k-distinct-characters/submissions/)
+The approach mentioned above for k = 2 case also works here. But there is even a faster approach, by just counting occurances of elements in the sliding window, as well as the number of unique number. if the unique number > k when moving right pointer, then keep moving left pointer until the unique number reduce to k.
+
