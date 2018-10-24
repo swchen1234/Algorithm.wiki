@@ -159,6 +159,9 @@ Use a harsh table to store all words, then for each word i, remove its palindrom
 [Shortest Palindrome](https://leetcode.com/problems/shortest-palindrome/description/)
 This is a hard problem, but can be solved in O(n) with KMP algo. The problem can be converted to find the longest palindrome starting from index 0, and add the reverse of the remaining to the front. How to find the longest palindrome? once we find the longest matching prefix of s and suffix of reverse s ending at the last element, then that is a palindrome. It can be solved by construct s + '#' + reverse_s, and use the KMP algo to construct the suffix/prefix matching table.
 
+[Find the Closest Palindrome](https://leetcode.com/problems/find-the-closest-palindrome)
+First find all the possible palindrome, by replicating the first half of the string, and 10^k +/- 1. Then find the candidate with the smallest distance.
+
 [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/description/)
 Each value corresponding to the product of its left accumulative and right accumulative, so one forward and one back ward pass is enough.
 
@@ -167,6 +170,7 @@ Four position boundary are used, top, down, left, right. First iterator outside 
 
 [Find the Duplicate Number](https://leetcode.com/explore/interview/card/top-interview-questions-hard/116/array-and-strings/834/)
 This is actually a question looking for the start of the cycle. Famous Algo: Floyd Tortoise and Hare, where a hare and a tortoise pointer is used. when the two meet, move the hare to the beginning and let them move at the same speed until meets again.
+
 
 [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/)
 This can be solved multiple approaches, including horizontal scan, vertical scan, Divide & Conquer, Binary Search, Trie. 
