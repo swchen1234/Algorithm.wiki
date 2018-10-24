@@ -44,3 +44,7 @@ It can be solved by using a hash table to store the unique char in the sliding w
 [Longest Substring With At Most k distinct Characters](https://leetcode.com/problems/longest-substring-with-at-most-k-distinct-characters/submissions/)
 The approach mentioned above for k = 2 case also works here. But there is even a faster approach, by just counting occurances of elements in the sliding window, as well as the number of unique number. if the unique number > k when moving right pointer, then keep moving left pointer until the unique number reduce to k.
 
+
+## Stack/Queue
+[Basic Calculator](https://leetcode.com/problems/basic-calculator/submissions/)
+It is not as easy as it looks like at first glimpse. The stack is used to store the sign before the ( and pop out after ).
