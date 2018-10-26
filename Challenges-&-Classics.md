@@ -49,6 +49,9 @@ The approach mentioned above for k = 2 case also works here. But there is even a
 [Basic Calculator](https://leetcode.com/problems/basic-calculator/submissions/)
 It is not as easy as it looks like at first glimpse. The stack is used to store the sign before the ( and pop out after ).
 
+[Longest Valid Parenthesis](https://leetcode.com/problems/longest-valid-parentheses/)
+This can also be solved with DP in O(n), but stack is more easy. We use the stack the store the previous idx of the last valid expression. So at begining, we push -1 into the stack, when we see '(', we push it into the stack. if we see ')', we pop out elements from the stack, if the stack become empty, it means the last ')' is not valid. we push ')' into the stack again. otherwise, we just update the max.
+
 ## Heuristic
 [Guess the Word](https://leetcode.com/problems/guess-the-word/)
 This problem is solved heuristically. Basically, you can always guess a number, find the candidates with the same matching number as the master -> randomly pick a number from the candidates again, find the candidate that both in the previous candidates pool and matching the number to the previous guess. So that we can keep reducing the size of the candidates pool. To speed up, find the guess with min max potential candidates pool(maximial of candidates size matching master's return).
