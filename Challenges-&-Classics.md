@@ -27,6 +27,10 @@ Can also be solved similarly as largest Rectangle in Histogram by considering ea
 [Queue Reconstruction by Height](https://leetcode.com/problems/queue-reconstruction-by-height/description/)
 This question can be solved elegantly through a tricky way. The key point is to think reversely and use the fact that inserting short person won't impact the second value of higher person, but the opposite is not true. So we will construct the queue from the tallest person first.
 
+[Insert Intervals](https://leetcode.com/problems/insert-interval/）
+The idea is very simple: push all intervals into the result before it overlaps with the newInterval; upon overlapping, update the newInterval, until no overlapping(newinterval.end < interval[i].start); push the rest intervals into res.
+
+
 ## Math/Number Problems
 [Large Number](https://leetcode.com/problems/largest-number/description/)
 This is not hard. the key is use the smart comparitor (s1 + s2 ? s2 + s1)
