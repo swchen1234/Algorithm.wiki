@@ -33,6 +33,10 @@ This is not hard. the key is use the smart comparitor (s1 + s2 ? s2 + s1)
 
 [Max Points on a Line](https://leetcode.com/problems/max-points-on-a-line/description/) This question is not hard, however, it has one of the fewest acceptance rate due to a lot of corner cases. The key point is to figure out how to store slope as key in map. If use double as key map, we can easily get wrong answer. To fix it, we use pair<int, int> to represent double by rational number. To get unique one, we use greatest common divisor to unify quotient.
 
+[Minimum Cost To Hire k Workers](https://leetcode.com/problems/minimum-cost-to-hire-k-workers/)
+This is an intersting problem. Trying to find the minimal total comp C, s.t C > (w_i / q_i ) / sum(q_i), where i belongs to K. To intuitively, sort the worker by the smallest w/q, the last one in the K set define the threshold ratio, so that the total comp is propotional to it(C = w_i / q_i * sum(q_i)), but the smallest K set doesn't garantee to have the smallest (w_i / q_i ) / sum(q_i), so we use a heap to maintain the K set returns out the minimal sum(q_i).
+
+
 ## Sliding Window Problem
 [K Empty Slot](https://leetcode.com/problems/k-empty-slots/submissions/)
 The trick is to convert the days->flower to flower->days. then apply the sliding window approach to find the earliest day with all k elements in the middle bigger than the two ends.
