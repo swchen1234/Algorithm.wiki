@@ -65,3 +65,8 @@ This can also be solved with DP in O(n), but stack is more easy. We use the stac
 ## Heuristic
 [Guess the Word](https://leetcode.com/problems/guess-the-word/)
 This problem is solved heuristically. Basically, you can always guess a number, find the candidates with the same matching number as the master -> randomly pick a number from the candidates again, find the candidate that both in the previous candidates pool and matching the number to the previous guess. So that we can keep reducing the size of the candidates pool. To speed up, find the guess with min max potential candidates pool(maximial of candidates size matching master's return).
+
+## Dynamic Programming
+[Frog Jump](https://leetcode.com/problems/frog-jump)
+This is not hard, use a mp<stone, set<jumpsize>> to all steps that can lead to a stone. visiting the stones from smallest to biggest, forward propagate this hash map. Finally return if the set of the last element is empty.
+
