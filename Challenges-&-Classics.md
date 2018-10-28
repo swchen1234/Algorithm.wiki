@@ -70,3 +70,5 @@ This problem is solved heuristically. Basically, you can always guess a number, 
 [Frog Jump](https://leetcode.com/problems/frog-jump)
 This is not hard, use a mp<stone, set<jumpsize>> to all steps that can lead to a stone. visiting the stones from smallest to biggest, forward propagate this hash map. Finally return if the set of the last element is empty.
 
+[Super Egg Drop](https://leetcode.com/problems/super-egg-drop)
+This is a classic. Two ways to solve 1) use binary search to speed up dp[K][N] = min_X(max(dp[K-1][N-X], dp[K][N-X]), the time complexity can be reduce from O(k*N^2) to O(k*N*lgN). 2) A better approach is to use f(m, K) represent the maximal number of floors can be tested using m moves and K eggs, then we have f(m, K) = f(m - 1, K - 1) + f(m - 1, K). if the first egg breaks, then the minimal dropped floor is below the tested floor; otherwise, it is above the tested floor, so the total number of floors can be tested is the sum of them. O(k*lgN).
