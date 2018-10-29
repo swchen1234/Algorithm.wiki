@@ -43,6 +43,9 @@ This is an intersting problem. Trying to find the minimal total comp C, s.t C > 
 [Consecutive Numbers Sum](https://leetcode.com/problems/consecutive-numbers-sum)
 This is surprisingly easier if get the math. I solve it based on the mod, if k is odd, N % k return 0, then the N / k is exactly in the middle of the consecutive array, and mod zero means we can allocate the N - N / k evenly around N/k; if k is even, then N/k returns us the left center, then we can again allocate evenly around N/k, but this leaves us the right most element uncovered. the difference between it and the left center is k/2, so when N%k == k/2, we can find consecutive. The last thing is the boundary of k, since N/k + k/2 < N && N/k - k /2 > 0, we can have k <= sqrt(2 * N).
 
+[Number of Digit One](https://leetcode.com/problems/number-of-digit-one/)
+Harder than I expected, while can be solved very elegantly. At each digit, there are two types of ones: 1) ones happens at regular interval, e.g. At unit digit, 1, 11, 21, 31, 41; 2) Ones that happens consecutively e.g. at tenth digit, 10, 11, 12, 13, 14 ... Therefore when we count the number of digit one from the back to the begging at each digit, we need to consider both. For example, at tenth digit, add n/100 * 10 and min(max(n%100 - 10 + 1, 0), 10).
+
 ## Sliding Window Problem
 [K Empty Slot](https://leetcode.com/problems/k-empty-slots/submissions/)
 The trick is to convert the days->flower to flower->days. then apply the sliding window approach to find the earliest day with all k elements in the middle bigger than the two ends.
