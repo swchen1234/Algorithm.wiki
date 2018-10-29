@@ -75,3 +75,6 @@ This is not hard, use a mp<stone, set<jumpsize>> to all steps that can lead to a
 
 [Super Egg Drop](https://leetcode.com/problems/super-egg-drop)
 This is a classic. Two ways to solve 1) use binary search to speed up dp[K][N] = min_X(max(dp[K-1][N-X], dp[K][N-X]), the time complexity can be reduce from O(k*N^2) to O(k*N*lgN). 2) A better approach is to use f(m, K) represent the maximal number of floors can be tested using m moves and K eggs, then we have f(m, K) = f(m - 1, K - 1) + f(m - 1, K). if the first egg breaks, then the minimal dropped floor is below the tested floor; otherwise, it is above the tested floor, so the total number of floors can be tested is the sum of them. O(k*lgN).
+
+[Interleaving String](https://leetcode.com/problems/interleaving-string/)
+I failed to get the solution before looking at the answer, although this is solved by traditional DP by initializing a n by m boolean array, dp[i][j] represent whether s3[:i+j-1] is interleaved by s1[:i] and s2[:j]. The remaining is just put the number in the 2d matrix by row or col, and return the right corner value.
