@@ -59,6 +59,8 @@ It can be solved by using a hash table to store the unique char in the sliding w
 [Longest Substring With At Most k distinct Characters](https://leetcode.com/problems/longest-substring-with-at-most-k-distinct-characters/submissions/)
 The approach mentioned above for k = 2 case also works here. But there is even a faster approach, by just counting occurances of elements in the sliding window, as well as the number of unique number. if the unique number > k when moving right pointer, then keep moving left pointer until the unique number reduce to k.
 
+[Substring With Concatenation of All Words](https://leetcode.com/problems/substring-with-concatenation-of-all-words/)
+It is another typical hash table with two pointer substring question, the idea is always find the right pointer qualifed the substring and move the left pointer to disqualifed the substring indeed it is very similiar to minimum window substring.
 
 ## Stack/Queue
 [Basic Calculator](https://leetcode.com/problems/basic-calculator/submissions/)
