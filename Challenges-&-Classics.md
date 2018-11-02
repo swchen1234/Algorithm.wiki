@@ -73,6 +73,11 @@ This can also be solved with DP in O(n), but stack is more easy. We use the stac
 [Shortest Distance From All Buildings](https://leetcode.com/problems/shortest-distance-from-all-buildings/)
 use BFS from each building, calculate distance to each point, mark the original grid -1. from the second building, calculate distance to all previous marked -1 building, maker them -2.... calc the point with the smallest total distance.
 
+
+[24 Game](https://leetcode.com/problems/24-game/)
+Not hard. Use backtracking for all possible permutation.
+
+
 ## Heuristic
 [Guess the Word](https://leetcode.com/problems/guess-the-word/)
 This problem is solved heuristically. Basically, you can always guess a number, find the candidates with the same matching number as the master -> randomly pick a number from the candidates again, find the candidate that both in the previous candidates pool and matching the number to the previous guess. So that we can keep reducing the size of the candidates pool. To speed up, find the guess with min max potential candidates pool(maximial of candidates size matching master's return).
