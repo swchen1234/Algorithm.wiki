@@ -73,10 +73,11 @@ This can also be solved with DP in O(n), but stack is more easy. We use the stac
 [Shortest Distance From All Buildings](https://leetcode.com/problems/shortest-distance-from-all-buildings/)
 use BFS from each building, calculate distance to each point, mark the original grid -1. from the second building, calculate distance to all previous marked -1 building, maker them -2.... calc the point with the smallest total distance.
 
-
 [24 Game](https://leetcode.com/problems/24-game/)
 Not hard. Use backtracking for all possible permutation.
 
+[Sum of Distances In Tree](https://leetcode.com/problems/sum-of-distances-in-tree/)
+I spent the whole Friday night on this. The optimal solution is O(N), by DFS twice. Assuming root from node 0, in the first DFS, populate count[node] and subtree[node]; in the second DFS, get answer[node]. The key point is to realize that ans[k] = ans[node] - count[k] + (N - count[k]) when DFS top down in the second round.
 
 ## Heuristic
 [Guess the Word](https://leetcode.com/problems/guess-the-word/)
