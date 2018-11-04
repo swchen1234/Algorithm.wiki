@@ -69,7 +69,7 @@ It is not as easy as it looks like at first glimpse. The stack is used to store 
 [Longest Valid Parenthesis](https://leetcode.com/problems/longest-valid-parentheses/)
 This can also be solved with DP in O(n), but stack is more easy. We use the stack the store the previous idx of the last valid expression. So at begining, we push -1 into the stack, when we see '(', we push it into the stack. if we see ')', we pop out elements from the stack, if the stack become empty, it means the last ')' is not valid. we push ')' into the stack again. otherwise, we just update the max.
 
-## DFS/BFS
+## DFS/BFS/Tree
 [Shortest Distance From All Buildings](https://leetcode.com/problems/shortest-distance-from-all-buildings/)
 use BFS from each building, calculate distance to each point, mark the original grid -1. from the second building, calculate distance to all previous marked -1 building, maker them -2.... calc the point with the smallest total distance.
 
@@ -78,6 +78,12 @@ Not hard. Use backtracking for all possible permutation.
 
 [Sum of Distances In Tree](https://leetcode.com/problems/sum-of-distances-in-tree/)
 I spent the whole Friday night on this. The optimal solution is O(N), by DFS twice. Assuming root from node 0, in the first DFS, populate count[node] and subtree[node]; in the second DFS, get answer[node]. The key point is to realize that ans[k] = ans[node] - count[k] + (N - count[k]) when DFS top down in the second round.
+
+[Closest Binary Search Tree Value IIBST](https://leetcode.com/problems/closest-binary-search-tree-value-ii/)
+This is actually not hard. The official solution is to bst the target value while putting the smaller value into predecessor and larger value into successor along the search. Then we have two stacks, predessor stores the left node in decreasing order and successor stores the right node in increasing order, every time we add the one of the two tops which is closer to the target, we unwind all left node of the top node's right into the stack(predessor in this case)... until we get k values.
+There is even simpler solution, just in order visit BST, while maintaining the size-k deque. if the new distance to target is smaller than the deque front, pop out the front, and add it to the back. By the nature of BST, the shape of the deque is alwyas ><. 
+
+
 
 ## Heuristic
 [Guess the Word](https://leetcode.com/problems/guess-the-word/)
