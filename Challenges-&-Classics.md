@@ -83,6 +83,8 @@ I spent the whole Friday night on this. The optimal solution is O(N), by DFS twi
 This is actually not hard. The official solution is to bst the target value while putting the smaller value into predecessor and larger value into successor along the search. Then we have two stacks, predessor stores the left node in decreasing order and successor stores the right node in increasing order, every time we add the one of the two tops which is closer to the target, we unwind all left node of the top node's right into the stack(predessor in this case)... until we get k values.
 There is even simpler solution, just in order visit BST, while maintaining the size-k deque. if the new distance to target is smaller than the deque front, pop out the front, and add it to the back. By the nature of BST, the shape of the deque is alwyas ><. 
 
+[Shortest Path Visiting All nodes](https://leetcode.com/problems/shortest-path-visiting-all-nodes/description/)
+It looks like tsp, but much simpler in that each node can be visited multiple times, and length between node is the same. The idea is similar, by storing the two status in the dp table [visited nodes in bit form][last visited node]. To use BFS, each starting node is push to a queue, and update the dp table. until all nodes has been visited.
 
 
 ## Heuristic
