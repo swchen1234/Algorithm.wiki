@@ -84,7 +84,7 @@ This is actually not hard. The official solution is to bst the target value whil
 There is even simpler solution, just in order visit BST, while maintaining the size-k deque. if the new distance to target is smaller than the deque front, pop out the front, and add it to the back. By the nature of BST, the shape of the deque is alwyas ><. 
 
 [Shortest Path Visiting All nodes](https://leetcode.com/problems/shortest-path-visiting-all-nodes/description/)
-It looks like tsp, but much simpler in that each node can be visited multiple times, and length between node is the same. The idea is similar, by storing the two status in the dp table [visited nodes in bit form][last visited node]. To use BFS, each starting node is push to a queue, and update the dp table. until all nodes has been visited.
+It looks like tsp, but much simpler in that each node can be visited multiple times, and length between node is the same. The idea is similar, by storing the two status in the dp table [visited nodes in bit form][last visited node]. To use BFS, each starting node is push to a queue, and update the dp table. until all nodes has been visited. O(2^N * N) time and space complexity, why?
 
 
 ## Heuristic
