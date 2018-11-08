@@ -62,6 +62,10 @@ The approach mentioned above for k = 2 case also works here. But there is even a
 [Substring With Concatenation of All Words](https://leetcode.com/problems/substring-with-concatenation-of-all-words/)
 It is another typical hash table with two pointer substring question, the idea is always find the right pointer qualifed the substring and move the left pointer to disqualifed the substring indeed it is very similiar to minimum window substring.
 
+[Sliding window Median](https://leetcode.com/problems/sliding-window-median/)
+Use min & max heap(multiset) to maintain the median. remove the element whenever the window pass it. Even if there is duplicate, multiset always return the one of them when find() and erase() it. O(n*lgk).
+
+
 ## Stack/Queue
 [Basic Calculator](https://leetcode.com/problems/basic-calculator/submissions/)
 It is not as easy as it looks like at first glimpse. The stack is used to store the sign before the ( and pop out after ).
