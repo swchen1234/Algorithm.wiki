@@ -91,9 +91,12 @@ There is even simpler solution, just in order visit BST, while maintaining the s
 It looks like tsp, but much simpler in that each node can be visited multiple times, and length between node is the same. The idea is similar, by storing the two status in the dp table [visited nodes in bit form][last visited node]. To use BFS, each starting node is push to a queue, and update the dp table. until all nodes has been visited. O(2^N * N) time and space complexity, why?
 
 
-## Heuristic
+## Heuristic/Greedy
 [Guess the Word](https://leetcode.com/problems/guess-the-word/)
 This problem is solved heuristically. Basically, you can always guess a number, find the candidates with the same matching number as the master -> randomly pick a number from the candidates again, find the candidate that both in the previous candidates pool and matching the number to the previous guess. So that we can keep reducing the size of the candidates pool. To speed up, find the guess with min max potential candidates pool(maximial of candidates size matching master's return).
+
+[Candy](https://leetcode.com/problems/candy/)
+find the max( length of left increasing subarry, length of right increasing subarry )
 
 ## Dynamic Programming
 [Frog Jump](https://leetcode.com/problems/frog-jump)
