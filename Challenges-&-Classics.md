@@ -3,7 +3,7 @@ Leetcode #4
 (it is extrememly painful to get this question right, with so many corner cases. There is also a faster binary search version. Suggest to do it again, again....Honestly, I am even not sure if it is an DC solution.)
 
 [unique letter string](https://leetcode.com/problems/unique-letter-string)
-count for each char, how many times it appear uniquely in a substring.
+count for each char, how many times it appear uniquely in a substring. Specifially, use index[26][2] to record the most recent location of appearance of char the character. when a new appearance is encountered, res += (index[c][1] - index[c][0]) * (i - index[c][1]), and then update the most two recent occurences.
 
 
 Leetcode #169
