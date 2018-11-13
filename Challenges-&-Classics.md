@@ -58,6 +58,10 @@ It can be solved pretty elegantly in O(lg(max(tx, ty)). Noticing that if solving
 [Best Meeting Point](https://leetcode.com/problems/best-meeting-point/)
 This looks like the [Shortest Distance From All Buildings](https://leetcode.com/problems/shortest-distance-from-all-buildings/) at first glimpse, except no barrier. The solution is much simpler, by simply using the median of the cols and rows.
 
+[Sum of Subsequence Width](https://leetcode.com/problems/sum-of-subsequence-widths)
+Surprisingly, this is solved by math. Since we are considering the min/max of subsequence, we can sort A (why?). Now for each A[i], the left is always smaller than A[i], see formula derived in official solution.
+
+
 ## Sliding Window Problem
 [K Empty Slot](https://leetcode.com/problems/k-empty-slots/submissions/)
 The trick is to convert the days->flower to flower->days. then apply the sliding window approach to find the earliest day with all k elements in the middle bigger than the two ends.
