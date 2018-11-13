@@ -55,6 +55,8 @@ Harder than I expected, while can be solved very elegantly. At each digit, there
 [Reaching Points](https://leetcode.com/problems/reaching-points/)
 It can be solved pretty elegantly in O(lg(max(tx, ty)). Noticing that if solving backward, each state can only have one predecssor, (tx - ty , ty ) or (tx, ty - tx). Furthermore, to avoid case like tx - ty - ty - ty - ty -... happens, we can do tx %= ty( if sx > ty ).
 
+[Best Meeting Point](https://leetcode.com/problems/best-meeting-point/)
+This looks like the [Shortest Distance From All Buildings](https://leetcode.com/problems/shortest-distance-from-all-buildings/) at first glimpse, except no barrier. The solution is much simpler, by simply using the median of the cols and rows.
 
 ## Sliding Window Problem
 [K Empty Slot](https://leetcode.com/problems/k-empty-slots/submissions/)
