@@ -52,6 +52,10 @@ This is surprisingly easier if get the math. I solve it based on the mod, if k i
 [Number of Digit One](https://leetcode.com/problems/number-of-digit-one/)
 Harder than I expected, while can be solved very elegantly. At each digit, there are two types of ones: 1) ones happens at regular interval, e.g. At unit digit, 1, 11, 21, 31, 41; 2) Ones that happens consecutively e.g. at tenth digit, 10, 11, 12, 13, 14 ... Therefore when we count the number of digit one from the back to the begging at each digit, we need to consider both. For example, at tenth digit, add n/100 * 10 and min(max(n%100 - 10 + 1, 0), 10).
 
+[Reaching Points](https://leetcode.com/problems/reaching-points/)
+It can be solved pretty elegantly in O(lg(max(tx, ty)). Noticing that if solving backward, each state can only have one predecssor, (tx - ty , ty ) or (tx, ty - tx). Furthermore, to avoid case like tx - ty - ty - ty - ty -... happens, we can do tx %= ty( if sx > ty ).
+
+
 ## Sliding Window Problem
 [K Empty Slot](https://leetcode.com/problems/k-empty-slots/submissions/)
 The trick is to convert the days->flower to flower->days. then apply the sliding window approach to find the earliest day with all k elements in the middle bigger than the two ends.
