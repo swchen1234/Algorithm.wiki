@@ -124,3 +124,6 @@ This is a classic. Two ways to solve 1) use binary search to speed up dp[K][N] =
 
 [Interleaving String](https://leetcode.com/problems/interleaving-string/)
 I failed to get the solution before looking at the answer, although this is solved by traditional DP by initializing a n by m boolean array, dp[i][j] represent whether s3[:i+j-1] is interleaved by s1[:i] and s2[:j]. The remaining is just put the number in the 2d matrix by row or col, and return the right corner value.
+
+[Encode String With Shortest Length](https://leetcode.com/problems/encode-string-with-shortest-length)
+The problem can be solved by setting dp[i][j] stores the min encoded string for string[i:j], and dp[i][j] = min(dp[i][j], dp[i][k] + dp[k + 1][j]). Also, for each substr s[i:j] we need to check if there is repeating pattern, the way(maybe not best) can be check if substr exists in substr + substr, if the starting position is not 0, then there is repeatence. 
