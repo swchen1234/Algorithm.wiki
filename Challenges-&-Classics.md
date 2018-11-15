@@ -127,3 +127,6 @@ I failed to get the solution before looking at the answer, although this is solv
 
 [Encode String With Shortest Length](https://leetcode.com/problems/encode-string-with-shortest-length)
 The problem can be solved by setting dp[i][j] stores the min encoded string for string[i:j], and dp[i][j] = min(dp[i][j], dp[i][k] + dp[k + 1][j]). Also, for each substr s[i:j] we need to check if there is repeating pattern, the way(maybe not best) can be check if substr exists in substr + substr, if the starting position is not 0, then there is repeatence. 
+
+[Count Different Palindromic Subsequence](https://leetcode.com/problems/count-different-palindromic-subsequences)
+Similarly, we use dp[i][j] to record the count of palindrom within S[i:j], if the two end is different, we set S[i:j] to be the max of S[i+1:j] and S[i:j-1], and when they are the same S[i:j] = 2 + S[i+1:j-1]. However, we will uncover the situation that aa..a. therefore, we use dp[k][i][j] to record the count of parlindrom staring from 'a' + k. 
