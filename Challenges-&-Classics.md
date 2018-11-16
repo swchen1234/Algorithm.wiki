@@ -130,3 +130,7 @@ The problem can be solved by setting dp[i][j] stores the min encoded string for 
 
 [Count Different Palindromic Subsequence](https://leetcode.com/problems/count-different-palindromic-subsequences)
 Similarly, we use dp[i][j] to record the count of palindrom within S[i:j], if the two end is different, we set S[i:j] to be the max of S[i+1:j] and S[i:j-1], and when they are the same S[i:j] = 2 + S[i+1:j-1]. However, we will uncover the situation that aa..a. therefore, we use dp[k][i][j] to record the count of parlindrom staring from 'a' + k. 
+
+## Recursion
+[Special Binary String](https://leetcode.com/problems/special-binary-string)
+This is very special question, as you need to visualize the movement. Intuitively, we decompose the string into several mountains, and reorder and concat the mountain in decreasing order. Every mountain can be viewed as '1' + middleMountain + '0', hence the specialy represention of middleMountain be again be solved through recursion.
