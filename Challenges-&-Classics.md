@@ -94,6 +94,10 @@ use BFS from each building, calculate distance to each point, mark the original 
 [24 Game](https://leetcode.com/problems/24-game/)
 Not hard. Use backtracking for all possible permutation.
 
+[Word Pattern II](https://leetcode.com/problems/word-pattern-ii/)
+Use backtracking to check, while maintaing a map<char, string> and a set<string> to avoid different key map to the same string.
+
+
 [Sum of Distances In Tree](https://leetcode.com/problems/sum-of-distances-in-tree/)
 I spent the whole Friday night on this. The optimal solution is O(N), by DFS twice. Assuming root from node 0, in the first DFS, populate count[node] and subtree[node]; in the second DFS, get answer[node]. The key point is to realize that ans[k] = ans[node] - count[k] + (N - count[k]) when DFS top down in the second round.
 
