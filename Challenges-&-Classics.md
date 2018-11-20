@@ -138,6 +138,9 @@ Similarly, we use dp[i][j] to record the count of palindrom within S[i:j], if th
 [Paint House](https://leetcode.com/problems/paint-house-ii/)
 Not hard. iterate each row, store the minimal two cost and indices up to row i. if the next row's index is not the same as last row's minIdx, then its min cost using k the color for house i will be the minCost up to row i -1 plus the cost[i][k]. other wise, it is the second min total cost up to row i - 1 + cost[i][k].
 
+[Number of Music Playlists](https://leetcode.com/problems/number-of-music-playlists/)
+Brilliant. use dp[i][j] be the number of playlists of length i that have exactly j unique songs.
+
 ## Recursion
 [Special Binary String](https://leetcode.com/problems/special-binary-string)
 This is very special question, as you need to visualize the movement. Intuitively, we decompose the string into several mountains, and reorder and concat the mountain in decreasing order. Every mountain can be viewed as '1' + middleMountain + '0', hence the specialy represention of middleMountain be again be solved through recursion.
