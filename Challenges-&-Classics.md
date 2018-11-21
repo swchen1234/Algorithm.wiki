@@ -141,6 +141,11 @@ Not hard. iterate each row, store the minimal two cost and indices up to row i. 
 [Number of Music Playlists](https://leetcode.com/problems/number-of-music-playlists/)
 Brilliant. use dp[i][j] be the number of playlists of length i that have exactly j unique songs.
 
+[Minimal Number of Refueling](https://leetcode.com/problems/minimum-number-of-refueling-stops/)
+Very interesting problem. Two ways: 1) use dp[i] record the max distance achieved by i stops.
+2) watermarker method. whenever the watermarker is negative, pop out the maximal fuel from the heap until positive. 
+
+
 ## Recursion
 [Special Binary String](https://leetcode.com/problems/special-binary-string)
 This is very special question, as you need to visualize the movement. Intuitively, we decompose the string into several mountains, and reorder and concat the mountain in decreasing order. Every mountain can be viewed as '1' + middleMountain + '0', hence the specialy represention of middleMountain be again be solved through recursion.
