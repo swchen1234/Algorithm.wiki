@@ -37,6 +37,9 @@ The idea is very simple: push all intervals into the result before it overlaps w
 [Employee Free Time](https://leetcode.com/problems/employee-free-time/)
 This is almost the same as above, except need to flatten the array at the beginning. O(clgc)
 
+[Russian Doll Envelopes](https://leetcode.com/problems/russian-doll-envelopes/)
+Sort by the first element first, then find longest increasing subsequence for the second element, this is done by binary search, for each element we find its position in the exisiting increasing sequence, if at the end we just add it, and update the result; otherwise, we can always insert the element at the right place to make it increasing and erase the rest, since they appear before the element. Actually, we don't even need to erase the rest. if the new elemnt is longer than the last element, we just need to replace the new element with the first one bigger than this, we are good to keep the sequence increasing. Note that by doing so, the exisitng sequence is not neccsary a valid answer, since smaller element may appear earlier than big element. But we don't care, since we will only update the result when the length changes.
+
 ## Math/Number Problems
 [Large Number](https://leetcode.com/problems/largest-number/description/)
 This is not hard. the key is use the smart comparitor (s1 + s2 ? s2 + s1)
