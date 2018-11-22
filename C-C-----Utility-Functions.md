@@ -30,4 +30,7 @@ std::vector<std::string> split(const std::string& s, char delimiter)
    return tokens;
 }
 ```
+# Lower_bound and Upper_bound
 
+lower_bound return the first element >= val;
+upper_bound return the first element > val.
