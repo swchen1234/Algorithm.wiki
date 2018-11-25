@@ -116,7 +116,7 @@ There is even simpler solution, just in order visit BST, while maintaining the s
 It looks like tsp, but much simpler in that each node can be visited multiple times, and length between node is the same. The idea is similar, by storing the two status in the dp table [visited nodes in bit form][last visited node]. To use BFS, each starting node is push to a queue, and update the dp table. until all nodes has been visited. O(2^N * N) time and space complexity, why?
 
 [Trapping Rain](https://leetcode.com/problems/trapping-rain-water-ii/)
-The trick is to realize that what decide the height of the water is the shortest border. Given that, we can always put all the surrounding border into a heap and pop out the shortest one and dfs.
+The trick is to realize that what decide the height of the water is the shortest border. Given that, we can always put all the surrounding border into a heap and pop out the shortest one and dfs. Realizing that it is just an extended version of [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/description/).
 
 ## Heuristic/Greedy
 [Guess the Word](https://leetcode.com/problems/guess-the-word/)
