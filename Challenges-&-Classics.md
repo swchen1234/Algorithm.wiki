@@ -94,6 +94,9 @@ It is not as easy as it looks like at first glimpse. The stack is used to store 
 [Longest Valid Parenthesis](https://leetcode.com/problems/longest-valid-parentheses/)
 This can also be solved with DP in O(n), but stack is more easy. We use the stack the store the previous idx of the last valid expression. So at begining, we push -1 into the stack, when we see '(', we push it into the stack. if we see ')', we pop out elements from the stack, if the stack become empty, it means the last ')' is not valid. we push ')' into the stack again. otherwise, we just update the max.
 
+[Number of Atoms](https://leetcode.com/problems/number-of-atoms/)
+It is simply tedious. Can be solved with recursion, stack, or RegExpr(haven't take a closer look yet), all in O(N^2). For my stack solution, always push pair<string, cnt> to the stack, as well as '(', when seeing a ')', pop everything out to a hash table and multiply by the cnt following ')', and push back to the stack.
+
 ## DFS/BFS/Tree
 [Shortest Distance From All Buildings](https://leetcode.com/problems/shortest-distance-from-all-buildings/)
 use BFS from each building, calculate distance to each point, mark the original grid -1. from the second building, calculate distance to all previous marked -1 building, maker them -2.... calc the point with the smallest total distance.
