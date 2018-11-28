@@ -80,6 +80,16 @@ int mid = (left + right)/2;
 
 2) use **long** instead of **int**.
 
+3) use 
+```
+while(hi - lo > 1e-6){} 
+```
+instead of 
+
+```
+while(hi > lo){}
+```
+to avoid stuck at hi == lo (see https://leetcode.com/problems/minimize-max-distance-to-gas-station/)
 
 ## 2. Binary Search Tree
 
