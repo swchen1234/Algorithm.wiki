@@ -27,7 +27,7 @@ Can also be solved similarly as largest Rectangle in Histogram by considering ea
 
 
 
-## Sorting Problems
+## Sorting Problems/Binary Search
 [Queue Reconstruction by Height](https://leetcode.com/problems/queue-reconstruction-by-height/description/)
 This question can be solved elegantly through a tricky way. The key point is to think reversely and use the fact that inserting short person won't impact the second value of higher person, but the opposite is not true. So we will construct the queue from the tallest person first.
 
@@ -42,6 +42,9 @@ Sort by the first element first, then find longest increasing subsequence for th
 
 [max sum of rectangle no larger than K](https://leetcode.com/problems/max-sum-of-rectangle-no-larger-than-k/)
 A variant version of 2d max subarray problem.
+
+[Minimize Max Distance to Gas Station](https://leetcode.com/problems/minimize-max-distance-to-gas-station/)
+I should actually create a category for this kind of binary searching problem, namely, converting the problem and search in the answer space. For this question, we can use a heap to store the interval and current interval split number pair in O(KlgN) but more creatively, we can think of the problem as : given min distance D, can we achieve in less than K splits. to find this max D, we do Binary search.
 
 
 ## Math/Number Problems
