@@ -86,6 +86,8 @@ I created a 2D DP array to cache the subtree root initially, but it doesn't work
 
 [Perfect Squares](https://leetcode.com/problems/perfect-squares/description/)Use tabulation method to solve it from bottom up. dp[i] = min(dp[i - m * m] + 1). This question is similar to Coin Change, Word Break: when fill the element, you must check all the possible available in order to decide the optimal one. 
 
+[Flip Game](https://leetcode.com/problems/flip-game-ii/)
+This backtracking problem can easily be solved with memorizing the boolean of each possible s value.
 
 ***
 ### 2. 2-dim Maze problem. usually can be decomposed into dp[i][j] = max(func(dp[i -1][j]), func(dp[i][j - 1])), and reduce the 2d dp to 1D dp memory.
