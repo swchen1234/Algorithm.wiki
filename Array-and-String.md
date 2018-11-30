@@ -121,6 +121,9 @@ int findSubstring(string s){
 
 [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/description/) This is also solved through hash set to keep tracking of the characters and its index between starting pointer i and ending pointer j. Any time, if the a[j] is already contained in the hash set with index jj(i < jj < j), then we set the starting pointer from i to jj + 1, and compare the length (j - jj ) with maxRes. Meanwhile, we need to reset the index of a[j] in the hash set from jj to j. O(n)
 
+[Longest Substring with At Least K repeating character](https://leetcode.com/problems/longest-substring-with-at-least-k-repeating-characters/)
+I spent a while on this question. At first, I thought I just need to loop it first to find the invalid character, and then use two pointers + hash. But it cannot solve the case of 'aacbbbacb', k = 3, where 'a' is treated like a valid char, but in fact, it is not in substring 'bbacb'. Therefore, we need to count the appearance appearance of each substring split by the invalid char. We do it recursively by continuing splitting the string by the invalid char. Running Time is O(nlgn)?
+
 Leetcode #76 [Minimum window substring](https://leetcode.com/problems/minimum-window-substring/description/)
 
 ## 6. Solved by Bit-manipulation
