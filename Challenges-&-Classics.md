@@ -164,6 +164,8 @@ Brilliant. use dp[i][j] be the number of playlists of length i that have exactly
 Very interesting problem. Two ways: 1) use dp[i] record the max distance achieved by i stops.
 2) watermarker method. whenever the watermarker is negative, pop out the maximal fuel from the heap until positive. 
 
+[Arithmetic Slices II Subsequence](https://leetcode.com/problems/arithmetic-slices-ii-subsequence/)
+I didn't do a good job, since i spent a long time on map<pair<int, long>, int> with memory limit issue while the official solution use vector<unordered_map<long, int>> to solve the issue. I dont know why the pair as a key may takes much bigger memory, but it seems to be. Also, I spent a very long time figuring out how to set the count for first difference before becoming a valid arithmetric subsequence.
 
 ## Recursion
 [Special Binary String](https://leetcode.com/problems/special-binary-string)
