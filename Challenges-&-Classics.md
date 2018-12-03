@@ -100,6 +100,9 @@ This can also be solved with DP in O(n), but stack is more easy. We use the stac
 [Number of Atoms](https://leetcode.com/problems/number-of-atoms/)
 It is simply tedious. Can be solved with recursion, stack, or RegExpr(haven't take a closer look yet), all in O(N^2). For my stack solution, always push pair<string, cnt> to the stack, as well as '(', when seeing a ')', pop everything out to a hash table and multiply by the cnt following ')', and push back to the stack.
 
+[Binary Tree postOrder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal/)
+This is really a great question, hardly labeled as hard. The trick is to realize that we create the stack in a kind of pre-order way(everytime we pop out the top element add it to the res, and push its left and right into the stack). So the right kid pop out first, and this is the only difference compare with pre-order. As a result the res stores the root earlier, we just need to reverse.
+
 ## DFS/BFS/Tree
 [Shortest Distance From All Buildings](https://leetcode.com/problems/shortest-distance-from-all-buildings/)
 use BFS from each building, calculate distance to each point, mark the original grid -1. from the second building, calculate distance to all previous marked -1 building, maker them -2.... calc the point with the smallest total distance.
