@@ -94,6 +94,9 @@ Use min & max heap(multiset) to maintain the median. remove the element whenever
 [Basic Calculator](https://leetcode.com/problems/basic-calculator/submissions/)
 It is not as easy as it looks like at first glimpse. The stack is used to store the sign before the ( and pop out after ).
 
+[Basic Calculator III](https://leetcode.com/problems/basic-calculator-iii/)
+I copy the answer from other's discussion and it is very concise. the idea is in each iteration either get the value from number or from (), and use the last op sign to apply to the stack. Need to test if can be applied to Basic Calculator.
+
 [Longest Valid Parenthesis](https://leetcode.com/problems/longest-valid-parentheses/)
 This can also be solved with DP in O(n), but stack is more easy. We use the stack the store the previous idx of the last valid expression. So at begining, we push -1 into the stack, when we see '(', we push it into the stack. if we see ')', we pop out elements from the stack, if the stack become empty, it means the last ')' is not valid. we push ')' into the stack again. otherwise, we just update the max.
 
