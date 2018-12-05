@@ -173,3 +173,6 @@ I didn't do a good job, since i spent a long time on map<pair<int, long>, int> w
 ## Recursion
 [Special Binary String](https://leetcode.com/problems/special-binary-string)
 This is very special question, as you need to visualize the movement. Intuitively, we decompose the string into several mountains, and reorder and concat the mountain in decreasing order. Every mountain can be viewed as '1' + middleMountain + '0', hence the specialy represention of middleMountain be again be solved through recursion.
+
+[Strobogrammatic Number III](https://leetcode.com/problems/strobogrammatic-number-iii/)
+Iterate all possible lengths of string, backtrack the possible solution and if within the range add count.
