@@ -5,6 +5,10 @@ Leetcode #4
 [unique letter string](https://leetcode.com/problems/unique-letter-string)
 count for each char, how many times it appear uniquely in a substring. Specifially, use index[26][2] to record the most recent location of appearance of char the character. when a new appearance is encountered, res += (index[c][1] - index[c][0]) * (i - index[c][1]), and then update the most two recent occurences.
 
+[Prefix and Suffix Search](https://leetcode.com/problems/prefix-and-suffix-search/)
+It is so painful to get it right, always have trouble with off-one. The official solution is add suffix#wholeWord into the 
+trie, and search the given pair by just suffix#prefix. the reason to store wholeword instead of the prefix is to save space, as long as we put a index to the node after #, indicating it can be the end, then it is done. In addition, the index of the leaf node in the trie are always make to be the largest during the construction.
+
 
 Leetcode #169
 [Majority Element](https://leetcode.com/problems/majority-element/description/)
