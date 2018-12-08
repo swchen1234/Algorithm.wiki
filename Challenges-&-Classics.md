@@ -75,6 +75,8 @@ This looks like the [Shortest Distance From All Buildings](https://leetcode.com/
 [Sum of Subsequence Width](https://leetcode.com/problems/sum-of-subsequence-widths)
 Surprisingly, this is solved by math. Since we are considering the min/max of subsequence, we can sort A (why?). Now for each A[i], the left is always smaller than A[i], see formula derived in official solution.
 
+[Self Crossing](https://leetcode.com/problems/self-crossing/)
+This is purely math problem with a lot of corner case to consider. basically, there are three scenario can lead to crossing: crossing with four/five/six lines.
 
 ## Sliding Window Problem
 [K Empty Slot](https://leetcode.com/problems/k-empty-slots/submissions/)
