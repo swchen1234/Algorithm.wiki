@@ -14,6 +14,9 @@ Leetcode #169
 [Majority Element](https://leetcode.com/problems/majority-element/description/)
 This is a divide and conquer classic, but can also be solved by a very smart O(n) approach. The approach is very similar to the buy stock problem, go through the list, keeping track of the current majority element and its count, but the number is different from the majority, reduce the cnt, otherwise, increase it. If the count reduce to zero, it means for all the elements we have visited, the majority takes half and the remaining element takes the same number totally. So we can forget about the previous elements visited and set count to zero. This can be proved through contradiction.
 
+[Text justification](https://leetcode.com/problems/text-justification/)
+This is a painful but popular hard question. The common way to handle corner cases is to count the number of words per line first, and then construct each line by concatenating word and space with proper length( decided by / and % ).
+
 ## SkyLine Problem
 
 [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/description/)
