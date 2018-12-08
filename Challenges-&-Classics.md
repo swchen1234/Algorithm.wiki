@@ -50,7 +50,7 @@ A variant version of 2d max subarray problem.
 [Minimize Max Distance to Gas Station](https://leetcode.com/problems/minimize-max-distance-to-gas-station/)
 I should actually create a category for this kind of binary searching problem, namely, converting the problem and search in the answer space. For this question, we can use a heap to store the interval and current interval split number pair in O(KlgN) but more creatively, we can think of the problem as : given min distance D, can we achieve in less than K splits. to find this max D, we do Binary search.
 
-[Maximum Average Subarray II](Maximum Average Subarray II)
+[Maximum Average Subarray II](https://leetcode.com/problems/maximum-average-subarray-ii/)
 This is another example of converting problem and binary search. Convert it to whether we can find a max subarray average higher than the the search value and update the hi and lo. The converted problem is also not trivial, since we are working with average now instead of sum, to simplify, subtract each element by the checked average. 
 
 
