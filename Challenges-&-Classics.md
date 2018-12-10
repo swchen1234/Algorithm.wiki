@@ -17,6 +17,9 @@ This is a divide and conquer classic, but can also be solved by a very smart O(n
 [Text justification](https://leetcode.com/problems/text-justification/)
 This is a painful but popular hard question. The common way to handle corner cases is to count the number of words per line first, and then construct each line by concatenating word and space with proper length( decided by / and % ).
 
+[Cat and Mouse](https://leetcode.com/problems/cat-and-mouse/)
+So hard, cannot get the last case right using DFS(minimax) + memorization. The official answer is too complicated to understand.
+
 ## SkyLine Problem
 
 [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/description/)
