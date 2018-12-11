@@ -194,3 +194,7 @@ This is very special question, as you need to visualize the movement. Intuitivel
 
 [Strobogrammatic Number III](https://leetcode.com/problems/strobogrammatic-number-iii/)
 Iterate all possible lengths of string, backtrack the possible solution and if within the range add count.
+
+## Union Find
+[Bricks Falling when hit](https://leetcode.com/problems/bricks-falling-when-hit/)
+I make it so tedious and slow. But the basic idea is to first knock the bricks down, so that it becomes seperate set, and add the hitted bricks back reversely, and count how many new bricks are connected to the ceiling after each adding.
