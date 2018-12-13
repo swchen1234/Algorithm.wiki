@@ -159,6 +159,10 @@ find the max( length of left increasing subarry, length of right increasing suba
 [Sliding Puzzle](https://leetcode.com/problems/sliding-puzzle)
 This is really not hard. Simpy use a string to encode the board status by turning it to 1dim str, find 0's position, and swap it with the nearby position(by having a map<0's location, vector<nearby location>>, if not visited, then push it to the queue.Time complexity O((r * c)!), since each board state can be checked at most once. i don't understand why the solution gives O(r * c * (r * c)!).
 
+[Stamping the Sequence](https://leetcode.com/problems/stamping-the-sequence/）
+It is very natural to think backward approach. I then take an almost brute force approach by comparing each window with the stamp, when match, mark the stamped window with '*', which will be used as a wildcard in future matching.
+
+
 ## Dynamic Programming
 [Frog Jump](https://leetcode.com/problems/frog-jump)
 This is not hard, use a mp<stone, set<jumpsize>> to all steps that can lead to a stone. visiting the stones from smallest to biggest, forward propagate this hash map. Finally return if the set of the last element is empty.
