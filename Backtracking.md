@@ -101,12 +101,14 @@ leetcode #78 [subset](https://leetcode.com/problems/subsets/description/)
 
 ***
 
-## 3. Special case: candidates contain duplicate value. In this situation, only need to sort the candidates first and no need to recurse the duplicates except the first appearance. This is because the function skip the first appearance and contain the second (foo(candidates, firstAppearIdx + 1, temp, res), where temp doesn't contain the fist appearance) will be included in the function contains the first appearance and skip the second element(foo(candidates, firstAppearIdx + 1, temp, res), where temp contains the first appearance). If in the second level, the second element is not added to the temp, then it will be the same as the first case. 
+## 3. Special case: candidates contain duplicate value. 
+In this situation, only need to sort the candidates first and no need to recurse the duplicates except the first appearance. This is because the function skip the first appearance and contain the second (foo(candidates, firstAppearIdx + 1, temp, res), where temp doesn't contain the fist appearance) will be included in the function contains the first appearance and skip the second element(foo(candidates, firstAppearIdx + 1, temp, res), where temp contains the first appearance). If in the second level, the second element is not added to the temp, then it will be the same as the first case. 
 
 typical Question:
 
 leetcode #40 [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/description/)
 leetcode #47 [Permutations II](https://leetcode.com/problems/permutations-ii/description/)
+[Subsets II](https://leetcode.com/problems/subsets-ii/)
 
 ## 4. Count the number of possible solutions.
 Except the function api is changed to the following, everything else is the same.
