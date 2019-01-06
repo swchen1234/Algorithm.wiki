@@ -56,9 +56,6 @@ This is straight forward in hash map, where the key can be the sorted anagram, o
 [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/description/)
 Use a hash set to store all values, and only check from the beginning of the consecutive sequence(the previous value is not in the set). For each such value, we search the set consecutive until we cannot find consecutive, then this is the length of subsequence starting at this value.
 
-[Maximum Size Subarray Sum Equals k](https://leetcode.com/explore/interview/card/amazon/76/array-and-strings/524/)
-use a map to hash sum value and the lowest index i, st sum(num[:i]) = sum.
-
 ## 3. Smart One Pass
 
 [Best Time to Buy and Sell Stock II](https://leetcode.com/explore/interview/card/top-interview-questions-easy/92/array/564/) Just add the increments.
