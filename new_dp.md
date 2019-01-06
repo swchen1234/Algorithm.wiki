@@ -26,3 +26,7 @@ state/function/initialization/answer
 ## 接龙型
 若dp[i]无法用dp[j](j < i) 表示， dp[i]表示以i结尾的值； 否则，dp[i]表示前i个的最大/优/trueOrFalse 值。
 [student-attendance-record-ii](https://leetcode.com/problems/student-attendance-record-ii/)
+
+## 划分型
+dp[i][j] 代表在分别在s1, s2的划分点
+[Scramble String](https://leetcode.com/problems/scramble-string/)
