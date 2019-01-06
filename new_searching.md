@@ -9,7 +9,7 @@ while( start + 1 < end ){
 if(num[start] == target) return start
 if(num[end] == target) return end
 ```
-*** (start + end + 1)/2, 结果偏右； (start + end)/2, 结果偏左。但两者都可能产生死循环， 解决方法 => while( start + 1 < end )
+`(start + end + 1)/2, 结果偏右； (start + end)/2, 结果偏左。但两者都可能产生死循环， 解决方法 => while( start + 1 < end )`
 
 ## 常见分类
 二分数组
@@ -22,5 +22,6 @@ if(num[end] == target) return end
 
 ### 没有明确的XXOO关系
 [find-minimum-in-rotated-sorted-array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/)
-** when not sure go left or right(especially duplicate), simply hi--
+
+`when not sure go left or right(especially duplicate), simply hi--`
 [find-minimum-in-rotated-sorted-array-ii](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array-ii/)
