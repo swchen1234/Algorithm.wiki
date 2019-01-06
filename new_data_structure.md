@@ -1,10 +1,10 @@
 # Union Find
 * 原生操作：判断两个元素是否在同一群体， 合并多个群体
 * 派生操作：
-      * 返回当前点所在群体的元素个数 
-              `添加一个size array， 合并时只需更新parent size, 因为只关心parent size`
-      * 返回当前共有多少个群体
-              `添加一个count变量， 合并时只需count--`
+    * 返回当前点所在群体的元素个数 
+           <br/>`添加一个size array， 合并时只需更新parent size, 因为只关心parent size`
+    * 返回当前共有多少个群体
+           <br/>`添加一个count变量， 合并时只需count--`
 
 ```
     def countComponents(self, n, edges):
@@ -29,6 +29,7 @@
         return self.parents[a]
 ```
 
+***
 
 [number-of-connected-components-in-an-undirected-graph](https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/)
 
