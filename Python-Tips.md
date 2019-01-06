@@ -1,5 +1,5 @@
 # Heap
-
+```
 import heapq
 from collections import Counter, defaultdict
 class Solution(object):
@@ -15,3 +15,4 @@ class Solution(object):
         for i in range(k):
             result.append(heapq.heappop(heap)[1])
         return result
+```
