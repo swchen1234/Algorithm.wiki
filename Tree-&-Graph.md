@@ -108,46 +108,6 @@ Use Two Queues to store the frontier nodes of the two ends. In each iteration, o
 
 ## Dijistra's Algo(also a greedy algo)
 
-## Union Find
-
-Two Steps:<br/>
-1. ** Find ** Initiate the leader vector with each node pointing to itself, update the leader later.
-2. ** Union** When meeting an edge connecting two groups, update the leader of the smaller group to be the leader of the other group.
-The data structure can actually be further improved in a DSU structure through the following two optimization:(https://en.wikipedia.org/wiki/Disjoint-set_data_structure).
-
-1) flatten the parent level during path find. ie. make the end point to the parent node directly.
-2) when union two trees, make the parent of the other tree to be the higher parent among the tree. this is done by using a rank vector keep track of the height of the parent node.
-
-[Friend Circle](https://leetcode.com/problems/friend-circles/description/)This problem can be solved both through DFS and Union-Find. When use DFS, use a visited node to keep track of node visited; When use Union-Find, initiate the group number to be the number of nodes, reduce the group number by one when doing union.
-
-[Graph Valid Tree](https://leetcode.com/problems/graph-valid-tree/description/)
-Solved using almost the same algo.
-
-```
-
-for edge in edges:
-    r and c are the two end node of the edge.
-    int xRoot = findTopLeader(r, leader);
-    int yRoot = findTopLeader(c, leader);
-    if xRoot == yRoot            
-       return
- 
-   // x and y are not in same set, so we merge them
-   if xRoot.rank < yRoot.rank
-     xRoot, yRoot := yRoot, xRoot // swap xRoot and yRoot
- 
-   // merge yRoot into xRoot
-   yRoot.parent := xRoot
-   if xRoot.rank == yRoot.rank:
-     xRoot.rank := xRoot.rank + 1
-
-
-int findTopLeader(int x, vector<int> &leader){
-   if leader[x] != x
-     leader[x] := Find(leader[x])
-   return leader[x]
-}
-```
 ## Topological Sort/DFS
 
 [Course Schedule](https://leetcode.com/explore/interview/card/top-interview-questions-hard/118/trees-and-graphs/847/)
