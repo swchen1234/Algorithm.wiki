@@ -22,3 +22,5 @@ if(num[end] == target) return end
 
 ### 没有明确的XXOO关系
 [find-minimum-in-rotated-sorted-array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/)
+** when not sure go left or right(especially duplicate), simply hi--
+[find-minimum-in-rotated-sorted-array-ii](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array-ii/)
