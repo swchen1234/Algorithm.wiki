@@ -38,3 +38,5 @@
 [Graph Valid Tree](https://leetcode.com/problems/graph-valid-tree/description/)
 Solved using almost the same algo.
 
+[longest-consecutive-sequence](https://leetcode.com/problems/longest-consecutive-sequence/)
+`Union the index of the array, although can also be solved using a simple hashing trick by only searching from the beginning of the sequence.`
