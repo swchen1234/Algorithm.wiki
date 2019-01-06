@@ -19,7 +19,10 @@ if(num[end] == target) return end
 
 ### 二分数组
 [random-point-in-non-overlapping-rectangles](https://leetcode.com/problems/random-point-in-non-overlapping-rectangles/)
-[smallest-rectangle-enclosing-black-pixels](https://leetcode.com/problems/smallest-rectangle-enclosing-black-pixels/）>found lower bound and upper bound
+
+[smallest-rectangle-enclosing-black-pixels](https://leetcode.com/problems/smallest-rectangle-enclosing-black-pixels/)
+`found lower bound and upper bound`
+
 ### 没有明确的XXOO关系
 [find-minimum-in-rotated-sorted-array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/)
 
