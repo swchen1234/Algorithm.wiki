@@ -1,0 +1,28 @@
+##什么时候用?
+* 求最大/小/优值
+* 判断是否可行
+* 统计方案个数
+
+##什么时候不用?
+* 求具体方案， 而非统计方案个数
+* input为set, 而非array
+* 暴力解已经是多项式时间
+
+
+##八大类型
+* 坐标型
+* 接龙型
+* 划分型/匹配型/背包型
+* 区间型/树图型/博弈型(90%博弈型都为DP）
+
+##按状态分-两大类型
+* 坐标型（dp[i] 表示以i结尾的值）
+* 序列型（dp[i] 表示前i个的最大/优/trueOrFalse 值）
+
+##四要素：
+state/function/initialization/answer
+***
+
+接龙型
+若dp[i]无法用dp[j](j < i) 表示， dp[i]表示以i结尾的值； 否则，dp[i]表示前i个的最大/优/trueOrFalse 值。
+[student-attendance-record-ii](https://leetcode.com/problems/student-attendance-record-ii/)
