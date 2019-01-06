@@ -5,3 +5,12 @@
 
 ## PreSum
 [flip-string-to-monotone-increasing](https://leetcode.com/problems/flip-string-to-monotone-increasing/)
+*Maximal subarray sum => Kadane's algo
+```
+sum = 0
+for a in A:
+    sum = a + max(sum, 0)
+    ans = max(ans, sum)
+```
+[maximum-sum-circular-subarray/solution](https://leetcode.com/problems/maximum-sum-circular-subarray/solution/)
+
