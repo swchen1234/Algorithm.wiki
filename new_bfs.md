@@ -32,6 +32,25 @@ class Solution(object):
 
         return output
 ```
+
+Bidirectional BFS
+```
+        sourceQueue.add(source);
+        goalQueue.add(goal);
+
+        while (!sourceQueue.isEmpty() || !goalQueue.isEmpty()) {
+            BFSExplore(adjacencyList, sourceQueue, sourceParent);
+            BFSExplore(adjacencyList, goalQueue, goalParent);
+
+            int intersectingVertex = getIntersectingVertex(sourceParent, goalParent);
+
+            if (intersectingVertex != -1) {
+                // Both BFS has intersected, contruct and return the path
+                return getPath(sourceParent, goalParent, intersectingVertex);
+            }
+        }
+```
+
 ***
 
 ## Shortest Path
