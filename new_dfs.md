@@ -35,3 +35,43 @@ https://leetcode.com/problems/flip-game-ii/
 
 leetcode #40 [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/description/)
 leetcode #47 [Permutations II](https://leetcode.com/problems/permutations-ii/description/)
+
+### 2. Iteration 的实现
+*背诵
+```
+from collections import deque
+class Solution(object):
+    def preorderTraversal(self, root):
+        """
+        :type root: TreeNode
+        :rtype: List[int]
+        """
+        if not root:
+            return []
+        stk = deque([root])
+        res = []
+        while len(stk) > 0:
+            node = stk.pop()            
+            res.append(node.val)    # node is visited before they enter the stack
+            if node.right:
+                stk.append(node.right)
+            if node.left:
+                stk.append(node.left)
+        return res
+
+    def preorderTraversal(self, root):
+        if not root:
+            return root
+        stk = deque()
+        curr = root
+        while curr or len(stk) > 0:
+            while curr:
+                stk.append(curr)
+                curr = curr.left
+            curr = stk.pop()
+            # visit current node
+            res.append(node.val)              # node is visited after they pop out from the stack
+            # pop right into the stack
+            curr = curr.right
+        return res
+```
