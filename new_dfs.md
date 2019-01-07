@@ -24,7 +24,11 @@ DFS(node){
 }
 ```
 ### 1. Just Recursion.
-** memorization can be added to if paths intersect.
+1. ** memorization can be added to if paths intersect.
+
 https://leetcode.com/problems/flip-game-ii/
 
+2. ** duplication can be handled by only considering the first element in the duplicated sequence. The following elements are considered only if all previous same value have been added to the path. 
 
+`if nums[i] == nums[i-1] and i > idx : continue`
+[subsets-ii](https://leetcode.com/problems/subsets-ii/)
