@@ -26,6 +26,8 @@ list 填 0
 > lst2  = [lst1] * 2  # lst2 = [ [0,0,0] , [0,0,0] ]
 > lst2[0][0] = 1  # lst2 = [ [1,0,0], [1,0,0]]
 
+* 用self.res.append(subset[:])来进行copy赋值
+
 - D.get(key, default)。 如果这个key 没有在dict里面，给它一个默认值：
 
 classmethod VS staticmethod:
