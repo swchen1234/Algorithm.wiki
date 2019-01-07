@@ -39,7 +39,7 @@ class Solution(object):
 ## Shortest Path
 [k-similar-strings](https://leetcode.com/problems/k-similar-strings/)
 
-## Bidirectional BFS
+### Bidirectional BFS
 
 This is Cool. The time complexity is reduced from O(k^d) to 2 * O(k ^ (d/2)).
 Naive Implementation:
