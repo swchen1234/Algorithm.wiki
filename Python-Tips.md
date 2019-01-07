@@ -180,6 +180,13 @@ q.popleft()    # 弹出队列头部的记录
 16
 17
 18
+
+## Stack/Queue/Deque 
+都用deque 来实现
+q = deque(list)
+q.append(1), q.popleft() 等以上四个操作
+
+
 defaultdict 
 用于创建有多个value对应一个key的字典。比如创建value可重复(list存储)的该字典：dic = {“a”: [1, 2 , 2, 3, 3], “b”: [1, 2]}。或创建value不可重复（set存储）的该字典：dic = {“a”: { 1, 2, 3}, “b”: {1, 2} }
 from collections import defaultdict
