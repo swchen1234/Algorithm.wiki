@@ -51,9 +51,11 @@ Solved using almost the same algo.
 
 * Trie 和 hash的时间复杂度都为O(n), 但空间复杂度上trie要明显优于hash.
 
-'''
+```
 from collections import defaultdict
+
 class TrieNode(object):
+
     def __init__(self, char, wordIdx):
         self.char = char
         self.wordEnd= wordEnd
@@ -78,4 +80,4 @@ class WordFilter(object):
                 return False
             node = node.kids[c]
         return node.wordEnd
-'''
+```
