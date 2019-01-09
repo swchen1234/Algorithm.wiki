@@ -51,49 +51,31 @@ Solved using almost the same algo.
 
 * Trie 和 hash的时间复杂度都为O(n), 但空间复杂度上trie要明显优于hash.
 
+'''
 from collections import defaultdict
 class TrieNode(object):
     def __init__(self, char, wordIdx):
         self.char = char
-        self.wordIdx = wordIdx
+        self.wordEnd= wordEnd
         self.kids = defaultdict(TrieNode)
         
 class WordFilter(object):
     def __init__(self, words):
-        """
-        :type words: List[str]
-        """
-        self.root = TrieNode('', -1) # -1 means not word end
-        for i in xrange(len(words)):
-            word = words[i]
-            for k in xrange(len(word)):
-                sufpre = word[k:] + ':' + word
-                #print 'insert ', sufpre
-                self.insert(sufpre, i)
-            self.insert(':' + word, i)
+        self.root = TrieNode('', False)
 
-    def insert(self, word, wordIdx):
+    def insert(self, wordx):
         node = self.root
         for c in word:
             if c not in node.kids.keys():
-                node.kids[c] = TrieNode(c, -1)
+                node.kids[c] = TrieNode(c, False)
             node = node.kids[c]
-            node.wordIdx = wordIdx
+        node.wordEnd = True
                 
-    def f(self, prefix, suffix):
-        """
-        :type prefix: str
-        :type suffix: str
-        :rtype: int
-        """
+    def find(self, word):
         node = self.root
-        search = suffix + ':' + prefix
-        for c in search:
+        for c in word:
             if c not in node.kids.keys():
-                return -1
+                return False
             node = node.kids[c]
-        return node.wordIdx
-
-# Your WordFilter object will be instantiated and called as such:
-# obj = WordFilter(words)
-# param_1 = obj.f(prefix,suffix)
+        return node.wordEnd
+'''
