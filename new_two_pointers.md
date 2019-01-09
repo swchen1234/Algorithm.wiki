@@ -7,21 +7,38 @@
 
 ***
 # 窗口型
+```
+j = 0
+for i = 0 ... n:
+    while j < n and 满足条件:
+           更新答案；
+           j++
+     更新状态
+```
+
 ## Sliding Window
 [subarray-sum-equals-k](https://leetcode.com/problems/subarray-sum-equals-k/) 
 `Note that since elements can be negative, two pointers does not work here.`
 
 # 相向型
 ## Two Sums
+
+* 法一: Two pointer, 先排序， 左右各一指针 (必须所有元素为正）
+```
+for i = 0 ... n:
+    while j > i and 满足条件:
+           更新答案；
+           j--
+     更新状态
+```
+* 法二: Hash. 
+
 [3 Sum ](https://leetcode.com/problems/3sum/description/)
-`Approach #1: Backtracking. To remove duplicate, if the first element is the same as before, then skip the recursion, since it is already handled in the first case. (get TLE)`
-
-`Approach #2: Two pointer, fix the first pointer, and two pointers in the right remaining subarray, until found the sum of the lo and hi matching the first element.`
-
-`Approache #3: Hash. 假设a < b < c, for( b ) for ( c ), search -(a+b) in the hash.`
-
 [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/description/)
 >Can be solved using both approaches above. 
 
 [valid-triangle-number](https://leetcode.com/problems/valid-triangle-number/)
 >Two Pointer: fix last element, move a, b.
+
+## Dutch National Flag Problem
+
