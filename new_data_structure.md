@@ -40,3 +40,60 @@ Solved using almost the same algo.
 
 [longest-consecutive-sequence](https://leetcode.com/problems/longest-consecutive-sequence/)
 `Union the index of the array, although can also be solved using a simple hashing trick by only searching from the beginning of the sequence.`
+
+
+# Trie
+
+适用情况：
+* 适用于查找前缀
+* 一个一个字母查找
+* 节省空间
+
+* Trie 和 hash的时间复杂度都为O(n), 但空间复杂度上trie要明显优于hash.
+
+from collections import defaultdict
+class TrieNode(object):
+    def __init__(self, char, wordIdx):
+        self.char = char
+        self.wordIdx = wordIdx
+        self.kids = defaultdict(TrieNode)
+        
+class WordFilter(object):
+    def __init__(self, words):
+        """
+        :type words: List[str]
+        """
+        self.root = TrieNode('', -1) # -1 means not word end
+        for i in xrange(len(words)):
+            word = words[i]
+            for k in xrange(len(word)):
+                sufpre = word[k:] + ':' + word
+                #print 'insert ', sufpre
+                self.insert(sufpre, i)
+            self.insert(':' + word, i)
+
+    def insert(self, word, wordIdx):
+        node = self.root
+        for c in word:
+            if c not in node.kids.keys():
+                node.kids[c] = TrieNode(c, -1)
+            node = node.kids[c]
+            node.wordIdx = wordIdx
+                
+    def f(self, prefix, suffix):
+        """
+        :type prefix: str
+        :type suffix: str
+        :rtype: int
+        """
+        node = self.root
+        search = suffix + ':' + prefix
+        for c in search:
+            if c not in node.kids.keys():
+                return -1
+            node = node.kids[c]
+        return node.wordIdx
+
+# Your WordFilter object will be instantiated and called as such:
+# obj = WordFilter(words)
+# param_1 = obj.f(prefix,suffix)
