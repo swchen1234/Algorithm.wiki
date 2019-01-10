@@ -42,3 +42,16 @@ for i = 0 ... n:
 
 ## Dutch National Flag Problem
 
+```
+r, i, j = 0, 0, len(nums) - 1
+while r <= j:
+if nums[r] == 0:
+    nums[r], nums[i] = nums[i], nums[r]
+    i += 1
+    r += 1
+elif nums[r] == 2:
+    nums[r], nums[j] = nums[j], nums[r]               
+    j -= 1
+else:
+r += 1
+```
