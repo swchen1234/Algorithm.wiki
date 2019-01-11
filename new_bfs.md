@@ -88,29 +88,4 @@ A slower classic algo is Bellford, where V - 1 iteration is run, each time, for 
 
 [Network Delay Time](https://leetcode.com/problems/network-delay-time/description/)
 
-[k-similar-strings](https://leetcode.com/problems/k-similar-strings/)
-
-### Bidirectional BFS
-
-This is Cool. The time complexity is reduced from O(k^d) to 2 * O(k ^ (d/2)).
-Naive Implementation:
-
-Bidirectional BFS
-```
-        sourceQueue.add(source);
-        goalQueue.add(goal);
-
-        while (!sourceQueue.isEmpty() || !goalQueue.isEmpty()) {
-            BFSExplore(adjacencyList, sourceQueue, sourceParent);
-            BFSExplore(adjacencyList, goalQueue, goalParent);
-
-            int intersectingVertex = getIntersectingVertex(sourceParent, goalParent);
-
-            if (intersectingVertex != -1) {
-                // Both BFS has intersected, contruct and return the path
-                return getPath(sourceParent, goalParent, intersectingVertex);
-            }
-        }
-```
-
-tracking.
+[k-similar-strings](https://leetcode.com/problems/k-similar-strings/)(需要optimize neighbour)
