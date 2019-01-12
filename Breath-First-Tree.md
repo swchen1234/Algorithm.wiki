@@ -35,7 +35,6 @@ while(!q.empty()){
 ### 1. Find Minimal Path between two points without edge weight
 This kind of question can often be solved using bi-direction method, which reduce the time from O(e^d) to O(e^(d/2)), where e is the maximal edges connected to each node, d is the length of shortest path.
 
-[Open the Lock](https://leetcode.com/problems/open-the-lock/description/)
 
 ### 2. Color Print
 It can also be solved by DFS. For BFS, enqueue all the qualified nodes, after each pop out, enqueue surrounding nodes.
@@ -51,11 +50,7 @@ It can also be solved by DFS. For BFS, enqueue all the qualified nodes, after ea
 
  
 ### 3. Find Minimal Path between two points with edge weight
-The fastest approach is Dijkstra's algo, which keeps a priority_queue with the unvisited cloeset node at top. Each time, pop out the top one, update the length of its adjacent nodes, and push all of them into the queue, marked the poped out node visited. time O(E + V * logV).
 
-A slower classic algo is Bellford, where V - 1 iteration is run, each time, for each node, its adjacent node is updated by val(adjacent node) = min(val(adjacent node), val(node) + edge(node, adjacent node)).  It's more commonly used when the graph has negative edges. run time O(V * E).
-
-[Network Delay Time](https://leetcode.com/problems/network-delay-time/description/)
 
 ### 4. Topological Sort BFS
 For these kind of problem, we first create map containing the starting points and its corresponding ending points. For Undirected Graph, only one map is enough; while for DAG, two maps are needed for ingoing map and outgoing maps.
