@@ -19,6 +19,7 @@ for i = 0 ... n:
 ## Sliding Window
 [subarray-sum-equals-k](https://leetcode.com/problems/subarray-sum-equals-k/) 
 `Note that since elements can be negative, two pointers does not work here.`
+[Fruit into Basket](https://leetcode.com/problems/fruit-into-baskets/)
 
 # 相向型
 ## Two Sums
