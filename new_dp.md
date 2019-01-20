@@ -28,6 +28,7 @@ state/function/initialization/answer
 [student-attendance-record-ii](https://leetcode.com/problems/student-attendance-record-ii/)
 
 [continuous-subarray-sum](https://leetcode.com/problems/continuous-subarray-sum/)
+[subarray-sum-equals-k](https://leetcode.com/problems/subarray-sum-equals-k/)
 
 ## 划分型
 dp[i][j] 代表在分别在s1, s2的划分点
