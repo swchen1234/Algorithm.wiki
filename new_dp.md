@@ -32,7 +32,8 @@ state/function/initialization/answer
 
 [Best Time to Buy and Sell Stocks](https://github.com/swchen1234/algorithm/wiki/Topics)
 
-*Longest Common Subsequence 的变种
+* Longest Common Subsequence 的变种(1d -> 2d, dp[i][j] represent the longest length obtained by A[:i] and B[:j]
+
 [maximum-length-of-repeated-subarray](https://leetcode.com/problems/maximum-length-of-repeated-subarray/)
 
 
