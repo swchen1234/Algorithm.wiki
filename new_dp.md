@@ -29,6 +29,7 @@ state/function/initialization/answer
 
 [continuous-subarray-sum](https://leetcode.com/problems/continuous-subarray-sum/)
 [subarray-sum-equals-k](https://leetcode.com/problems/subarray-sum-equals-k/)
+[Best Time to Buy and Sell Stocks](https://github.com/swchen1234/algorithm/wiki/Topics)
 
 ## 划分型
 dp[i][j] 代表在分别在s1, s2的划分点
