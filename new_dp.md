@@ -32,6 +32,11 @@ state/function/initialization/answer
 
 [Best Time to Buy and Sell Stocks](https://github.com/swchen1234/algorithm/wiki/Topics)
 
+** Longest Common Subsequence 的变种
+
+[maximum-length-of-repeated-subarray](https://leetcode.com/problems/maximum-length-of-repeated-subarray/）
+
+
 ## 划分型
 dp[i][j] 代表在分别在s1, s2的划分点
 [Scramble String](https://leetcode.com/problems/scramble-string/)
