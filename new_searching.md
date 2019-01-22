@@ -28,3 +28,8 @@ if(num[end] == target) return end
 
 `when not sure go left or right(especially duplicate), simply hi--`
 [find-minimum-in-rotated-sorted-array-ii](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array-ii/)
+
+### 值域二分
+
+[nth-magical-number](https://leetcode.com/problems/nth-magical-number/)
+in this case, you need to return the lower bound instead of the mid. `To generalize, if multiple answer can meet the criteria function, just return the lower bound.`
