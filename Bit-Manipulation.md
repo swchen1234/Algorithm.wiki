@@ -2,3 +2,5 @@
 
 https://leetcode.com/problems/sum-of-two-integers/discuss/84278/A-summary:-how-to-use-bit-manipulation-to-solve-problems-easily-and-efficiently
 
+`** i&(i-1) will set the last significant bit to be zero`
+[counting-bits](https://leetcode.com/problems/counting-bits/)
