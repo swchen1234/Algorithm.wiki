@@ -38,7 +38,13 @@ state/function/initialization/answer
 
 ## 划分型
 dp[i][j] 代表在分别在s1, s2的划分点
-[Scramble String](https://leetcode.com/problems/scramble-string/)
+
+[Scramble String](https://leetcode.com/problems/scramble-string/)`用三维DP即可表示两个字符串中的分别两个子串， 因为其长度相等， 最后个坐标可被推导， 所有n^4->n^3`
+
+[palindrome-partitioning-ii](https://leetcode.com/problems/palindrome-partitioning-ii/)`用二维超时， 更好的方法是利用parlindome的性质， 在每个字符左右展开， 另外，用dp[i] 记录A[:i]最小切割次数`
+
+
+
 
 ## 区间型
 * 将数组区间用二位DP表示
