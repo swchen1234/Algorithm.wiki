@@ -40,5 +40,9 @@ state/function/initialization/answer
 dp[i][j] 代表在分别在s1, s2的划分点
 [Scramble String](https://leetcode.com/problems/scramble-string/)
 
+## 区间型
+* 将数组区间用二位DP表示
+[guess-number-higher-or-lower-ii](https://leetcode.com/problems/guess-number-higher-or-lower-ii/)
+
 ## 博弈型
 [guess-number-higher-or-lower-ii](https://leetcode.com/problems/guess-number-higher-or-lower-ii/)
