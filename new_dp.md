@@ -39,3 +39,6 @@ state/function/initialization/answer
 ## 划分型
 dp[i][j] 代表在分别在s1, s2的划分点
 [Scramble String](https://leetcode.com/problems/scramble-string/)
+
+## 博弈型
+[guess-number-higher-or-lower-ii](https://leetcode.com/problems/guess-number-higher-or-lower-ii/)
