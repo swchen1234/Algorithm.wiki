@@ -73,3 +73,4 @@ Longest Common Subsequence 的变种(1d -> 2d, dp[i][j] represent the longest le
 ***
 ## 7. 博弈型
 [guess-number-higher-or-lower-ii](https://leetcode.com/problems/guess-number-higher-or-lower-ii/)
+[can-i-win](https://leetcode.com/problems/can-i-win/)`use DFS + cache to memorize the win-loss prob of each state`
