@@ -42,6 +42,9 @@ state/function/initialization/answer
 [maximum-length-of-repeated-subarray](https://leetcode.com/problems/maximum-length-of-repeated-subarray/)
 [largest-divisible-subset](https://leetcode.com/problems/largest-divisible-subset/)
 
+* dp[i] 
+
+
 ## 3. 划分型
 dp[i][j] 代表在分别在s1, s2的划分点
 
