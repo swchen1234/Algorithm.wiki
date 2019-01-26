@@ -138,9 +138,6 @@ when I solve it for the first time, I spent a lot of time handling corner case u
 [Wildcard Matching](https://leetcode.com/problems/wildcard-matching/description/)
 This is very similar to the Regular Expression Matching problem and also solved in the same way. Similarly, this can also be solved through backtracking with memorization. The key point is to address the p[0] == *, in this case, dp[1, ... n][0] = true. when p[j] == *, dp[i][j] = dp[i+1][j] || dp[i][j+1].
 
-[Burst Ballon](https://leetcode.com/problems/burst-balloons/description/)
-Since the last ballon to be burst in the subarray is sure to adjacent to the the left and right end of the subarray, so it is better to think reversely : helper(left half) + helper(right half) + left end * last ballon * right end。
-
 ***
 
 ### 4. Each element is a multi-dim array. In this case, always think about sorting element first and try to find ways to skip iterate all previous/later elements by utilizing the special feature of the problem. One textbook example is the stacking box problem. 
