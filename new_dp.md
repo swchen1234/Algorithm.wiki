@@ -10,8 +10,8 @@
 
 
 ## 八大类型
-* 坐标型
-* 接龙型
+* 坐标型（15%）
+* 接龙型（30%）
 * 划分型/匹配型/背包型
 * 区间型/树图型/博弈型(90%博弈型都为DP）
 
@@ -39,7 +39,6 @@ state/function/initialization/answer
 [Best Time to Buy and Sell Stocks](https://github.com/swchen1234/algorithm/wiki/Topics)
 [unique-substrings-in-wraparound-string](https://leetcode.com/problems/unique-substrings-in-wraparound-string/)`Use a seperate count table recording the count of all possible substring ending in c, 以避免重复。 essentianlly, it is caching all the substring ending in c, since the length of the substring determine the substring uniquely, storing count is enough.`
 
-* Longest Common Subsequence 的变种(1d -> 2d, dp[i][j] represent the longest length obtained by A[:i] and B[:j]
 [maximum-length-of-repeated-subarray](https://leetcode.com/problems/maximum-length-of-repeated-subarray/)
 [largest-divisible-subset](https://leetcode.com/problems/largest-divisible-subset/)
 
@@ -59,12 +58,18 @@ dp[i][j] 代表在分别在s1, s2的划分点
 * 将数组区间用二位DP表示
 [guess-number-higher-or-lower-ii](https://leetcode.com/problems/guess-number-higher-or-lower-ii/)
 
-## 5. 背包型
+## 5. 匹配型
+* 往往都是两个字符窜
+
+Longest Common Subsequence 的变种(1d -> 2d, dp[i][j] represent the longest length obtained by A[:i] and B[:j]
+
+
+## 6. 背包型
 * find maximal value for the first i items, constrained by weight <= j. dp[i][j] = max(dp[i][j], dp[i-1][j-weight_i] + value_i)
 * find minimal weight for the first i items, constrained by value >= j. dp[i][j] = min(dp[i][j], dp[i-1][j-value_i] + weight_i)
 
 [partition-equal-subset-sum](https://leetcode.com/problems/partition-equal-subset-sum/)`dp[i][j]表示我们是否可以在前i个数找到序列和为j`
 
 ***
-## 6. 博弈型
+## 7. 博弈型
 [guess-number-higher-or-lower-ii](https://leetcode.com/problems/guess-number-higher-or-lower-ii/)
