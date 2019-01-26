@@ -58,6 +58,9 @@ dp[i][j] 代表在分别在s1, s2的划分点
 * 将数组区间用二位DP表示
 [guess-number-higher-or-lower-ii](https://leetcode.com/problems/guess-number-higher-or-lower-ii/)
 
+[Burst Ballon](https://leetcode.com/problems/burst-balloons/description/)
+`Since the last ballon to be burst in the subarray is sure to adjacent to the the left and right end of the subarray, so it is better to think reversely : helper(left half) + helper(right half) + left end * last ballon * right end。`
+
 ## 5. 匹配型
 * 往往都是两个字符窜
 
