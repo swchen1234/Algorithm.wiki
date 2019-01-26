@@ -23,7 +23,13 @@
 state/function/initialization/answer
 ***
 
-## 接龙型
+## 1. 坐标型
+[dungeon-game](https://leetcode.com/problems/dungeon-game/)`Move backward from lower right corner`
+
+
+***
+
+## 2. 接龙型
 若dp[i]无法用dp[j](j < i) 表示， dp[i]表示以i结尾的值； 否则，dp[i]表示前i个的最大/优/trueOrFalse 值。
 [student-attendance-record-ii](https://leetcode.com/problems/student-attendance-record-ii/)
 
@@ -36,7 +42,7 @@ state/function/initialization/answer
 [maximum-length-of-repeated-subarray](https://leetcode.com/problems/maximum-length-of-repeated-subarray/)
 [largest-divisible-subset](https://leetcode.com/problems/largest-divisible-subset/)
 
-## 划分型
+## 3. 划分型
 dp[i][j] 代表在分别在s1, s2的划分点
 
 [Scramble String](https://leetcode.com/problems/scramble-string/)`用三维DP即可表示两个字符串中的分别两个子串， 因为其长度相等， 最后个坐标可被推导， 所有n^4->n^3`
@@ -44,11 +50,9 @@ dp[i][j] 代表在分别在s1, s2的划分点
 [palindrome-partitioning-ii](https://leetcode.com/problems/palindrome-partitioning-ii/)`用二维超时， 更好的方法是利用parlindome的性质， 在每个字符左右展开， 另外，用dp[i] 记录A[:i]最小切割次数`
 
 
-
-
-## 区间型
+## 4. 区间型
 * 将数组区间用二位DP表示
 [guess-number-higher-or-lower-ii](https://leetcode.com/problems/guess-number-higher-or-lower-ii/)
 
-## 博弈型
+## 5. 博弈型
 [guess-number-higher-or-lower-ii](https://leetcode.com/problems/guess-number-higher-or-lower-ii/)
