@@ -53,6 +53,7 @@ dp[i][j] 代表在分别在s1, s2的划分点
 
 [palindrome-partitioning-ii](https://leetcode.com/problems/palindrome-partitioning-ii/)`用二维超时， 更好的方法是利用parlindome的性质， 在每个字符左右展开， 另外，用dp[i] 记录A[:i]最小切割次数`
 
+[problems/largest-sum-of-averages](https://leetcode.com/problems/largest-sum-of-averages/)`dp[i][k]代表A[:i]分成k组最大平均`
 
 ## 4. 区间型
 * 将数组区间用二位DP表示
@@ -60,6 +61,10 @@ dp[i][j] 代表在分别在s1, s2的划分点
 
 [Burst Ballon](https://leetcode.com/problems/burst-balloons/description/)
 `Since the last ballon to be burst in the subarray is sure to adjacent to the the left and right end of the subarray, so it is better to think reversely : helper(left half) + helper(right half) + left end * last ballon * right end。`
+
+[strange-printer](https://leetcode.com/problems/strange-printer/)`dp[i,j] = max(dp[i,k+1] + dp[k, j]) for all s[k] == s[i]`
+
+[remove-boxes](https://leetcode.com/problems/remove-boxes/) `This is hard, I cannot even fully understand the solution.`
 
 ## 5. 匹配型
 * 往往都是两个字符窜
