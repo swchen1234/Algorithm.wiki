@@ -77,6 +77,7 @@ Longest Common Subsequence 的变种(1d -> 2d, dp[i][j] represent the longest le
 * find minimal weight for the first i items, constrained by value >= j. dp[i][j] = min(dp[i][j], dp[i-1][j-value_i] + weight_i)
 
 [partition-equal-subset-sum](https://leetcode.com/problems/partition-equal-subset-sum/)`dp[i][j]表示我们是否可以在前i个数找到序列和为j`
+[tallest-billboard](https://leetcode.com/problems/tallest-billboard/)`不是很懂`
 
 ***
 ## 7. 博弈型
