@@ -26,6 +26,7 @@ state/function/initialization/answer
 ## 1. 坐标型
 [dungeon-game](https://leetcode.com/problems/dungeon-game/)`Move backward from lower right corner`
 
+[out-of-boundary-paths](https://leetcode.com/problems/out-of-boundary-paths/)`不要double counting`
 
 ***
 
