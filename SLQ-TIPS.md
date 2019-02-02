@@ -14,3 +14,10 @@ round(
   0),
 2) as accept_rate;        
  
+* Self Join
+
+```
+SELECT column_name(s)
+FROM table1 T1, table1 T2
+WHERE condition;
+```
