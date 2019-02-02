@@ -13,7 +13,8 @@ round(
 (select count(*) from (select distinct sender_id, send_to_id from friend_request ) as sender ),
   0),
 2) as accept_rate;        
- 
+```
+
 * Self Join
 
 ```
