@@ -18,3 +18,5 @@ for a in A:
 ```
 [maximum-sum-circular-subarray/solution](https://leetcode.com/problems/maximum-sum-circular-subarray/solution/)
 
+## Simulation
+[pour-water](https://leetcode.com/problems/pour-water/)`Hard to think of a way, and only by coding the scenario` 
