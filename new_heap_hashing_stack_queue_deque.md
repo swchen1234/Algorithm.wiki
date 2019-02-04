@@ -27,3 +27,7 @@ Heap 为统称， 而pq为heap 的完美二叉树实现， 用array实现， 每
 
 4) 单调栈用来照左/右第一个比当前元素大/小的元素 
 [remove-k-digits](https://leetcode.com/problems/remove-k-digits/)`the biggest number we can achieve by removing one element is by remove the first peak element(bigger than its right), hence we do it k times. can be optimized by only storing the value smaller than right, hence a monotonic increasing stack`
+
+# Deque
+* 由doubly linked list 来实现
+[sliding-window-maximum](https://leetcode.com/problems/sliding-window-maximum/) `经典题：用单调减deque的好处是永远只存将来可能成为max的值`
