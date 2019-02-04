@@ -24,3 +24,6 @@ Heap 为统称， 而pq为heap 的完美二叉树实现， 用array实现， 每
 
 1) 用来记录当前信息
 [exclusive-time-of-functions](https://leetcode.com/problems/exclusive-time-of-functions/)
+
+4) 单调栈用来照左/右第一个比当前元素大/小的元素 
+[remove-k-digits](https://leetcode.com/problems/remove-k-digits/)`the biggest number we can achieve by removing one element is by remove the first peak element(bigger than its right), hence we do it k times. can be optimized by only storing the value smaller than right, hence a monotonic increasing stack`
