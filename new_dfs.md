@@ -37,6 +37,8 @@ https://leetcode.com/problems/flip-game-ii/
 [Permutations II](https://leetcode.com/problems/permutations-ii/description/)
 >only insert element before the duplicated ones, once for(k) once k != 0 and nums[i] == temp[k-1] => break. consider insert [2] to [2,1], we will only insert at position 0. if position 1, [2, 2, 1] will be the same as position 0; if position 2, [2, 1, 2] will already be included when inserting 2 to [1, 2] at position 0.
 
+[partition-to-k-equal-sum-subsets](https://leetcode.com/problems/partition-to-k-equal-sum-subsets/)`Can use binary to represent if ith has been included.`
+
 ### 2. Iteration 的实现
 *背诵
 ```
