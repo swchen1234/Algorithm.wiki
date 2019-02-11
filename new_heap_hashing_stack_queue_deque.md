@@ -11,6 +11,7 @@ Rehashing 条件： 当size /capacity > 10% 时
 Heap 为统称， 而pq为heap 的完美二叉树实现， 用array实现， 每个位置对应heap中的位置
 
 [merge-k-sorted-lists](https://leetcode.com/problems/merge-k-sorted-lists/)
+[find-k-pairs-with-smallest-sums](https://leetcode.com/problems/find-k-pairs-with-smallest-sums/) 情侣配对题
 
 ***
 
