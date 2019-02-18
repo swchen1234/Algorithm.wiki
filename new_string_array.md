@@ -6,6 +6,8 @@
 [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/description/)
 `Use a hash set to store all values, and only check from the beginning of the consecutive sequence(the previous value is not in the set). For each such value, we search the set consecutive until we cannot find consecutive, then this is the length of subsequence starting at this value.`
 
+[number-of-matching-subsequences}(https://leetcode.com/problems/number-of-matching-subsequences/)
+
 
 ## PreSum
 [flip-string-to-monotone-increasing](https://leetcode.com/problems/flip-string-to-monotone-increasing/)
