@@ -38,6 +38,7 @@ Solved it recursively by finding the root node in Inorder array, and break it to
 [Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/description/)
 not hard, but need to remember set the left tree to be NULL.
 
+[count-complete-tree-nodes/](https://leetcode.com/problems/count-complete-tree-nodes/) Simply recursion.
 ## 2. Queue Approach
 
 [Binary Tree Level Order Traverse](https://leetcode.com/problems/binary-tree-level-order-traversal/description/)
