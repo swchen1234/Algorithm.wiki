@@ -1,10 +1,10 @@
 ## 1. Tree Traversal
 ## 2. Graph Traversal
 * Graph BFS 和 Tree BFS的区别在于graph 可能多次访问某个node, 所以要hash visit.
-    1) LevelOrderTraversal
-    2) Connected Component
-    3) Topological Sort
-    4) Shortest Path(仅限无向图， 且边长都相同）
+    #### 1) LevelOrderTraversal
+    #### 2) Connected Component
+    #### 3) Topological Sort
+    #### 4) Shortest Path(仅限无向图， 且边长都相同）
         a) Without Edge Length
             By Queue, the speed can be improved by using bi-directional graph
         b) With Edge Length
@@ -75,7 +75,31 @@ while(!start.empty()){
 ***
 ## 1. Tree BFS
 ## 2. Graph BFS
-### 1) Shortest Path Without Edge
+### 1) Graph BFS level order Traversal
+### 2) Connected Compoenent
+
+[Clone Graph](https://leetcode.com/explore/interview/card/microsoft/31/trees-and-graphs/210/)
+Solved the hash the mapping from original node to new node and dfs.
+
+### 3) Topological Sort
+** Kahn algo(recommended)
+** DFS
+
+[Course Schedule](https://leetcode.com/explore/interview/card/top-interview-questions-hard/118/trees-and-graphs/847/)
+Keep on visited boolean list, and a current visited boolean list to keep track of nodes visited on the current search in DFS if visit a node already visited in the current path, then there is a cycle.
+
+[Course Schedule II](https://leetcode.com/problems/course-schedule-ii/description/)
+Similarly, use a visited boolean vector to keep track of nodes visited, and a current boolean vector to record the nodes on path. If meet the node on curr path during DFS, then a cycle is found. Otherwise, add node to the result when no adjacent visited hasn't not been visited;
+
+This can also be solved via Kahn's algo, by only adding the nodes with no incoming nodes.
+
+[Longest Increasing Path in a Matrix](https://leetcode.com/problems/longest-increasing-path-in-a-matrix/description/)
+Go through each element find the shortest path starting from it and memorize it. 
+
+[Alien Dictionary](https://leetcode.com/problems/alien-dictionary/description/)
+Create node graph by comparing the character order of adjacent words, including node precede itself. Then simply apply topo sort on the created graph.
+
+### 4.1) Shortest Path Without Edge
 
 [Open the Lock](https://leetcode.com/problems/open-the-lock/description/)
 
@@ -84,10 +108,26 @@ while(!start.empty()){
 [Word Ladder II](https://leetcode.com/problems/word-ladder-ii/description/) 
 >BFS find the shortest length first and record the length of each node to destination, and then use DFS to construct the path.
 
-### 2) Shortest Path With Edge Length:
+
+### 4.2) Shortest Path With Edge Length:
     * Dijistra
     * BellFord
 
 [Network Delay Time](https://leetcode.com/problems/network-delay-time/description/)
 
 [k-similar-strings](https://leetcode.com/problems/k-similar-strings/)(需要optimize neighbour)
+
+
+## 3. Others' BFS
+### 1) Color Print Problems
+[Number of Islands]
+Traverse all nodes, when meet island, add cnt by one and paint all adjacent islands to zero. continue Traverse.
+
+[Surrounded Regions](https://leetcode.com/explore/interview/card/top-interview-questions-hard/118/trees-and-graphs/843/)
+Set all regions connected to the boarder to some temporary variables, then mark all remaining 0 to x, then turned the temporary ones back to 0.
+
+
+
+
+
+
