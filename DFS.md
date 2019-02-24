@@ -30,7 +30,8 @@ DFS(node){
 ```
 ***
 
-### 1.1 Just Recusion
+## 1. Combination/Permutation
+### 1.1 find all sequences that match the certain criteria
 [Max Area of Island](https://leetcode.com/problems/max-area-of-island/description/)
 (handle the duplicates through changing the original value to be zero.)
 
@@ -48,37 +49,54 @@ Can also be solved by DFS. The key is to start searching from gate.
 [Robot Room Cleaner](https://leetcode.com/problems/robot-room-cleaner/description/)
 Simply DFS from the starting node while keep tracking of the visited status of node position relative to the starting point.
 
-### 1.2 Duplicated Value 
+leetcode 52 [N-Queens II](https://leetcode.com/problems/n-queens-ii/description/)
+
+### 1.2 find all possible sequence 
+
+* which means any search along the path is a valid result and need to be added to the final result. Typical question is find all subset. Here there is no target, so each search along the path is added to the result.
+
+leetcode #78 [subset](https://leetcode.com/problems/subsets/description/)
+
+leetcode #39 [combination sum](https://leetcode.com/problems/combination-sum/description/)
+leetcode #46 [Permutation](https://leetcode.com/problems/permutations/description/)
+
+This can be elegantly solved by swapping the current index element and later element, which definitely beat the way of insert and erase element from the previous construction.
+
+leetcode #77 [Combinations](https://leetcode.com/problems/combinations/description/)
+leetcode $46 [Permutation](https://leetcode.com/problems/permutations/description/)
+Each iteration insert indexed element to all possible positions of temp, until index reaches the end.
+
+
+leetcode #78 [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/description/)
+
+leetcode# 131 [Palindrome Partition](https://leetcode.com/problems/palindrome-partitioning/description/)
+
+leetcode# 79  [word search](https://leetcode.com/problems/word-search/description/)<br/>
+leetcode# 93 [Restore IP Address](https://leetcode.com/problems/restore-ip-addresses/description/)<br/>
+leetcode# 51 [N Queens](https://leetcode.com/problems/n-queens/description/)<br/>
+leetcode# 37 [Sudoku Solver](https://leetcode.com/problems/sudoku-solver/description/) (Here, the idx are two dimensional, and the element to try in the for loop is the number to be put at the position).<br/>
+leetcode# 282 [Expression Add Operator] (https://leetcode.com/problems/expression-add-operators/description/)<br/>
+
+
+leetcode 301 [Remove Invalid Parenthesis](https://leetcode.com/problems/remove-invalid-parentheses/description/) This problem seems no harder at all at first glance. But the key point is to find the minimal removal results. To do this, simply compare with the current minimal removal steps at eh end of backtracking and update is not enough. As it can potentially store all the possible results. A smart way to handle this is simply find result which only removes the extra parenthesis. For example, if we have two more ')' in the original expression, then when we not include one ')' in the path, then we are essentially reduce the extra right parenthsis by one. Oh the other hand, if we not include the non-extra parenthesis, than it is definitely not the optimal solution, and we can stop the search on the path immediately; Another issue we need to handle is the duplicates in the path, for the solution i submit, it is simply handled by a set. It is something to be further improved. It seems to me, not sure if it right, the reason why leftRem and rightRem are both kept, instead of one single number is to for early eliminiating. when two rem variables can stop immiediately when leftRem or rightRem goes negative, however, if just use one number, then the negative value simply means extra right and vise versa.<br/>
+
+### 2 Duplicated Value 
 * In this situation, only need to sort the candidates first and no need to recurse the duplicates except the first appearance. The following elements are considered only if all previous same value have been added to the path. This is because the function skip the first appearance and contain the second (foo(candidates, firstAppearIdx + 1, temp, res), where temp doesn't contain the fist appearance) will be included in the function contains the first appearance and skip the second element(foo(candidates, firstAppearIdx + 1, temp, res), where temp contains the first appearance). If in the second level, the second element is not added to the temp, then it will be the same as the first case. 
 
-[subsets-ii](https://leetcode.com/problems/subsets-ii/)
-`if nums[i] == nums[i-1] and i > idx : continue`
-
+[subsets II](https://leetcode.com/problems/subsets-ii/)`if nums[i] == nums[i-1] and i > idx : continue`
 [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/description/)
-[Permutations II](https://leetcode.com/problems/permutations-ii/description/)
->only insert element before the duplicated ones, once for(k) once k != 0 and nums[i] == temp[k-1] => break. consider insert [2] to [2,1], we will only insert at position 0. if position 1, [2, 2, 1] will be the same as position 0; if position 2, [2, 1, 2] will already be included when inserting 2 to [1, 2] at position 0.
-
+[Permutations II](https://leetcode.com/problems/permutations-ii/description/) `only insert element before the duplicated ones, once for(k) once k != 0 and nums[i] == temp[k-1] => break. consider insert [2] to [2,1], we will only insert at position 0. if position 1, [2, 2, 1] will be the same as position 0; if position 2, [2, 1, 2] will already be included when inserting 2 to [1, 2] at position 0.`
 [partition-to-k-equal-sum-subsets](https://leetcode.com/problems/partition-to-k-equal-sum-subsets/)`Can use binary to represent if ith has been included.`
 
+### 3. Two Dim matrix DFS
+见[BFS](https://github.com/swchen1234/algorithm/wiki/BFS)
 
-### 3. change the organization of the tree
+leetcode 19 [word search] (https://leetcode.com/problems/word-search/description/)
+This looks very much like the color print problem solved by DFS. To me, it is almost brute force by matching the head and compare one by one.
 
-[Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/description/)
-(This question really gives me a big headache when trying to correctly and concisely handle the null ptr in the recursion)
+leetcode # 212[word search II](https://leetcode.com/problems/word-search-ii/description/)This problem is solved by backtracking on trie. All the words are used to build a trie, while during the backtracking, each starting board value is compared with the trie, and backtracking if match; To avoid return duplicated words, once a word is find, remove the endOfWord label for this word in the trie.<br/>
 
-### 4. Clone Tree
-[Clone Graph](https://leetcode.com/problems/clone-graph/description/)
-(use a hash table to storing the old node corresponding to the new node)
-
-### 5. Color Print Problems
-Usually by finding the qualified point, and DFS surrounding neighbours. Sometimes, involving converting result to a temprary value and convert back, in order to prevent duplicate works(loop).
-
-[Number of Islands](https://leetcode.com/problems/number-of-islands/description/)
-
-[Pacific Atlantic](https://leetcode.com/submissions/detail/152967969/)
-(This involves two colors, to prevent cycle, we can print one color first, and then the other.)
-
-### 6. Topological Sort(Detect Cycle)
+### 4. Topological Sort(Detect Cycle)
 见[BFS](https://github.com/swchen1234/algorithm/wiki/BFS)
 [Reconstruct Iteneary](https://leetcode.com/problems/reconstruct-itinerary/description/)
 (Famous Hierholzer's algorithm to solve Eularian Path, see wiki. Basically, find a valid path first until can no longer goes further, and find nodes with extra loop backward, add the loops to the path.)
