@@ -81,3 +81,15 @@ class WordFilter(object):
             node = node.kids[c]
         return node.wordEnd
 ```
+
+***
+
+
+# Binary Index Tree & Segment Tree
+Binary Index Tree use bit feature to store the sum up to index i. 
+Segment Tree store the sum with range [i, j].
+
+[Range Sum Query - Mutable](https://leetcode.com/problems/range-sum-query-mutable/description/)
+
+[Range Sum Query 2D - Mutable](https://leetcode.com/problems/range-sum-query-2d-mutable/description/)
+This is 2D vairants.
