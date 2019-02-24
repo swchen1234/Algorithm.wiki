@@ -81,6 +81,21 @@ Use a stack to store the node to be returned next. This question is essentially 
 traversal/description/)
 Each level pop out element from the old stack, push it to the new stack. Whether left or right kid first depends on the odd/even number of level.
 
+[Path Sum](https://leetcode.com/problems/path-sum/description/)
+[Path Sum II](https://leetcode.com/problems/path-sum-ii/description/)
+(remember to check the leaf through if(!root->left && !root->right && sum == root->val) at the beginning of the recursion function.)
+
+[Sum Root to Leaf Number](https://leetcode.com/problems/sum-root-to-leaf-numbers/description/)
+(same approach)
+
+[House Robber III](https://leetcode.com/problems/house-robber-iii/description/)
+(the simple DFS problem can be improved with DP map<treenode*, int>, or can be further reduced with two value for each tree node.)<br/>
+[Binary Tree Max Path Sum](https://leetcode.com/explore/interview/card/top-interview-questions-hard/118/trees-and-graphs/845/)
+(This is a naive implementation of DFS on Tree. Only need to keep track of the maximal value seen so far. Two cases need to take care: 1. path make a turn at the root. 2. path start with the root.)</br>
+
+[Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/description/)
+(This question really gives me a big headache when trying to correctly and concisely handle the null ptr in the recursion)
+
 ***
             
 ## 2. Binary Search Tree
