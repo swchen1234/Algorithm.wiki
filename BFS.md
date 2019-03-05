@@ -99,6 +99,8 @@ Go through each element find the shortest path starting from it and memorize it.
 [Alien Dictionary](https://leetcode.com/problems/alien-dictionary/description/)
 Create node graph by comparing the character order of adjacent words, including node precede itself. Then simply apply topo sort on the created graph.
 
+[Minimum Height Tree](https://leetcode.com/problems/minimum-height-trees/description/)
+
 ### 4.1) Shortest Path Without Edge
 
 [Open the Lock](https://leetcode.com/problems/open-the-lock/description/)
@@ -126,6 +128,14 @@ Traverse all nodes, when meet island, add cnt by one and paint all adjacent isla
 [Surrounded Regions](https://leetcode.com/explore/interview/card/top-interview-questions-hard/118/trees-and-graphs/843/)
 Set all regions connected to the boarder to some temporary variables, then mark all remaining 0 to x, then turned the temporary ones back to 0.
 
+[0 1 Matrix](https://leetcode.com/problems/01-matrix/description/)
+(It is really painful for me to get the answer right, the key thing is to enqueue all the 0 nodes and spread around.)
+
+[Mineweeper](https://leetcode.com/problems/minesweeper/description/)
+(This can be made less tedious by doing a for loop while find the surrounding eight points, only need to exclude the central one.)
+
+[Is Graph Bipartitie?](https://leetcode.com/problems/is-graph-bipartite/description/)
+(This is a variation of graph coloring problem, each time a different color if printed based on the previous node, so we need to maintain a list keeping track of the color of printed nodes.)
 
 
 
