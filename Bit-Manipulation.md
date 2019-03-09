@@ -6,3 +6,4 @@ https://leetcode.com/problems/sum-of-two-integers/discuss/84278/A-summary:-how-t
 [counting-bits](https://leetcode.com/problems/counting-bits/)
 
 `** mask = 0xff set all the last 32 bits to be 1.`
+[repeated-dna-sequences](https://leetcode.com/problems/repeated-dna-sequences/) `Robin Karp 的变种`
