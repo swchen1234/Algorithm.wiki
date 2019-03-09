@@ -103,6 +103,8 @@ This looks very much like the color print problem solved by DFS. To me, it is al
 
 leetcode # 212[word search II](https://leetcode.com/problems/word-search-ii/description/)This problem is solved by backtracking on trie. All the words are used to build a trie, while during the backtracking, each starting board value is compared with the trie, and backtracking if match; To avoid return duplicated words, once a word is find, remove the endOfWord label for this word in the trie.<br/>
 
+[number-of-distinct-islands](https://leetcode.com/problems/number-of-distinct-islands/)`用tuple of points along the path 记录dfs的路径， 相同形状的岛应该有相同的路径`
+
 ### 4. Topological Sort(Detect Cycle)
 见[BFS](https://github.com/swchen1234/algorithm/wiki/BFS)
 [Reconstruct Iteneary](https://leetcode.com/problems/reconstruct-itinerary/description/)
