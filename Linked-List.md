@@ -72,6 +72,8 @@ This can be solved smartly by duplicate nodes like nodeOld1 -> nodeNew1 -> nodeO
 
 [Odd Even List](https://leetcode.com/explore/interview/card/top-interview-questions-medium/107/linked-list/784/)
 
+[partition-list](https://leetcode.com/problems/partition-list/)`Separate into a smaller LL and a bigger LL, then concatenate the two LL.`
+
 ## 4. Solved by Recursion
 [Reverse Nodes in k-groups](https://leetcode.com/problems/reverse-nodes-in-k-group/)
 Construct the reverse nodes at first k - 1 nodes and call func(kth node) recursively.
