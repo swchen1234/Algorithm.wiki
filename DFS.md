@@ -49,6 +49,8 @@ Can also be solved by DFS. The key is to start searching from gate.
 [Robot Room Cleaner](https://leetcode.com/problems/robot-room-cleaner/description/)
 Simply DFS from the starting node while keep tracking of the visited status of node position relative to the starting point.
 
+[delete-node-in-a-bst](https://leetcode.com/problems/delete-node-in-a-bst/)`Classic Approach to remove node in BST, 3 cases.`
+
 leetcode 52 [N-Queens II](https://leetcode.com/problems/n-queens-ii/description/)
 
 ### 1.2 find all possible sequence 
