@@ -4,3 +4,5 @@ https://leetcode.com/problems/sum-of-two-integers/discuss/84278/A-summary:-how-t
 
 `** i&(i-1) will set the last significant bit to be zero`
 [counting-bits](https://leetcode.com/problems/counting-bits/)
+
+`** mask = 0xff set all the last 32 bits to be 1.`
