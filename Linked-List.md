@@ -36,6 +36,8 @@ It takes me a while to figure it right. the key point is have the toAdd pointer 
 [Add Two Numbers II](https://leetcode.com/problems/add-two-numbers-ii/description/)
 This is inspired by Plus One Linked List by keep tracking of the last not-9 position and current position. Of course, the problem needs to be start with count the difference of the two LL and swap them to make sure the first LL is always longer.
 
+[rotate-list](https://leetcode.com/problems/rotate-list/)`快慢指针，使满指针指向newhead前一个`
+
 ## 2. dummy node trick
 Nearly 90% of the linked list question is solved with this trick.
 ```       
