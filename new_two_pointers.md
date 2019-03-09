@@ -21,6 +21,7 @@ for i = 0 ... n:
 `Note that since elements can be negative, two pointers does not work here.`
 [Fruit into Basket](https://leetcode.com/problems/fruit-into-baskets/)
 
+[permutation-in-string](https://leetcode.com/problems/permutation-in-string/)`用一个unmatchedCount优化做sliding window`
 # 相向型
 ## Two Sums
 
