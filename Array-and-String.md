@@ -1,5 +1,3 @@
-These are probably the most frequent questions asked during an interview.
-
 Technique to solve varys, often involved other data structure or algorithm, such as hash table, dynamic programming. Common techniques include following,
 
 *** Tips from EPI ***
@@ -8,7 +6,6 @@ Technique to solve varys, often involved other data structure or algorithm, such
 * Integer represented in array => process from the back.
 * It is very easy to make off-by-1, past-by-one mistake.
 * Some time just allocate array of size n + 1 to simplify the indexing.
-******
 
 ```
 //Allocating and Instantiation an array and vector:
@@ -19,21 +16,18 @@ array<int, 3> A = {1, 2, 3}
 vector<vector<int>> A = {{1,2},{3,4}, {5,6}}
 array<array<int, 2>, 3> A = {{1,2},{3,4}, {5,6}}
 ```
-
-## 1. Two pointers
-[Remove Duplicate in Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/description/)
-Simple two pointers, one read pointer & one write pointer is enough. No need for a prev element pointer.
-
-[Move Zeros](https://leetcode.com/problems/move-zeroes/description/)There is a faster version of two pointers solution, that optimizing the case when there are a lot of zeros in the end already. We simply swap the write pointer and read pointer when the read pointer pointing to a non-zero element.
+******
 
 
-[3 sum](https://leetcode.com/problems/3sum/description/)
-This is solved through the same way as two sum on sorted array using two pointer pointing to the range start and range end. To handle the extra element, we can fix the starting element first, and search qualified remaining two elements int he right part of the start elements.
+## 1. hashing
 
-[Container With Most Water](https://leetcode.com/problems/container-with-most-water/description/)
-This also belongs to Skyline problems. One of the classics in Two Pointers, notice the height of the water is decided by the smaller of two walls, so in order to increase it, we need to replace the smaller wall by its next wall. 
+[subarray-sum-equals-k](https://leetcode.com/problems/subarray-sum-equals-k/) 
+`Note that since elements can be negative, two pointers does not work here.`
 
-## 2. Solved by Hashtable
+[Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/description/)
+`Use a hash set to store all values, and only check from the beginning of the consecutive sequence(the previous value is not in the set). For each such value, we search the set consecutive until we cannot find consecutive, then this is the length of subsequence starting at this value.`
+
+[number-of-matching-subsequences}(https://leetcode.com/problems/number-of-matching-subsequences/)
 
 [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/solution/)
 [Intersection of Two Arrays II](https://leetcode.com/problems/intersection-of-two-arrays-ii/description/) 
@@ -56,7 +50,35 @@ This is straight forward in hash map, where the key can be the sorted anagram, o
 [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/description/)
 Use a hash set to store all values, and only check from the beginning of the consecutive sequence(the previous value is not in the set). For each such value, we search the set consecutive until we cannot find consecutive, then this is the length of subsequence starting at this value.
 
-## 3. Smart One Pass
+## 2. PreSum
+[flip-string-to-monotone-increasing](https://leetcode.com/problems/flip-string-to-monotone-increasing/)
+*Maximal subarray sum => Kadane's algo
+```
+sum = 0
+for a in A:
+    sum = a + max(sum, 0)
+    ans = max(ans, sum)
+```
+[maximum-sum-circular-subarray/solution](https://leetcode.com/problems/maximum-sum-circular-subarray/solution/)
+
+## 3. Simulation
+[pour-water](https://leetcode.com/problems/pour-water/)`Hard to think of a way, and only by coding the scenario` 
+
+
+## 1. Two pointers
+[Remove Duplicate in Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/description/)
+Simple two pointers, one read pointer & one write pointer is enough. No need for a prev element pointer.
+
+[Move Zeros](https://leetcode.com/problems/move-zeroes/description/)There is a faster version of two pointers solution, that optimizing the case when there are a lot of zeros in the end already. We simply swap the write pointer and read pointer when the read pointer pointing to a non-zero element.
+
+
+[3 sum](https://leetcode.com/problems/3sum/description/)
+This is solved through the same way as two sum on sorted array using two pointer pointing to the range start and range end. To handle the extra element, we can fix the starting element first, and search qualified remaining two elements int he right part of the start elements.
+
+[Container With Most Water](https://leetcode.com/problems/container-with-most-water/description/)
+This also belongs to Skyline problems. One of the classics in Two Pointers, notice the height of the water is decided by the smaller of two walls, so in order to increase it, we need to replace the smaller wall by its next wall. 
+
+## 4. Smart One Pass
 
 [Best Time to Buy and Sell Stock II](https://leetcode.com/explore/interview/card/top-interview-questions-easy/92/array/564/) Just add the increments.
 
@@ -74,6 +96,9 @@ This is solved super smart through deque, which only contains the potential maxi
 
 [Longest Substring with At Most K Distinct Characters](https://leetcode.com/problems/longest-substring-with-at-most-k-distinct-characters/description/)
 Again, using two pointers to represent sliding window. No need to use a set and a count vector to represent the unique elements. A count vector is enough. 
+
+[find-all-duplicates-in-an-array](https://leetcode.com/problems/find-all-duplicates-in-an-array/) `Setting the number index by the element to be negative, when meet negative num, we know it has been set already. `
+
 
 ## 4. Rotation Problems
 
