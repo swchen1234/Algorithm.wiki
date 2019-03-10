@@ -53,6 +53,8 @@ Simply DFS from the starting node while keep tracking of the visited status of n
 
 leetcode 52 [N-Queens II](https://leetcode.com/problems/n-queens-ii/description/)
 
+[binary-tree-longest-consecutive-sequence](https://leetcode.com/problems/binary-tree-longest-consecutive-sequence/)
+
 ### 1.2 find all possible sequence 
 
 * which means any search along the path is a valid result and need to be added to the final result. Typical question is find all subset. Here there is no target, so each search along the path is added to the result.
