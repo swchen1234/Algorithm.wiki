@@ -109,8 +109,8 @@ Create node graph by comparing the character order of adjacent words, including 
 
 [Word Ladder II](https://leetcode.com/problems/word-ladder-ii/description/) 
 >BFS find the shortest length first and record the length of each node to destination, and then use DFS to construct the path.
-
-
+[minimum-genetic-mutation](https://leetcode.com/problems/minimum-genetic-mutation/)
+>晚期的word ladder题， 记住给不要给每个字母创建邻居， 而是在bfs的搜素中，每个字符用26个字母replace， 看是否存在于候选中。
 ### 4.2) Shortest Path With Edge Length:
     * Dijistra
     * BellFord
