@@ -39,6 +39,9 @@ for i = 0 ... n:
 [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/description/)
 >Can be solved using both approaches above. 
 
+[3sum-smaller](https://leetcode.com/problems/3sum-smaller/)
+>Similar as 3 Sum, when meet criteria, all points between j and k are qualified(i<j<k).
+
 [valid-triangle-number](https://leetcode.com/problems/valid-triangle-number/)
 >Two Pointer: fix last element, move a, b.
 
