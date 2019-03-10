@@ -50,6 +50,8 @@ Can also be solved by DFS. The key is to start searching from gate.
 Simply DFS from the starting node while keep tracking of the visited status of node position relative to the starting point.
 
 [delete-node-in-a-bst](https://leetcode.com/problems/delete-node-in-a-bst/)`Classic Approach to remove node in BST, 3 cases.`
+[find-leaves-of-binary-tree](https://leetcode.com/problems/find-leaves-of-binary-tree/)
+> Recursion/BackTracking
 
 leetcode 52 [N-Queens II](https://leetcode.com/problems/n-queens-ii/description/)
 
