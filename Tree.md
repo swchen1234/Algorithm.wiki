@@ -57,6 +57,9 @@ Solved it recursively by finding the root node in Inorder array, and break it to
 not hard, but need to remember set the left tree to be NULL.
 
 [count-complete-tree-nodes/](https://leetcode.com/problems/count-complete-tree-nodes/) Simply recursion.
+
+[boundary-of-binary-tree](https://leetcode.com/problems/boundary-of-binary-tree/)
+
 ### 1). Queue Approach
 
 [Binary Tree Level Order Traverse](https://leetcode.com/problems/binary-tree-level-order-traversal/description/)
