@@ -43,6 +43,9 @@ state/function/initialization/answer
 [maximum-length-of-repeated-subarray](https://leetcode.com/problems/maximum-length-of-repeated-subarray/)
 [largest-divisible-subset](https://leetcode.com/problems/largest-divisible-subset/)
 
+[minimum-cost-for-tickets](https://leetcode.com/problems/minimum-cost-for-tickets/)
+>dp[i]表示min cost to cover trips in days up to day i.
+
 * 仅仅dp[i] 无法表示A[:i] 的状态， 用两个array分别表示extra status
 [wiggle-subsequence](https://leetcode.com/problems/wiggle-subsequence/)
 
