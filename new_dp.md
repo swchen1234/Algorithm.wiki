@@ -46,12 +46,12 @@ state/function/initialization/answer
 [minimum-cost-for-tickets](https://leetcode.com/problems/minimum-cost-for-tickets/)
 >dp[i]表示min cost to cover trips in days up to day i.
 
+* 仅仅dp[i] 无法表示A[:i] 的状态， 用两个array分别表示extra status, 进一步的， 可只用两个current value 来代替数组.
+[wiggle-subsequence](https://leetcode.com/problems/wiggle-subsequence/)
 [longest-turbulent-subarray](https://leetcode.com/problems/longest-turbulent-subarray/)
 >典型的拆成两个dp array, 再用两个当前状态优化dp array.
-
-* 仅仅dp[i] 无法表示A[:i] 的状态， 用两个array分别表示extra status
-[wiggle-subsequence](https://leetcode.com/problems/wiggle-subsequence/)
-
+[minimum-swaps-to-make-sequences-increasing](https://leetcode.com/problems/minimum-swaps-to-make-sequences-increasing/)
+>差拆前一对是否互换两张情况。
 
 ## 3. 划分型
 dp[i][j] 代表在分别在s1, s2的划分点
