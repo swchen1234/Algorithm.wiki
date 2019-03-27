@@ -89,6 +89,10 @@ leetcode 301 [Remove Invalid Parenthesis](https://leetcode.com/problems/remove-i
 
 [partition-to-k-equal-sum-subsets](https://leetcode.com/problems/partition-to-k-equal-sum-subsets/)`Can use binary to represent if ith has been included.`
 
+[Cracking the Safe](https://leetcode.com/problems/cracking-the-safe/)
+>It can be proved the problem is a eular path problem, while equivalent to DFS. Treat every node as a combination, and the the neighbouring nodes are the same (n-1)suffix of fromNode = (n-1)prefix of ToNode. We just need to visit all nodes.
+
+
 ### 2 Duplicated Value 
 * In this situation, only need to sort the candidates first and no need to recurse the duplicates except the first appearance. The following elements are considered only if all previous same value have been added to the path. This is because the function skip the first appearance and contain the second (foo(candidates, firstAppearIdx + 1, temp, res), where temp doesn't contain the fist appearance) will be included in the function contains the first appearance and skip the second element(foo(candidates, firstAppearIdx + 1, temp, res), where temp contains the first appearance). If in the second level, the second element is not added to the temp, then it will be the same as the first case. 
 
