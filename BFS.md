@@ -81,6 +81,9 @@ while(!start.empty()){
 [Clone Graph](https://leetcode.com/explore/interview/card/microsoft/31/trees-and-graphs/210/)
 Solved the hash the mapping from original node to new node and dfs.
 
+[bus-routes](https://leetcode.com/problems/bus-routes/)
+>建立stop->bus map, 再以stop为queue element, bfs.
+
 ### 3) Topological Sort
 ** Kahn algo(recommended)
 ** DFS
