@@ -2,6 +2,9 @@
 [brick-wall](https://leetcode.com/problems/brick-wall/) 
 >solved so simply even without sorting, just count how many brick stops at the interval
 
+[interval-list-intersections](https://leetcode.com/problems/interval-list-intersections/)
+> Can be solved even easily through two pointers and always moves the pointer ends earlier.
+
 # Convex Hull
 Graham Scan O(nlgn) sorting, O(n)scan
 ```
