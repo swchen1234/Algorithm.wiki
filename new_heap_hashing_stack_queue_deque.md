@@ -14,6 +14,10 @@ Heap 为统称， 而pq为heap 的完美二叉树实现， 用array实现， 每
 
 [find-k-pairs-with-smallest-sums](https://leetcode.com/problems/find-k-pairs-with-smallest-sums/) `情侣配对题, 可以看成在一个二维递增矩阵中寻找前k大配对`
 
+[minimum-area-rectangle](https://leetcode.com/problems/minimum-area-rectangle/)
+>for each pair of rows, use hash map to store its largest columnidx so far.
+
+
 ***
 
 # Stack
