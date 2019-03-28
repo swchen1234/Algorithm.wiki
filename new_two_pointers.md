@@ -22,6 +22,10 @@ for i = 0 ... n:
 [Fruit into Basket](https://leetcode.com/problems/fruit-into-baskets/)
 
 [permutation-in-string](https://leetcode.com/problems/permutation-in-string/)`用一个unmatchedCount优化做sliding window`
+
+# 快慢型
+[circular-array-loop](https://leetcode.com/problems/circular-array-loop/)
+
 # 相向型
 ## Two Sums
 
