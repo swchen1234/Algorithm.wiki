@@ -41,6 +41,9 @@ Solved using almost the same algo.
 [longest-consecutive-sequence](https://leetcode.com/problems/longest-consecutive-sequence/)
 `Union the index of the array, although can also be solved using a simple hashing trick by only searching from the beginning of the sequence.`
 
+[most-stones-removed-with-same-row-or-column](https://leetcode.com/problems/most-stones-removed-with-same-row-or-column/)
+>take rownum and colnum are seperate elements, and each point connects its row and col. 
+
 
 # Trie
 
