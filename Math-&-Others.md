@@ -17,6 +17,8 @@ This is sort of brute force. compute the slopes of all pair from i = 1... N, j =
 [Sparse Matrix Multiplication](https://leetcode.com/problems/sparse-matrix-multiplication/discuss/)
 This is surprisingly easier than my approach. No need to compress the matrix first, since we only care about speed here, not memory usage. So simply, we just notice that if A[i][j] != 0, it must contribute to the calculation of res[i][k] (k = 0, ..., col).
 
+[valid-square](https://leetcode.com/problems/valid-square/)
+>check if four sides equal and two diagonals equal.
 
 # Others
 ## Bit Manipulation
