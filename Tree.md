@@ -60,6 +60,9 @@ not hard, but need to remember set the left tree to be NULL.
 
 [boundary-of-binary-tree](https://leetcode.com/problems/boundary-of-binary-tree/)
 
+[count-univalue-subtrees](https://leetcode.com/problems/count-univalue-subtrees/)
+> Simply Recursion
+
 ### 1). Queue Approach
 
 [Binary Tree Level Order Traverse](https://leetcode.com/problems/binary-tree-level-order-traversal/description/)
