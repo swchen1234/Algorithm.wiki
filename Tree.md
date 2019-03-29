@@ -44,6 +44,7 @@ vector<int> preOrderTraverse(root){
 ***
 
 ## 1. Binary Tree
+### 0) Recursion Approach
 [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/description/)
 If both left kid and right kid return itself, then return root; If one return, then return the one; stops when root equal either of the two given nodes or root is empty.
 
@@ -62,6 +63,9 @@ not hard, but need to remember set the left tree to be NULL.
 
 [count-univalue-subtrees](https://leetcode.com/problems/count-univalue-subtrees/)
 > Simply Recursion
+
+[construct-binary-tree-from-preorder-and-postorder-traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-postorder-traversal/)
+> the tree constructed is not unique.
 
 ### 1). Queue Approach
 
