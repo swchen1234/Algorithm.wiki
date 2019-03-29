@@ -7,3 +7,7 @@ mod can be applied any time before or after +/-/*/pow//(to be confirmed)
 # Combinatorial
 
 [3sum-with-multiplicity](https://leetcode.com/problems/3sum-with-multiplicity/)
+
+# gcd
+* We can always find a and b to satisfy ax + bx = d where d = gcd(x, y)
+[water-and-jug-problem](https://leetcode.com/problems/water-and-jug-problem/)
