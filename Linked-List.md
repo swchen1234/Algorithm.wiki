@@ -9,6 +9,8 @@
 [flatten-a-multilevel-doubly-linked-list](https://leetcode.com/problems/flatten-a-multilevel-doubly-linked-list/)
 Can be improved thru a stack 
 
+[flatten-a-multilevel-doubly-linked-list](https://leetcode.com/problems/flatten-a-multilevel-doubly-linked-list/)
+
 ## 1. [Two Pointer Techniques](https://leetcode.com/articles/two-pointer-technique/)
 
 These kind of problems usually involve two pointers:
