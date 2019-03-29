@@ -5,6 +5,9 @@
 [interval-list-intersections](https://leetcode.com/problems/interval-list-intersections/)
 > Can be solved even easily through two pointers and always moves the pointer ends earlier.
 
+[my-calendar-ii](https://leetcode.com/problems/my-calendar-ii/)
+> keep a separate list of intervals storing those with already two booked.
+
 # Convex Hull
 Graham Scan O(nlgn) sorting, O(n)scan
 ```
