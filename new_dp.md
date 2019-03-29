@@ -54,6 +54,9 @@ state/function/initialization/answer
 [minimum-swaps-to-make-sequences-increasing](https://leetcode.com/problems/minimum-swaps-to-make-sequences-increasing/)
 >差拆前一对是否互换两张情况。
 
+[new-21-game](https://leetcode.com/problems/new-21-game/)
+>绿皮书解法， solved backward
+
 ## 3. 划分型
 dp[i][j] 代表在分别在s1, s2的划分点
 
