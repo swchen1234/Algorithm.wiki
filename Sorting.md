@@ -39,6 +39,9 @@ Create the character-freq map, and then create freq-chars map. Read map from lar
 [contains-duplicate-iii](https://leetcode.com/problems/contains-duplicate-iii/)
 >each bucket stores [t * (i - 1), t * i], and maintaining a rolling buckets.
 
+[minimum-time-difference](https://leetcode.com/problems/minimum-time-difference/)
+>have a time to min function and have a 1440 buckets.
+
 ## 6. Heap Sort
 [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/discuss/)
 Although famous for sorting by random partition.
