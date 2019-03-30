@@ -7,9 +7,9 @@
 ***
 ## 学会拆分
 [flatten-a-multilevel-doubly-linked-list](https://leetcode.com/problems/flatten-a-multilevel-doubly-linked-list/)
-Can be improved thru a stack 
+* Approach 1: Can be improved thru a stack 
+* Approach 2: whenever see a child, insert the child list to the current level(no matter it has subchild list or not), and then move one step ahead.
 
-[flatten-a-multilevel-doubly-linked-list](https://leetcode.com/problems/flatten-a-multilevel-doubly-linked-list/)
 
 ## 1. [Two Pointer Techniques](https://leetcode.com/articles/two-pointer-technique/)
 
