@@ -38,6 +38,9 @@ Heap 为统称， 而pq为heap 的完美二叉树实现， 用array实现， 每
 [odd-even-jump](https://leetcode.com/problems/odd-even-jump/)
 >it is easy to think of use an odd and even dp array to memorize. To find the deterministic next step for each step, brute force need to go through all the remaining elements, the trick is to use a hash map store the A[i]: i and sort by the A[i]. Now at index i odd step, we only need to find the minimal index with key larger than A[i]. Hence, we iterate the map from the smallest key, use a mono decreasing stack stack to store the unprocessed key, meaning we haven't find a larger index for the visited A[i]s, therefore the top(right) stores the minimal index so far.
 
+[sum-of-subarray-minimums](https://leetcode.com/problems/sum-of-subarray-minimums/)
+>This is equivalent to the problem find largest histogram, the idea is to use a increasing stack to keep track of the maximal span for each element
+
 # Deque
 * 由doubly linked list 来实现
 [sliding-window-maximum](https://leetcode.com/problems/sliding-window-maximum/) `经典题：用单调减deque的好处是永远只存将来可能成为max的值`
