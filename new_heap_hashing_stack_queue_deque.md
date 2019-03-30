@@ -32,7 +32,11 @@ Heap 为统称， 而pq为heap 的完美二叉树实现， 用array实现， 每
 [exclusive-time-of-functions](https://leetcode.com/problems/exclusive-time-of-functions/)
 
 4) 单调栈用来照左/右第一个比当前元素大/小的元素 
-[remove-k-digits](https://leetcode.com/problems/remove-k-digits/)`the biggest number we can achieve by removing one element is by remove the first peak element(bigger than its right), hence we do it k times. can be optimized by only storing the value smaller than right, hence a monotonic increasing stack`
+[remove-k-digits](https://leetcode.com/problems/remove-k-digits/)
+>the biggest number we can achieve by removing one element is by remove the first peak element(bigger than its right), hence we do it k times. can be optimized by only storing the value smaller than right, hence a monotonic increasing stack
+
+[odd-even-jump](https://leetcode.com/problems/odd-even-jump/)
+>it is easy to think of use an odd and even dp array to memorize. To find the deterministic next step for each step, brute force need to go through all the remaining elements, the trick is to use a hash map store the A[i]: i and sort by the A[i]. Now at index i odd step, we only need to find the minimal index with key larger than A[i]. Hence, we iterate the map from the smallest key, use a mono decreasing stack stack to store the unprocessed key, meaning we haven't find a larger index for the visited A[i]s, therefore the top(right) stores the minimal index so far.
 
 # Deque
 * 由doubly linked list 来实现
