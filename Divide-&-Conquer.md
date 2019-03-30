@@ -28,6 +28,9 @@ This is solved elegantly by Divide-Conquer, which can also be solved through BST
 
 [Reverse Pairs](https://leetcode.com/problems/reverse-pairs/description/)
 
+[beautiful-array](https://leetcode.com/problems/beautiful-array/)
+> This hard for me. The key point is to realize if all left part are odd beautiful-array, and all right part is even beautiful array, it remains to be beautiful after concatenation. To construct the left/right part, we need to shrink down the range N to N/2, utilizing the fact that if A is beautiful then A*2 + k is still beautiful. The code can be solved elegantly from a bottom up approach. This is discussion is helpful.https://leetcode.com/problems/beautiful-array/discuss/186679/C%2B%2BJavaPython-Odd-%2B-Even-Pattern-O(N).
+
 2. Perform on Linked List
 
 [Merge k sorted list](https://leetcode.com/problems/merge-k-sorted-lists/description/)
