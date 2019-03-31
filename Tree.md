@@ -109,6 +109,9 @@ Each level pop out element from the old stack, push it to the new stack. Whether
 [Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/description/)
 (This question really gives me a big headache when trying to correctly and concisely handle the null ptr in the recursion)
 
+[maximum-width-of-binary-tree](https://leetcode.com/problems/maximum-width-of-binary-tree/)
+>用 left child of A[i] = A[i] * 2, right child of A[i] = A[i] * 2 + 1, 来进行每个node的编号， 这样就不会出现collision. 图形上相当于一个下三角型。
+
 ***
             
 ## 2. Binary Search Tree
