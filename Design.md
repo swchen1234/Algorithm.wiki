@@ -68,3 +68,5 @@ It takes me a while to understand the question, as the I am not familiar with th
 [exam-room](https://leetcode.com/problems/exam-room/)
 >maintain a sorted seated seats list. find the max interval when seating, and insert in the middle. O(p).
 
+[peeking-iterator](https://leetcode.com/problems/peeking-iterator/)
+>This is like a brainteaser, simply store the next value as a temp variable.
