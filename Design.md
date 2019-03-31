@@ -80,3 +80,5 @@ It takes me a while to understand the question, as the I am not familiar with th
 [design-snake-game](https://leetcode.com/problems/design-snake-game/)
 >Use a deque to mimic the snake body, to check if the snake bite itself in O(1), use a set to store snake body as well.
 
+[design-log-storage-system](https://leetcode.com/problems/design-log-storage-system/)
+>convert time to intgeter and find the lower bound and upper bound when searching. However, the solution appears in python discussion seems no string to int conversion is needed.
