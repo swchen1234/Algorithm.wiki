@@ -74,3 +74,7 @@ It takes me a while to understand the question, as the I am not familiar with th
 [design-phone-directory](https://leetcode.com/problems/design-phone-directory/)
 > It seems so unfairly easy using python set.
 
+[time-based-key-value-store](https://leetcode.com/problems/time-based-key-value-store/)
+>Use '{' as a the first character bigger than alphabet z, ord('{') = 123.
+
+
