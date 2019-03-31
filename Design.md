@@ -70,3 +70,7 @@ It takes me a while to understand the question, as the I am not familiar with th
 
 [peeking-iterator](https://leetcode.com/problems/peeking-iterator/)
 >This is like a brainteaser, simply store the next value as a temp variable.
+
+[design-phone-directory](https://leetcode.com/problems/design-phone-directory/)
+> It seems so unfairly easy using python set.
+
