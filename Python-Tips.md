@@ -10,6 +10,8 @@ is_integer()：判断浮点数是否为整数
 
 用lst.sort() 而不是nlst = sorted(lst)， 区别在于lst.sort()是 in-place sort，改变lst, sorted会创建新list，成本比较高。
 
+* list.index(val) 若找不到， 报错
+* list.find(val) 完全同list.index。 若找不到， 返回-1.
 
 用xrange： xrangge 和 range的区别是在于 range会产生list存在memory中，xrange更像是生成器，generate on demand， 所以有的时候xrange会更快
 
