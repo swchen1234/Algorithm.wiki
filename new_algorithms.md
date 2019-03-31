@@ -8,6 +8,9 @@
 [my-calendar-ii](https://leetcode.com/problems/my-calendar-ii/)
 > keep a separate list of intervals storing those with already two booked.
 
+[partition-labels](https://leetcode.com/problems/partition-labels/)
+> Very smartly solved by storing the occurrence of last appearance for each character. The interval is added to the result iff the current index equals the end of the interval.
+
 # Convex Hull
 Graham Scan O(nlgn) sorting, O(n)scan
 ```
