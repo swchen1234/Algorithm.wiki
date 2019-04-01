@@ -70,6 +70,9 @@ not hard, but need to remember set the left tree to be NULL.
 [all-nodes-distance-k-in-binary-tree](https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/)
 >Do again!! find level of target for each node, if smaller than K, add N-K level of the nodes in the other branch. 
 
+[find-duplicate-subtrees]https://leetcode.com/problems/find-duplicate-subtrees/)
+> Serialize the tree when traversing, compare the node serialization with the hashed value.
+
 ### 1). Queue Approach
 
 [Binary Tree Level Order Traverse](https://leetcode.com/problems/binary-tree-level-order-traversal/description/)
