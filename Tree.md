@@ -85,6 +85,9 @@ This can be solved very elegantly by iterating through each level, each time mov
 [Populating Next Right Pointers in Each Node II](https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/description/)
 Very similar to the previous question. But I couldn't figure out a way to solve it recursively, since only BFS instead DFS is applicable here.
 
+[closest-leaf-in-a-binary-tree](https://leetcode.com/problems/closest-leaf-in-a-binary-tree/)
+>Convert it to a undirected graph, and find nearest node with degree <= 1 from the starting point. (I solved the problem with the approach similar to [all-nodes-distance-k-in-binary-tree](https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/), by visiting every node and track the level of the target and level of the leaf, but it is error prone. The official solution is much easier.)
+
 ### 2). Stack Approach(Iterative Approach)
 
 [Binary Tree In Order Traverse](https://leetcode.com/problems/binary-tree-inorder-traversal/description/)
