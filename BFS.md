@@ -131,6 +131,8 @@ Create node graph by comparing the character order of adjacent words, including 
 
 [k-similar-strings](https://leetcode.com/problems/k-similar-strings/)(需要optimize neighbour)
 
+[the-maze-ii](https://leetcode.com/problems/the-maze-ii/)
+>The naive BFS will timeout, need a heap to pop out the node with min distance from the start each time.
 
 ## 3. Others' BFS
 ### 1) Color Print Problems
