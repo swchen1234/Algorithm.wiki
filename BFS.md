@@ -4,6 +4,8 @@
     #### 1) LevelOrderTraversal
     #### 2) Connected Component
     #### 3) Topological Sort
+           ** 求所有拓扑排序 -> DFS
+           ** 求是否唯一拓扑排序 -> BFS queue中最多只有一个节点
     #### 4) Shortest Path(仅限无向图， 且边长都相同）
         a) Without Edge Length
             By Queue, the speed can be improved by using bi-directional graph
