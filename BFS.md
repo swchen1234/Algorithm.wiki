@@ -86,6 +86,9 @@ Solved the hash the mapping from original node to new node and dfs.
 [bus-routes](https://leetcode.com/problems/bus-routes/)
 >建立stop->bus map, 再以stop为queue element, bfs.
 
+[shortest-bridge](https://leetcode.com/problems/shortest-bridge/)
+> 先用dfs 找到一个岛， mark visited, 再用bfs, 找到连到1的unvisited的最短路径。
+
 ### 3) Topological Sort
 ** Kahn algo(recommended)
 ** DFS
