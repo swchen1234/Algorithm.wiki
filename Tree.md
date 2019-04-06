@@ -84,6 +84,9 @@ not hard, but need to remember set the left tree to be NULL.
 [binary-tree-upside-down](https://leetcode.com/problems/binary-tree-upside-down/)
 > Both iteratively or recursively.
 
+[distribute-coins-in-binary-tree](https://leetcode.com/problems/distribute-coins-in-binary-tree/)
+> recursion, count the absolute excess coin count for each node.
+
 ### 1). Queue Approach
 
 [Binary Tree Level Order Traverse](https://leetcode.com/problems/binary-tree-level-order-traversal/description/)
