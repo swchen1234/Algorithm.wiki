@@ -126,6 +126,39 @@ Each level pop out element from the old stack, push it to the new stack. Whether
 [maximum-width-of-binary-tree](https://leetcode.com/problems/maximum-width-of-binary-tree/)
 >用 left child of A[i] = A[i] * 2, right child of A[i] = A[i] * 2 + 1, 来进行每个node的编号， 这样就不会出现collision. 图形上相当于一个下三角型。
 
+### 3). Morris Algo(O(1) space, O(n) time)
+```
+void inorderMorrisTraversal(TreeNode *root) {
+ 2     TreeNode *cur = root, *prev = NULL;
+ 3     while (cur != NULL)
+ 4     {
+ 5         if (cur->left == NULL)          // 1.
+ 6         {
+ 7             printf("%d ", cur->val);
+ 8             cur = cur->right;
+ 9         }
+10         else
+11         {
+12             // find predecessor
+13             prev = cur->left;
+14             while (prev->right != NULL && prev->right != cur)
+15                 prev = prev->right;
+16 
+17             if (prev->right == NULL)   // 2.a)
+18             {
+19                 prev->right = cur;
+20                 cur = cur->left;
+21             }
+22             else                       // 2.b)
+23             {
+24                 prev->right = NULL;
+25                 printf("%d ", cur->val);
+26                 cur = cur->right;
+27             }
+28         }
+29     }
+30 }
+```
 ***
             
 ## 2. Binary Search Tree
