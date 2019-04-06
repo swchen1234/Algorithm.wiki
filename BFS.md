@@ -109,6 +109,9 @@ Create node graph by comparing the character order of adjacent words, including 
 
 [Minimum Height Tree](https://leetcode.com/problems/minimum-height-trees/description/)
 
+[sequence-reconstruction](https://leetcode.com/problems/sequence-reconstruction/)
+> Can treat the consecutive subsequence as a dependency relationship. Lots of corner cases, takes me a while.
+
 ### 4.1) Shortest Path Without Edge
 
 [Open the Lock](https://leetcode.com/problems/open-the-lock/description/)
