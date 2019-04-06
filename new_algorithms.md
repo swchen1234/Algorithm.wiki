@@ -11,6 +11,10 @@
 [partition-labels](https://leetcode.com/problems/partition-labels/)
 > Very smartly solved by storing the occurrence of last appearance for each character. The interval is added to the result iff the current index equals the end of the interval.
 
+[merge-intervals](https://leetcode.com/problems/merge-intervals/)
+> No need to use sweep line, sort array, go through the list and push interval to the result one by one, if interval[i].start < res[-1].end, then res[-1].end = max(res[-1].end, interval[i].end ).
+
+
 # Convex Hull
 Graham Scan O(nlgn) sorting, O(n)scan
 ```
