@@ -81,6 +81,9 @@ not hard, but need to remember set the left tree to be NULL.
 [find-duplicate-subtrees]https://leetcode.com/problems/find-duplicate-subtrees/)
 > Serialize the tree when traversing, compare the node serialization with the hashed value.
 
+[binary-tree-upside-down](https://leetcode.com/problems/binary-tree-upside-down/)
+> Both iteratively or recursively.
+
 ### 1). Queue Approach
 
 [Binary Tree Level Order Traverse](https://leetcode.com/problems/binary-tree-level-order-traversal/description/)
