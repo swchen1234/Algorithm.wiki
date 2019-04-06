@@ -88,11 +88,21 @@ class WordFilter(object):
 ***
 
 
-# Binary Index Tree & Segment Tree
+# Binary Index Tree 
 Binary Index Tree use bit feature to store the sum up to index i. 
-Segment Tree store the sum with range [i, j].
+* 又名：Fenwick Tree 中文名：树状数组 简写：BIT
+基于“前缀和”信息来实现——
+Log(n) 修改任意位置值
+Log(n) 查询任意区间和
 
 [Range Sum Query - Mutable](https://leetcode.com/problems/range-sum-query-mutable/description/)
 
 [Range Sum Query 2D - Mutable](https://leetcode.com/problems/range-sum-query-2d-mutable/description/)
 This is 2D vairants.
+
+***
+# Segment Tree
+* Segment Tree store the sum with range [i, j].
+* 线段树（Segment Tree）特别万能, 基本不考，但是如果能掌握，可以一口气解决一大堆问题.
+* 线段树是基于分治法实现的，可以作为很好的分治法的练习
+
