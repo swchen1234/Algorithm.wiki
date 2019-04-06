@@ -74,6 +74,26 @@ while(!start.empty()){
 }
 ```
 
+Topological Sort Template:
+```
+        outcoming = {i: [] for i in range(numCourses)}
+        indegree = [0] * numCourses
+        for pair in prerequisites:
+            indegree[pair[0]] += 1 # 存每个点须要多少prerequisite
+            # 存每个prerequisite, 可以有哪些孩子，从而没pop出一个prerequisite， 其所有孩子的indgree减1.
+            outcoming[pair[1]].append(pair[0]) 
+
+        lst = []
+        queue = [i for i in range(numCourses) if degree[i] == 0]
+        while queue:
+            noincoming = queue[0]
+            for outnode in outcoming[noincoming]:
+                degree[outnode] -= 1
+                if degree[outnode] == 0:
+                    queue.append(outnode)
+            lst.append(noincoming)
+```
+
 ***
 ## 1. Tree BFS
 ## 2. Graph BFS
