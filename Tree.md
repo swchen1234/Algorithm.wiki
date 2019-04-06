@@ -41,6 +41,14 @@ vector<int> preOrderTraverse(root){
 1. Use dummy node to hold the head of each level.
 2. It is better to use treeNote *prev as the starting previous node, instead of INT_MIN, INT_MAX, otherwise, you will easily ends up writing long code fixing bugs.
 
+## 九章 考察形态归类：
+1. 第一类 - 二叉树上求值，求路径 Maximum / Minimum / Average / Sum / Paths
+2. 第二类 - 二叉树结构变化
+3. 第二类 - 二叉搜索树 Binary Search Tree
+        从定义出发：
+            • 左子树都比根节点小
+            • 右子树都不小于根节点
+
 ***
 
 ## 1. Binary Tree
@@ -134,7 +142,7 @@ keep track of last visited node in order traverse; This can also be solved by In
 Recursion by picking up the median element each time.
 
 [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/description/)
-In order traverse, each visit reduce the global count by one. If called often, add the count filed in the node.
+In order traverse, each visit reduce the global count by one. If called often, add the count filed in the node.(from JiuZhang, 在 TreeNode 中增加一个 counter，代表整个树的节点个数, 也可以用一个 HashMap<TreeNode, Integer> 来存储某个节点为代表的子树的节点个数在增删查改的过程中记录不断更新受影响节点的 counter, 在 kthSmallest 的实现中用类似 Quick Select 的算法去找到 kth smallest element, 时间复杂度为 O(h)，h 为树的高度。
 
 [Inorder Successor in BST](https://leetcode.com/problems/inorder-successor-in-bst/description/)
 This can be solved very succinctly by only updating the successor when searching left.
