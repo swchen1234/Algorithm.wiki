@@ -57,6 +57,9 @@ state/function/initialization/answer
 [new-21-game](https://leetcode.com/problems/new-21-game/)
 >绿皮书解法， solved backward
 
+[distinct-subsequences-ii](https://leetcode.com/problems/distinct-subsequences-ii/)
+>Notice that the if not duplicates, the number of subsequenct up to index i, is simply the sum of all subsquence ends at j(j < i), equivalent to 2^i. When there is duplicates, it will be sum from k to i-1, where k = last appearance of s[i], so the result is 2 ^ dp[i-1] - dp[k - 1]. 
+
 ## 3. 划分型
 dp[i][j] 代表在分别在s1, s2的划分点
 
