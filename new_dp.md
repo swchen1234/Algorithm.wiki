@@ -84,7 +84,8 @@ dp[i][j] 代表在分别在s1, s2的划分点
 * 往往都是两个字符窜
 
 Longest Common Subsequence 的变种(1d -> 2d, dp[i][j] represent the longest length obtained by A[:i] and B[:j]
-
+[distinct-subsequences](https://leetcode.com/problems/distinct-subsequences/)
+>dp[i][j] 表示length of match for s[:i], t[:j]. notice that for subsequence, it is more common to use dp[i][j] to record max value from all previous data, instead of val of s[i], t[j], if so, that means we have to go from k = i,i - 1, ... 0 to find update value, makes it O(n3).
 
 ## 6. 背包型
 * find maximal value for the first i items, constrained by weight <= j. dp[i][j] = max(dp[i][j], dp[i-1][j-weight_i] + value_i)
