@@ -30,3 +30,6 @@ binary -> int : bin(x)
 
 [utf-8-validation](https://leetcode.com/problems/utf-8-validation/)
 > use mask = 1>>7 + 1>>6 to fetch the first two significant bits in a 8 bit representation.
+
+[single-number-ii](https://leetcode.com/problems/single-number-ii/)
+> use a, b to record the xor of element appeared once and twice.
