@@ -87,6 +87,9 @@ not hard, but need to remember set the left tree to be NULL.
 [distribute-coins-in-binary-tree](https://leetcode.com/problems/distribute-coins-in-binary-tree/)
 > recursion, count the absolute excess coin count for each node.
 
+[Find Leaves of Binary Tree](https://leetcode.com/problems/find-leaves-of-binary-tree/)
+>similiar to the algo of find height recursively, only by replacing the setting distanceToLeaf from bottom up.
+
 ### 1). Queue Approach
 
 [Binary Tree Level Order Traverse](https://leetcode.com/problems/binary-tree-level-order-traversal/description/)
