@@ -96,6 +96,9 @@ class WordFilter(object):
 [word-abbreviation](https://leetcode.com/problems/word-abbreviation/)
 >groups words by their greediest abbreviation, for group with more than one element, build a trie, and for each word within the group, search from root until the count of subtree is one.  O(n) time and space.
 
+[word-squares](https://leetcode.com/problems/word-squares/)
+>DFS + use trie to find possible words with given prefix.
+
 ***
 
 
