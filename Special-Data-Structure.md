@@ -60,7 +60,7 @@ from collections import defaultdict
 class TrieNode(object):
 
     def __init__(self, char, wordIdx):
-        self.char = char
+        self.char = char ## 可有可无
         self.wordEnd= wordEnd
         self.kids = defaultdict(TrieNode)
         
@@ -83,6 +83,14 @@ class WordFilter(object):
                 return False
             node = node.kids[c]
         return node.wordEnd
+
+    def startWith(self, word):
+        node = self.root
+        for c in word:
+            if c not in node.kids.keys():
+                return False
+            node = node.kids[c]
+        return True
 ```
 
 [word-abbreviation](https://leetcode.com/problems/word-abbreviation/)
