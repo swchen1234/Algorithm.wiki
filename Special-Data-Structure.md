@@ -85,6 +85,9 @@ class WordFilter(object):
         return node.wordEnd
 ```
 
+[word-abbreviation](https://leetcode.com/problems/word-abbreviation/)
+>groups words by their greediest abbreviation, for group with more than one element, build a trie, and for each word within the group, search from root until the count of subtree is one.  O(n) time and space.
+
 ***
 
 
