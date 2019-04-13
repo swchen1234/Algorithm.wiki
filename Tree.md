@@ -184,9 +184,13 @@ Recursion by picking up the median element each time.
 In order traverse, each visit reduce the global count by one. If called often, add the count filed in the node.(from JiuZhang, 在 TreeNode 中增加一个 counter，代表整个树的节点个数, 也可以用一个 HashMap<TreeNode, Integer> 来存储某个节点为代表的子树的节点个数在增删查改的过程中记录不断更新受影响节点的 counter, 在 kthSmallest 的实现中用类似 Quick Select 的算法去找到 kth smallest element, 时间复杂度为 O(h)，h 为树的高度。
 
 [Inorder Successor in BST](https://leetcode.com/problems/inorder-successor-in-bst/description/)
-This can be solved very succinctly by only updating the successor when searching left.
+> [Freq Question]. This can be solved very succinctly by only updating the successor when searching left. 九章算法提供了一个分治的做法，十分简洁：用recursion: 分为三种情况：
+* root <= p: 在右子树找， 要是找不到，就返回none, 上一层recursion 会处理
+* root > p : 现在左子树找，要是找到，就是了；要是找不到， 也不可能在上一层，就返回 root
+
 [split-bst](https://leetcode.com/problems/split-bst/)
 > Recursion and iteration both works.
+
 [range-sum-of-bst](https://leetcode.com/problems/range-sum-of-bst/)
 > Recursion and iteration both works.
 
