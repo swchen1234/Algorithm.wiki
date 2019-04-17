@@ -9,3 +9,5 @@ Solution #2: solved by stack by making sure the stack always have the smallest l
 
 [non-overlapping-intervals](https://leetcode.com/problems/non-overlapping-intervals/)
 > sort the interval, only include the interval ends earlier.
+
+[can-place-flowers](https://leetcode.com/problems/can-place-flowers/)
