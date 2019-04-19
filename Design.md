@@ -82,3 +82,7 @@ It takes me a while to understand the question, as the I am not familiar with th
 
 [design-log-storage-system](https://leetcode.com/problems/design-log-storage-system/)
 >convert time to intgeter and find the lower bound and upper bound when searching. However, the solution appears in python discussion seems no string to int conversion is needed.
+
+[all-oone-data-structure](https://leetcode.com/problems/all-oone-data-structure/)
+> Use a doubly linked list to attain O(1), insert and delete. and Use a hash map to store the key to the node in LL.
+
