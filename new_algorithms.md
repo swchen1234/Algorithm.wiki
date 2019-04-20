@@ -1,21 +1,3 @@
-# sweep line
-[brick-wall](https://leetcode.com/problems/brick-wall/) 
->solved so simply even without sorting, just count how many brick stops at the interval
-
-[interval-list-intersections](https://leetcode.com/problems/interval-list-intersections/)
-> Can be solved even easily through two pointers and always moves the pointer ends earlier.
-[my-calendar-i](https://leetcode.com/problems/my-calendar-i/)
-> store a list of booked event, use bisect to search for the position of new events and check if overlap with previous event and next event.
-
-[my-calendar-ii](https://leetcode.com/problems/my-calendar-ii/)
-> keep a separate list of intervals storing those with already two booked.
-
-[partition-labels](https://leetcode.com/problems/partition-labels/)
-> Very smartly solved by storing the occurrence of last appearance for each character. The interval is added to the result iff the current index equals the end of the interval.
-
-[merge-intervals](https://leetcode.com/problems/merge-intervals/)
-> No need to use sweep line, sort array, go through the list and push interval to the result one by one, if interval[i].start < res[-1].end, then res[-1].end = max(res[-1].end, interval[i].end ).
-
 
 # Convex Hull
 Graham Scan O(nlgn) sorting, O(n)scan
