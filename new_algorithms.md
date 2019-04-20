@@ -4,6 +4,8 @@
 
 [interval-list-intersections](https://leetcode.com/problems/interval-list-intersections/)
 > Can be solved even easily through two pointers and always moves the pointer ends earlier.
+[my-calendar-i](https://leetcode.com/problems/my-calendar-i/)
+> store a list of booked event, use bisect to search for the position of new events and check if overlap with previous event and next event.
 
 [my-calendar-ii](https://leetcode.com/problems/my-calendar-ii/)
 > keep a separate list of intervals storing those with already two booked.
