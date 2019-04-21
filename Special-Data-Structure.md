@@ -150,6 +150,9 @@ getPrefixSum(13) = BIT[13] + BIT[12] + BIT[8]
 This is 2D vairants.
 > bit[i][j]记录第i行，构建的bit的第j index的指。 所以当计算从原点开始直至i，j所组成的长方形的和时， 分别将每行bit至index j的和相加。
 
+[count-of-smaller-numbers-after-self](https://leetcode.com/problems/count-of-smaller-numbers-after-self/)
+> self.bits[i] stores how many the count of items <= i, traverse from back, count the prefix sum of bit[:nums[i]], and then update val by 1.
+
 ***
 # Segment Tree
 * Segment Tree store the sum with range [i, j].
