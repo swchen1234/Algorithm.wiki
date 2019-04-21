@@ -131,21 +131,24 @@ getPrefixSum(13) = BIT[13] + BIT[12] + BIT[8]
         while j < len(self.bit):
             self.bit[j] += diff
             j += self._getLowBit(j)
-        
+
+    def getPrefix(i):
+        res = 0
+        k = i + 1
+        while k >= 1:
+            res += self.bit[k]
+            k -= self._getLowBit(k)
+        return res      
+  
     def sumRange(self, i, j):
-        def getPrefix(k):
-            res = 0
-            while k >= 1:
-                res += self.bit[k]
-                k -= self._getLowBit(k)
-            return res
-        return getPrefix(j + 1) - getPrefix(i)
+        return getPrefix(j) - getPrefix(i - 1)
 ```
 
 [Range Sum Query - Mutable](https://leetcode.com/problems/range-sum-query-mutable/description/)
 
 [Range Sum Query 2D - Mutable](https://leetcode.com/problems/range-sum-query-2d-mutable/description/)
 This is 2D vairants.
+> bit[i][j]记录第i行，构建的bit的第j index的指。 所以当计算从原点开始直至i，j所组成的长方形的和时， 分别将每行bit至index j的和相加。
 
 ***
 # Segment Tree
