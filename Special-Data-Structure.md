@@ -109,6 +109,39 @@ Binary Index Tree use bit feature to store the sum up to index i.
 Log(n) 修改任意位置值
 Log(n) 查询任意区间和
 
+```
+getPrefixSum(16) = BIT[16]
+getPrefixSum(15) = BIT[15] + BIT[14] + BIT[12] + BIT[8] 
+getPrefixSum(14) = BIT[14] + BIT[12] + BIT[8] 
+getPrefixSum(13) = BIT[13] + BIT[12] + BIT[8]
+更改了A[1]，受到影响的是 BIT[1], BIT[2], BIT[4], BIT[8], BIT[16] ... 
+更改了A[5]，受到影响的是 BIT[5], BIT[6], BIT[8], BIT[16] ... 
+更改了A[9]，受到影响的是 BIT[9], BIT[10], BIT[12], BIT[16] 
+```
+
+** BIT[0]不存信息，BIT[1] 存的是nums[0]的信息， 所以无论是update还是prefixSum, BIT index都从i+1开始。
+```
+    def _getLowBit(self, i):
+        return i & (-i)
+    
+    def update(self, i, val):
+        j = i + 1
+        diff = val - self.nums[i]
+        self.nums[i] = val
+        while j < len(self.bit):
+            self.bit[j] += diff
+            j += self._getLowBit(j)
+        
+    def sumRange(self, i, j):
+        def getPrefix(k):
+            res = 0
+            while k >= 1:
+                res += self.bit[k]
+                k -= self._getLowBit(k)
+            return res
+        return getPrefix(j + 1) - getPrefix(i)
+```
+
 [Range Sum Query - Mutable](https://leetcode.com/problems/range-sum-query-mutable/description/)
 
 [Range Sum Query 2D - Mutable](https://leetcode.com/problems/range-sum-query-2d-mutable/description/)
