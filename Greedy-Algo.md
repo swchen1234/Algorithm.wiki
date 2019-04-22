@@ -11,3 +11,6 @@ Solution #2: solved by stack by making sure the stack always have the smallest l
 > sort the interval, only include the interval ends earlier.
 
 [can-place-flowers](https://leetcode.com/problems/can-place-flowers/)
+
+[minimum-domino-rotations-for-equal-row](https://leetcode.com/problems/minimum-domino-rotations-for-equal-row/)
+> 多种方法，其中一种可以是two pass,分别判断翻到a[0], 或是b[0]的次数，取其较小者。
