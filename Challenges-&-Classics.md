@@ -224,3 +224,34 @@ Can trade at most two times -> Solved elegantly by using four status to represen
 Can trade at most k times -> This is a generalization of the previous case, in which we have 2k status. So we can think up updating a 2D dp matrix with 2k rows and n cols. The update is done from left to right when reading the price along time. 
 
 * A common trick among all the previous questions is use O(1) to only cache the current value and update. Since in updating both Hold[i] and notHold[i], it involves Hold[i-1] and notHold[i-1], a natural solution is cache the previous value, however a more smart way is start from the end where no other variable relies on it. For example, here update NotHold[i], first and Hold[i]. So that we can save the time storing the temp variable.
+
+
+# Convex Hull
+Graham Scan O(nlgn) sorting, O(n)scan
+```
+def ccw(p, p1, p2):
+    # test whether p-p2 is on the counter close wise side of p-p1
+    return (p2[1] - p[1]) * (p1[0] - p[0]) - (p2[0] - p[0]) * (p1[1] - p[1])
+
+def buildConvexHull(stones):
+    if len(stones) == 0:
+        return []
+    # step 1: find lowest stone
+    loid, lo = min(enumerate(stones), key=lambda x: x[1])
+    print lo
+    
+    # step 2: sort by angle to lo
+    toAdd = [s for s in stones if s != lo]
+    toAdd.sort(cmp = lambda p1, p2: ccw(lo, p1, p2) * -1 )
+    print toAdd
+    
+    # step 3: Add each one to the stack
+    stk = deque([])
+    stk.append(lo)
+    stk.append(toAdd[0])
+    for s in toAdd[1:]:
+        while len(stk) >= 2 and ccw(stk[-2], stk[-1], s) <=  0:
+            stk.pop()
+        stk.append(s)
+    return list(stk)
+```
