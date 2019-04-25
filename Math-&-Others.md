@@ -44,5 +44,23 @@ This is also majority count problem. The least steps is mostly decided by the co
 [Finding Celebrity](https://leetcode.com/problems/find-the-celebrity/description/)
 The key point is to realize that there can be at most one celebrity. Acknowledging this, find the potential celebrity candidate, and verify whether it is a real celebrity. To find the potential celeb, no need to create the bool array, only maintain one celb candidate is enough, iterate i = 1...n, when find knows(celb, i), replace celb with i, continue the i ieration without reset i.
 
+# The power of Mod
+mod can be applied any time before or after +/-/*/pow//(to be confirmed)
 
+[Super Pow](https://leetcode.com/problems/super-pow/)
+
+
+# Combinatorial
+
+[3sum-with-multiplicity](https://leetcode.com/problems/3sum-with-multiplicity/)
+
+# gcd
+
+[water-and-jug-problem](https://leetcode.com/problems/water-and-jug-problem/)
+> The problem can be solved using following theorem.
+* We can always find a and b to satisfy ax + bx = d where d = gcd(x, y)
+
+# BrainTeaser
+[swap-adjacent-in-lr-string](https://leetcode.com/problems/swap-adjacent-in-lr-string/)
+> Can thing of L as people moving left, R as people moving right, they cannot cross each other. Use two pointers to compare element from left to right, skip x.
 
