@@ -4,7 +4,8 @@
 
 isalpha()：判断字符串是否全是字母
 
-isdigit()：判断字符串是否全是数字
+isdigit()：判断字符串是否全是数字(isnumeric()也起相同作用，还能判断它国语言）
+** 判断负数， 如“-2”， 用s.lstrip('-').isdigit()
 
 is_integer()：判断浮点数是否为整数
 
