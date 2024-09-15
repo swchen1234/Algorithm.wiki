@@ -1,47 +1,14 @@
-# Tree
+# Data Structure: Tree
 
-Tree is a special type of graphs, so the two usual techniques used to traverse a graph(DFS & BFS) are also applicable to trees.
+### 基本概念：
+* 图和树的区别在于图中有环 => 图需要用hashmap 记录已经访问过的点
+* Tree 的二要素：
+  * n个点， n-1条边
+  * 所有点连通
+* BST
+  * 左子树中的值 < 根结点的值 < 右子树中的值
 
-### BFS 的实现： queue
-### DFS 的实现： 
-* Iteratively
-* Recurisively 
-    1. Traverse( top -> down)
-    2. DivideConquer( bottom -> up)
-
-### Iteratively 的实现只考几类题， 其中包括BinaryTree的InOrder/PreOrder Traverse：
-```
-vector<int> inOrderTraverse(root){
-    stack<int> stk; vector<int> res;
-    TreeNode *curr = root;
-    while(curr || ! stk.empty())
-    {    while(curr){stk.push(curr); curr = curr.left}
-         curr = stk.pop();
-         res.push_back(curr.val); // 只处理从stack pop出来的元素
-         curr = curr.right();
-    }
-    return res;
-}
-
-vector<int> preOrderTraverse(root){
-    vector<int> stk; vector<int> res;
-    if(!root) return res; res.push(root);
-    while(!stk.empty()){
-        curr = stk.pop();
-        res.push_back(curr);
-        if(curr.right) stk.push(curr.right);
-        if(curr.left) stk.push(curr.left);
-    }
-    return res;
-}    
-```
-* See (https://leetcode.com/problems/validate-binary-search-tree/discuss/32112/Learn-one-iterative-inorder-traversal-apply-it-to-multiple-tree-questions-(Java-Solution))
-
-## Tricks:
-1. Use dummy node to hold the head of each level.
-2. It is better to use treeNote *prev as the starting previous node, instead of INT_MIN, INT_MAX, otherwise, you will easily ends up writing long code fixing bugs.
-
-## 九章 考察形态归类：
+### 九章 考察形态归类：
 1. 第一类 - 二叉树上求值，求路径 Maximum / Minimum / Average / Sum / Paths
 2. 第二类 - 二叉树结构变化
 3. 第二类 - 二叉搜索树 Binary Search Tree
@@ -49,9 +16,102 @@ vector<int> preOrderTraverse(root){
             • 左子树都比根节点小
             • 右子树都不小于根节点
 
-***
 
-## 1. Binary Tree
+Tree is a special type of graphs, so the two usual techniques used to traverse a graph(DFS & BFS) are also applicable to trees.
+### BFS 的实现： queue
+### DFS 的实现： 
+#### Iteratively
+    Iteratively 的实现只考几类题， 其中包括BinaryTree的InOrder/PreOrder Traverse.
+* 必备算法：Interative 版本的tree traversal
+Iteratively 的实现只考几类题， 其中包括BinaryTree的InOrder/PreOrder Traverse
+
+* inOrderTraverse
+```
+def inOrderTraverse(root):
+    stk, res = [], []
+    curr = root;
+    while(curr || not stk.empty()):
+        while(curr):
+            stk.push(curr) 
+            curr = curr.left
+        curr = stk.pop()
+        res.append(curr.val) // 只处理从stack pop出来的元素
+        curr = curr.right
+    return res;
+```
+
+* Pre-order Traversal
+```
+def preOrderTraverse(root):
+    stk, res = [], []
+    if(not root):
+        return res
+    res.push(root);
+    while(not stk.empty()){
+        curr = stk.pop()
+        res.append(curr)
+        if(curr.right):
+            stk.push(curr.right)
+        if(curr.left):
+            stk.push(curr.left)
+    }
+    return res
+```
+
+#### Recurisively 
+    1. Traverse( top -> down)
+    2. DivideConquer( bottom -> up)
+
+### Tricks:
+1. Use dummy node to hold the head of each level.
+2. It is better to use treeNote *prev as the starting previous node, instead of INT_MIN, INT_MAX, otherwise, you will easily ends up writing long code fixing bugs.
+
+
+
+## Problems
+### 1. Binary Search Tree
+#### 1.1 Solved By Iteration
+[530. Minimum Absolute Difference in BST](https://leetcode.com/problems/minimum-absolute-difference-in-bst/)`can be solved by DFS, but easier to be solved iteratively`\
+[230. Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/)`can be solved by DFS, but easier to be solved iteratively`\
+[98. Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/)`can be solved by DFS, but easier to be solved iteratively`\
+
+#### 1.2 Solved by Divide & Conquer
+[105. Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/)`由preorder第一个元素为root， idx = inorder.index(root), 将inorder 分为左右两部分`\
+
+[Max Depth](https://leetcode.com/explore/interview/card/top-interview-questions-easy/94/trees/555/)
+
+[Symmetric Tree](https://leetcode.com/explore/interview/card/top-interview-questions-easy/94/trees/627/)
+Recursion over sym(left->left, right->right) && sym(left->right, right->left)
+
+[Validate BST](https://leetcode.com/explore/interview/card/top-interview-questions-easy/94/trees/625/)
+keep track of last visited node in order traverse; This can also be solved by InOrderTraverse and output a sorted array.
+
+[Convert Sorted Array to BST](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/description/)
+Recursion by picking up the median element each time.
+
+[Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/description/)
+In order traverse, each visit reduce the global count by one. If called often, add the count filed in the node.(from JiuZhang, 在 TreeNode 中增加一个 counter，代表整个树的节点个数, 也可以用一个 HashMap<TreeNode, Integer> 来存储某个节点为代表的子树的节点个数在增删查改的过程中记录不断更新受影响节点的 counter, 在 kthSmallest 的实现中用类似 Quick Select 的算法去找到 kth smallest element, 时间复杂度为 O(h)，h 为树的高度。
+
+[Inorder Successor in BST](https://leetcode.com/problems/inorder-successor-in-bst/description/)
+> [Freq Question]. This can be solved very succinctly by only updating the successor when searching left. 九章算法提供了一个分治的做法，十分简洁：用recursion: 分为三种情况：
+* root <= p: 在右子树找， 要是找不到，就返回none, 上一层recursion 会处理
+* root > p : 现在左子树找，要是找到，就是了；要是找不到， 也不可能在上一层，就返回 root
+
+[split-bst](https://leetcode.com/problems/split-bst/)
+> Recursion and iteration both works.
+
+[range-sum-of-bst](https://leetcode.com/problems/range-sum-of-bst/)
+> Recursion and iteration both works.
+
+[Closest Binary Search Tree Value](https://leetcode.com/problems/closest-binary-search-tree-value/description/)
+searched down the BST and compare the difference between target and node value for each node passed.
+
+[closest-binary-search-tree-value-ii](https://leetcode.com/problems/closest-binary-search-tree-value-ii/)
+>在查找target过程中，维持个predecessor/successor stack. for _ in k: pop出两者中离目标值更近对点，将其左孩子在pop至successor(对于predecessor反之）。
+
+
+
+### 2. Binary Tree
 ### 0) Recursion Approach
 [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/description/)
 If both left kid and right kid return itself, then return root; If one return, then return the one; stops when root equal either of the two given nodes or root is empty.
@@ -173,35 +233,4 @@ void inorderMorrisTraversal(TreeNode *root) {
 ```
 ***
             
-## 2. Binary Search Tree
 
-[Max Depth](https://leetcode.com/explore/interview/card/top-interview-questions-easy/94/trees/555/)
-
-[Symmetric Tree](https://leetcode.com/explore/interview/card/top-interview-questions-easy/94/trees/627/)
-Recursion over sym(left->left, right->right) && sym(left->right, right->left)
-
-[Validate BST](https://leetcode.com/explore/interview/card/top-interview-questions-easy/94/trees/625/)
-keep track of last visited node in order traverse; This can also be solved by InOrderTraverse and output a sorted array.
-
-[Convert Sorted Array to BST](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/description/)
-Recursion by picking up the median element each time.
-
-[Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/description/)
-In order traverse, each visit reduce the global count by one. If called often, add the count filed in the node.(from JiuZhang, 在 TreeNode 中增加一个 counter，代表整个树的节点个数, 也可以用一个 HashMap<TreeNode, Integer> 来存储某个节点为代表的子树的节点个数在增删查改的过程中记录不断更新受影响节点的 counter, 在 kthSmallest 的实现中用类似 Quick Select 的算法去找到 kth smallest element, 时间复杂度为 O(h)，h 为树的高度。
-
-[Inorder Successor in BST](https://leetcode.com/problems/inorder-successor-in-bst/description/)
-> [Freq Question]. This can be solved very succinctly by only updating the successor when searching left. 九章算法提供了一个分治的做法，十分简洁：用recursion: 分为三种情况：
-* root <= p: 在右子树找， 要是找不到，就返回none, 上一层recursion 会处理
-* root > p : 现在左子树找，要是找到，就是了；要是找不到， 也不可能在上一层，就返回 root
-
-[split-bst](https://leetcode.com/problems/split-bst/)
-> Recursion and iteration both works.
-
-[range-sum-of-bst](https://leetcode.com/problems/range-sum-of-bst/)
-> Recursion and iteration both works.
-
-[Closest Binary Search Tree Value](https://leetcode.com/problems/closest-binary-search-tree-value/description/)
-searched down the BST and compare the difference between target and node value for each node passed.
-
-[closest-binary-search-tree-value-ii](https://leetcode.com/problems/closest-binary-search-tree-value-ii/)
->在查找target过程中，维持个predecessor/successor stack. for _ in k: pop出两者中离目标值更近对点，将其左孩子在pop至successor(对于predecessor反之）。
