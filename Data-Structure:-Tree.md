@@ -98,40 +98,27 @@ def preOrderTraverse(root):
 
 
 
-#### 1.5 Morris Traversal
+### 1.5 Morris Traversal
 For any kind of tree traversal, we always have the easiest of solutions which is based on recursion. Next, we have a custom stack based iterative version of the same solution. Finally, we want a tree traversal that doesn't use any kind of additional space at all. There is a well known tree traversal out there that doesn't use any additional space at all. It's known as Morris Traversal, space O(1), time O(n).
 
 ```
 void inorderMorrisTraversal(TreeNode *root) {
  2     TreeNode *cur = root, *prev = NULL;
- 3     while (cur != NULL)
- 4     {
- 5         if (cur->left == NULL)          // 1.
- 6         {
- 7             printf("%d ", cur->val);
+ 3     while (cur != NULL):
+ 5         if (cur->left == NULL):          // 1.
  8             cur = cur->right;
- 9         }
-10         else
-11         {
+10         else:
 12             // find predecessor
-13             prev = cur->left;
-14             while (prev->right != NULL && prev->right != cur)
-15                 prev = prev->right;
+13             prev = cur->left
+14             while (prev->right != NULL && prev->right != cur):
+15                 prev = prev->right
 16 
-17             if (prev->right == NULL)   // 2.a)
-18             {
+17             if (prev->right == NULL):   // 2.a)
 19                 prev->right = cur;
 20                 cur = cur->left;
-21             }
-22             else                       // 2.b)
-23             {
+22             else:                       // 2.b)
 24                 prev->right = NULL;
-25                 printf("%d ", cur->val);
 26                 cur = cur->right;
-27             }
-28         }
-29     }
-30 }
 ```
 
 [114. Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/)`利用morris traversal,不断的将现在节点的左孩子 设为现在节点的右孩子， 现在节点原来的右孩子连接到原来左子树的最右。`\
