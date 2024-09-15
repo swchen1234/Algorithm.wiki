@@ -77,6 +77,55 @@ def preOrderTraverse(root):
 
 #### 1.2 Solved by Divide & Conquer
 [105. Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/)`由preorder第一个元素为root， idx = inorder.index(root), 将inorder 分为左右两部分`\
+[106. Construct Binary Tree from Inorder and Postorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/)`同上`\
+
+
+#### 1.3 Solved By others
+[116. Populating Next Right Pointers in Each Node](https://leetcode.com/problems/populating-next-right-pointers-in-each-node/)
+> 逐层遍历，链接curr所在层的下一层，curr.left.next = curr.right, curr.right.next = curr.next.left, 因为是perfect tree, 所以每一层的head必为上一层head.left.
+[117. Populating Next Right Pointers in Each Node II](https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/)
+> 因为不再是perfect tree，所以需要在每层第一个节点出现时设head,以及设置prev变量，每次出现node.left或node.right时，与prev相连
+
+
+#### 1.4 Morris Traversal
+For any kind of tree traversal, we always have the easiest of solutions which is based on recursion. Next, we have a custom stack based iterative version of the same solution. Finally, we want a tree traversal that doesn't use any kind of additional space at all. There is a well known tree traversal out there that doesn't use any additional space at all. It's known as Morris Traversal, space O(1), time O(n).
+
+```
+void inorderMorrisTraversal(TreeNode *root) {
+ 2     TreeNode *cur = root, *prev = NULL;
+ 3     while (cur != NULL)
+ 4     {
+ 5         if (cur->left == NULL)          // 1.
+ 6         {
+ 7             printf("%d ", cur->val);
+ 8             cur = cur->right;
+ 9         }
+10         else
+11         {
+12             // find predecessor
+13             prev = cur->left;
+14             while (prev->right != NULL && prev->right != cur)
+15                 prev = prev->right;
+16 
+17             if (prev->right == NULL)   // 2.a)
+18             {
+19                 prev->right = cur;
+20                 cur = cur->left;
+21             }
+22             else                       // 2.b)
+23             {
+24                 prev->right = NULL;
+25                 printf("%d ", cur->val);
+26                 cur = cur->right;
+27             }
+28         }
+29     }
+30 }
+```
+
+[114. Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/)`利用morris traversal,不断的将现在节点的左孩子 设为现在节点的右孩子， 现在节点原来的右孩子连接到原来左子树的最右。`\
+
+
 
 [Max Depth](https://leetcode.com/explore/interview/card/top-interview-questions-easy/94/trees/555/)
 
@@ -198,39 +247,5 @@ Each level pop out element from the old stack, push it to the new stack. Whether
 [maximum-width-of-binary-tree](https://leetcode.com/problems/maximum-width-of-binary-tree/)
 >用 left child of A[i] = A[i] * 2, right child of A[i] = A[i] * 2 + 1, 来进行每个node的编号， 这样就不会出现collision. 图形上相当于一个下三角型。
 
-### 3). Morris Algo(O(1) space, O(n) time)
-```
-void inorderMorrisTraversal(TreeNode *root) {
- 2     TreeNode *cur = root, *prev = NULL;
- 3     while (cur != NULL)
- 4     {
- 5         if (cur->left == NULL)          // 1.
- 6         {
- 7             printf("%d ", cur->val);
- 8             cur = cur->right;
- 9         }
-10         else
-11         {
-12             // find predecessor
-13             prev = cur->left;
-14             while (prev->right != NULL && prev->right != cur)
-15                 prev = prev->right;
-16 
-17             if (prev->right == NULL)   // 2.a)
-18             {
-19                 prev->right = cur;
-20                 cur = cur->left;
-21             }
-22             else                       // 2.b)
-23             {
-24                 prev->right = NULL;
-25                 printf("%d ", cur->val);
-26                 cur = cur->right;
-27             }
-28         }
-29     }
-30 }
-```
-***
             
 
