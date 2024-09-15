@@ -69,25 +69,36 @@ def preOrderTraverse(root):
 
 
 ## Problems
-### 1. Binary Search Tree
-#### 1.1 Solved By Iteration
+
+### 1. Solved By Recursion/DFS
+
+
+
+### 2. Solved By Queue/BFS
+[116. Populating Next Right Pointers in Each Node](https://leetcode.com/problems/populating-next-right-pointers-in-each-node/) and [117. Populating Next Right Pointers in Each Node II](https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/)`都可以由queue结局，但可以更简化。`\
+[116. Populating Next Right Pointers in Each Node](https://leetcode.com/problems/populating-next-right-pointers-in-each-node/)
+> 逐层遍历，链接curr所在层的下一层，curr.left.next = curr.right, curr.right.next = curr.next.left, 因为是perfect tree, 所以每一层的head必为上一层head.left.
+
+[117. Populating Next Right Pointers in Each Node II](https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/)
+> 因为不再是perfect tree，所以需要在每层第一个节点出现时设head,以及设置prev变量，每次出现node.left或node.right时，与prev相连.
+
+
+
+
+
+
+### 3. Solved By Iteration
 [530. Minimum Absolute Difference in BST](https://leetcode.com/problems/minimum-absolute-difference-in-bst/)`can be solved by DFS, but easier to be solved iteratively`\
 [230. Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/)`can be solved by DFS, but easier to be solved iteratively`\
 [98. Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/)`can be solved by DFS, but easier to be solved iteratively`\
 
-#### 1.2 Solved by Divide & Conquer
+### 4. Solved by Divide & Conquer
 [105. Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/)`由preorder第一个元素为root， idx = inorder.index(root), 将inorder 分为左右两部分`\
 [106. Construct Binary Tree from Inorder and Postorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/)`同上`\
 
 
-#### 1.3 Solved By others
-[116. Populating Next Right Pointers in Each Node](https://leetcode.com/problems/populating-next-right-pointers-in-each-node/)
-> 逐层遍历，链接curr所在层的下一层，curr.left.next = curr.right, curr.right.next = curr.next.left, 因为是perfect tree, 所以每一层的head必为上一层head.left.
-[117. Populating Next Right Pointers in Each Node II](https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/)
-> 因为不再是perfect tree，所以需要在每层第一个节点出现时设head,以及设置prev变量，每次出现node.left或node.right时，与prev相连
 
-
-#### 1.4 Morris Traversal
+#### 1.5 Morris Traversal
 For any kind of tree traversal, we always have the easiest of solutions which is based on recursion. Next, we have a custom stack based iterative version of the same solution. Finally, we want a tree traversal that doesn't use any kind of additional space at all. There is a well known tree traversal out there that doesn't use any additional space at all. It's known as Morris Traversal, space O(1), time O(n).
 
 ```
@@ -126,20 +137,18 @@ void inorderMorrisTraversal(TreeNode *root) {
 [114. Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/)`利用morris traversal,不断的将现在节点的左孩子 设为现在节点的右孩子， 现在节点原来的右孩子连接到原来左子树的最右。`\
 
 
+### 5. Solved By others
+
+
+
 
 [Max Depth](https://leetcode.com/explore/interview/card/top-interview-questions-easy/94/trees/555/)
 
 [Symmetric Tree](https://leetcode.com/explore/interview/card/top-interview-questions-easy/94/trees/627/)
 Recursion over sym(left->left, right->right) && sym(left->right, right->left)
 
-[Validate BST](https://leetcode.com/explore/interview/card/top-interview-questions-easy/94/trees/625/)
-keep track of last visited node in order traverse; This can also be solved by InOrderTraverse and output a sorted array.
-
 [Convert Sorted Array to BST](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/description/)
 Recursion by picking up the median element each time.
-
-[Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/description/)
-In order traverse, each visit reduce the global count by one. If called often, add the count filed in the node.(from JiuZhang, 在 TreeNode 中增加一个 counter，代表整个树的节点个数, 也可以用一个 HashMap<TreeNode, Integer> 来存储某个节点为代表的子树的节点个数在增删查改的过程中记录不断更新受影响节点的 counter, 在 kthSmallest 的实现中用类似 Quick Select 的算法去找到 kth smallest element, 时间复杂度为 O(h)，h 为树的高度。
 
 [Inorder Successor in BST](https://leetcode.com/problems/inorder-successor-in-bst/description/)
 > [Freq Question]. This can be solved very succinctly by only updating the successor when searching left. 九章算法提供了一个分治的做法，十分简洁：用recursion: 分为三种情况：
@@ -204,12 +213,6 @@ not hard, but need to remember set the left tree to be NULL.
 [Binary Tree Level Order Traverse](https://leetcode.com/problems/binary-tree-level-order-traversal/description/)
 Use a queue to keep track of the nodes each level.
 
-[Populating next right pointer in each level](https://leetcode.com/problems/populating-next-right-pointers-in-each-node/description/)
-
-This can be solved very elegantly by iterating through each level, each time moving the parent in the top level, while connected the children at the next level until reach the each of the parent row, then the children's row become the parent row, and connect the next level grandchildren's row. Recursion approach also works.
-
-[Populating Next Right Pointers in Each Node II](https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/description/)
-Very similar to the previous question. But I couldn't figure out a way to solve it recursively, since only BFS instead DFS is applicable here.
 
 [closest-leaf-in-a-binary-tree](https://leetcode.com/problems/closest-leaf-in-a-binary-tree/)
 >Convert it to a undirected graph, and find nearest node with degree <= 1 from the starting point. (I solved the problem with the approach similar to [all-nodes-distance-k-in-binary-tree](https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/), by visiting every node and track the level of the target and level of the leaf, but it is error prone. The official solution is much easier.)
