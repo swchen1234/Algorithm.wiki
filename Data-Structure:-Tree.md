@@ -70,17 +70,44 @@ def preOrderTraverse(root):
 
 ## Problems
 
-### 1. Solved By Recursion/DFS
+### 1. BST Solved By Recursion/DFS
+利用到了BST的性质，每次找在左子树或右子树查找，O(lgn)
 详见dfs
+[938. Range Sum of BST](https://leetcode.com/problems/range-sum-of-bst/)`基础`\
+[270. Closest Binary Search Tree Value](https://leetcode.com/problems/closest-binary-search-tree-value/)`都不需要递归，while loop即可`\
+[285. Inorder Successor in BST](https://leetcode.com/problems/inorder-successor-in-bst/)
+> 也可以用iterator找，但没有利用到bst的性质, O(n)。 recursion利用到了次性质，O（lgn), 分为三种情况：
+* root = p: 返回右子树最左值
+* root < p: 在右子树找， 要是找不到，就返回none, 上一层recursion 会处理
+* root > p : 现在左子树找，要是找到，就是了；要是找不到， 也不可能在上一层，就返回 root
+[776. Split BST](https://leetcode.com/problems/split-bst/)[776. Split BST](https://leetcode.com/problems/split-bst/)`比较root.val和target,自递归左右子树，O(lgn）,空间O(lgn)；可以通过设smallerHead， greaterHead的方法，不用递归将空间将为O(1)`
+
+### 2. non-BST Solved By Recursion/DFS
+化为 divide & Conquer，左右子树都要查找， O(n)
+[104. Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/)`基本`\
+[101. Symmetric Tree](https://leetcode.com/problems/symmetric-tree/)`Recursion over sym(left->left, right->right) && sym(left->right, right->left)`\
+[108. Convert Sorted Array to Binary Search Tree](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/)`Recursion by picking up the median element each time. 似乎没用到bst的性质`\
+
 [129. Sum Root to Leaf Numbers](https://leetcode.com/problems/sum-root-to-leaf-numbers/)\
+[222. Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes/)\
 [236. Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/)\
 [450. Delete Node in a BST](https://leetcode.com/problems/delete-node-in-a-bst/)
 > 分三种情况：
 1） 叶节点 -> 直接删除
 2） 有右子树 -> 找到右子树最左节点，以其值newVal替换根结点，delete(node.right, newVal）
 3） 只有左子树 -> 找到左子树最右节点，以其值newVal替换根结点，delete(node.left, newVal）
+[105. Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/)`由preorder第一个元素为root， idx = inorder.index(root), 将inorder 分为左右两部分`\
+[106. Construct Binary Tree from Inorder and Postorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/)`同上`\
+[156. Binary Tree Upside Down](https://leetcode.com/problems/binary-tree-upside-down/)`不是很看得懂题目`\
+[250. Count Univalue Subtrees](https://leetcode.com/problems/count-univalue-subtrees/)`方法类似lca`\
+[366. Find Leaves of Binary Tree](https://leetcode.com/problems/find-leaves-of-binary-tree/)`用求height一样的方法解，因为添加到res的顺序都是从最底层开始，所以res可以为数组，res[i]代表第高度i + 1层，无需排序`\
+[545. Boundary of Binary Tree](https://leetcode.com/problems/boundary-of-binary-tree/)[545. Boundary of Binary Tree](https://leetcode.com/problems/boundary-of-binary-tree/)`dfs()中遍历所有点，若为叶节点加入，若有左子树,左边界为[root.val]+dfs(左子树）返回的左边界，有边界可以共享dfs`\
+[652. Find Duplicate Subtrees](https://leetcode.com/problems/find-duplicate-subtrees/)`Serialize the tree when traversing, compare the node serialization with the hashed value.`\
 
-### 2. Solved By Queue/BFS
+[979. Distribute Coins in Binary Tree](https://leetcode.com/problems/distribute-coins-in-binary-tree/)`从根结点无法判断应该如何分配，可以从叶节点自下而上分配 -> dfs, 每个节点的excess = current.val + 从左子树来的多余的coin + 从右子树来的多余的coin - 1`\
+
+
+### 3. Solved By Queue/BFS
 [116. Populating Next Right Pointers in Each Node](https://leetcode.com/problems/populating-next-right-pointers-in-each-node/) and [117. Populating Next Right Pointers in Each Node II](https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/)`都可以由queue结局，但可以更简化。`\
 [116. Populating Next Right Pointers in Each Node](https://leetcode.com/problems/populating-next-right-pointers-in-each-node/)
 > 逐层遍历，链接curr所在层的下一层，curr.left.next = curr.right, curr.right.next = curr.next.left, 因为是perfect tree, 所以每一层的head必为上一层head.left.
@@ -93,24 +120,25 @@ def preOrderTraverse(root):
 [2458. Height of Binary Tree After Subtree Removal Queries](https://leetcode.com/problems/height-of-binary-tree-after-subtree-removal-queries/)
 > 1)先用dfs产生每点的depth和height. 2)总结depthMap = {depth:[node.val依照height逆序排列} 3)对于query点，找到其depth, 对处于height[depth]的第一个，则代表为height最高的点，则返回第二高的height + depth; 否则不影响原来最大身高。
 > depth 为自根结点开始向下数，height 则为从叶节点开始向上数。
+[124. Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/)`The maximal path is either from top to down path, or a path with highest node in the middle. During recursion, return the max path starting from the node, and update the maxValue = max(maxValue, path from the node, pathLeft + node->val + pathRight).`\
 
 
 
 
-### 3. Solved By Iteration
+### 4. Solved By Iteration
+Since the concept of recursion winding/unwinding is based on a stack, there is a thumb rule that every recursive solution can be converted to an iterative approach by using a stack.
+
+
 [530. Minimum Absolute Difference in BST](https://leetcode.com/problems/minimum-absolute-difference-in-bst/)`can be solved by DFS, but easier to be solved iteratively`\
 [230. Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/)`can be solved by DFS, but easier to be solved iteratively`\
 [98. Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/)`can be solved by DFS, but easier to be solved iteratively`\
 [173. Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator/)\
-[426. Convert Binary Search Tree to Sorted Doubly Linked List](https://leetcode.com/problems/convert-binary-search-tree-to-sorted-doubly-linked-list/)\
-
-### 4. Solved by Divide & Conquer
-[105. Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/)`由preorder第一个元素为root， idx = inorder.index(root), 将inorder 分为左右两部分`\
-[106. Construct Binary Tree from Inorder and Postorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/)`同上`\
+[426. Convert Binary Search Tree to Sorted Doubly Linked List](https://leetcode.com/problems/convert-binary-search-tree-to-sorted-doubly-linked-list/)`无需bst`\
+[285. Inorder Successor in BST](https://leetcode.com/problems/inorder-successor-in-bst/)`无需用到bst的性质，O(n);但若用divide & Conquer（dfs)可以减少至O(lgn)`\
+[272. Closest Binary Search Tree Value II](https://leetcode.com/problems/closest-binary-search-tree-value-ii/)`inorder遍历，同时maintain window deque, 当新加入的node.val - target比deque头小时pop出头部，否则停止, O(n), O(n+deque size)；recursion也可以，但我觉得iteration更直观`\
 
 
-
-### 1.5 Morris Traversal
+### 5. Morris Traversal
 For any kind of tree traversal, we always have the easiest of solutions which is based on recursion. Next, we have a custom stack based iterative version of the same solution. Finally, we want a tree traversal that doesn't use any kind of additional space at all. There is a well known tree traversal out there that doesn't use any additional space at all. It's known as Morris Traversal, space O(1), time O(n).
 
 ```
@@ -136,73 +164,13 @@ void inorderMorrisTraversal(TreeNode *root) {
 [114. Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/)`利用morris traversal,不断的将现在节点的左孩子 设为现在节点的右孩子， 现在节点原来的右孩子连接到原来左子树的最右。`\
 
 
-### 5. Solved By others
-
-
-
-
-[Max Depth](https://leetcode.com/explore/interview/card/top-interview-questions-easy/94/trees/555/)
-
-[Symmetric Tree](https://leetcode.com/explore/interview/card/top-interview-questions-easy/94/trees/627/)
-Recursion over sym(left->left, right->right) && sym(left->right, right->left)
-
-[Convert Sorted Array to BST](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/description/)
-Recursion by picking up the median element each time.
-
-[Inorder Successor in BST](https://leetcode.com/problems/inorder-successor-in-bst/description/)
-> [Freq Question]. This can be solved very succinctly by only updating the successor when searching left. 九章算法提供了一个分治的做法，十分简洁：用recursion: 分为三种情况：
-* root <= p: 在右子树找， 要是找不到，就返回none, 上一层recursion 会处理
-* root > p : 现在左子树找，要是找到，就是了；要是找不到， 也不可能在上一层，就返回 root
-
-[split-bst](https://leetcode.com/problems/split-bst/)
-> Recursion and iteration both works.
-
-[range-sum-of-bst](https://leetcode.com/problems/range-sum-of-bst/)
-> Recursion and iteration both works.
-
-[Closest Binary Search Tree Value](https://leetcode.com/problems/closest-binary-search-tree-value/description/)
-searched down the BST and compare the difference between target and node value for each node passed.
-
-[closest-binary-search-tree-value-ii](https://leetcode.com/problems/closest-binary-search-tree-value-ii/)
->在查找target过程中，维持个predecessor/successor stack. for _ in k: pop出两者中离目标值更近对点，将其左孩子在pop至successor(对于predecessor反之）。
-
+### 6. Solved By others
 
 
 ### 2. Binary Tree
 ### 0) Recursion Approach
-[Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/description/)
-If both left kid and right kid return itself, then return root; If one return, then return the one; stops when root equal either of the two given nodes or root is empty.
 
-[Binary Tree Maximum Path Sum](https://leetcode.com/explore/interview/card/top-interview-questions-hard/118/trees-and-graphs/845/)
-The maximal path is either from top to down path, or a path with highest node in the middle. During recursion, return the max path starting from the node, and update the maxValue = max(maxValue, path from the node, pathLeft + node->val + pathRight).
 
-[Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/explore/interview/card/top-interview-questions-medium/108/trees-and-graphs/788/)
-Solved it recursively by finding the root node in Inorder array, and break it to two halves.
-
-[Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/description/)
-not hard, but need to remember set the left tree to be NULL.
-
-[count-complete-tree-nodes/](https://leetcode.com/problems/count-complete-tree-nodes/) Simply recursion.
-
-[boundary-of-binary-tree](https://leetcode.com/problems/boundary-of-binary-tree/)
-
-[count-univalue-subtrees](https://leetcode.com/problems/count-univalue-subtrees/)
-> Simply Recursion
-
-[construct-binary-tree-from-preorder-and-postorder-traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-postorder-traversal/)
-> the tree constructed is not unique.
-
-[find-duplicate-subtrees]https://leetcode.com/problems/find-duplicate-subtrees/)
-> Serialize the tree when traversing, compare the node serialization with the hashed value.
-
-[binary-tree-upside-down](https://leetcode.com/problems/binary-tree-upside-down/)
-> Both iteratively or recursively.
-
-[distribute-coins-in-binary-tree](https://leetcode.com/problems/distribute-coins-in-binary-tree/)
-> recursion, count the absolute excess coin count for each node.
-
-[Find Leaves of Binary Tree](https://leetcode.com/problems/find-leaves-of-binary-tree/)
->similiar to the algo of find height recursively, only by replacing the setting distanceToLeaf from bottom up.
 
 ### 1). Queue Approach
 
@@ -217,12 +185,6 @@ Use a queue to keep track of the nodes each level.
 >decide api of recursion return the size, min, max of each subtree.
 
 ### 2). Stack Approach(Iterative Approach)
-
-[Binary Tree In Order Traverse](https://leetcode.com/problems/binary-tree-inorder-traversal/description/)
-The solution is very tricky, using a stack keep tracking of the nodes to be visited while doing in order traverse. Each time pop out a node, visit the root node and put the right node into the stack.
-
-[Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator/description/)
-Use a stack to store the node to be returned next. This question is essentially the same as the previous one. 
 
 [Binary Tree Zigzag Level Order Traversal](https://leetcode.com/problems/binary-tree-zigzag-level-order-
 traversal/description/)
@@ -239,9 +201,6 @@ Each level pop out element from the old stack, push it to the new stack. Whether
 (the simple DFS problem can be improved with DP map<treenode*, int>, or can be further reduced with two value for each tree node.)<br/>
 [Binary Tree Max Path Sum](https://leetcode.com/explore/interview/card/top-interview-questions-hard/118/trees-and-graphs/845/)
 (This is a naive implementation of DFS on Tree. Only need to keep track of the maximal value seen so far. Two cases need to take care: 1. path make a turn at the root. 2. path start with the root.)</br>
-
-[Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/description/)
-(This question really gives me a big headache when trying to correctly and concisely handle the null ptr in the recursion)
 
 [maximum-width-of-binary-tree](https://leetcode.com/problems/maximum-width-of-binary-tree/)
 >用 left child of A[i] = A[i] * 2, right child of A[i] = A[i] * 2 + 1, 来进行每个node的编号， 这样就不会出现collision. 图形上相当于一个下三角型。
