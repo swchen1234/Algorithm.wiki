@@ -71,8 +71,14 @@ def preOrderTraverse(root):
 ## Problems
 
 ### 1. Solved By Recursion/DFS
-
-
+详见dfs
+[129. Sum Root to Leaf Numbers](https://leetcode.com/problems/sum-root-to-leaf-numbers/)\
+[236. Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/)\
+[450. Delete Node in a BST](https://leetcode.com/problems/delete-node-in-a-bst/)
+> 分三种情况：
+1） 叶节点 -> 直接删除
+2） 有右子树 -> 找到右子树最左节点，以其值newVal替换根结点，delete(node.right, newVal）
+3） 只有左子树 -> 找到左子树最右节点，以其值newVal替换根结点，delete(node.left, newVal）
 
 ### 2. Solved By Queue/BFS
 [116. Populating Next Right Pointers in Each Node](https://leetcode.com/problems/populating-next-right-pointers-in-each-node/) and [117. Populating Next Right Pointers in Each Node II](https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/)`都可以由queue结局，但可以更简化。`\
@@ -82,7 +88,11 @@ def preOrderTraverse(root):
 [117. Populating Next Right Pointers in Each Node II](https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/)
 > 因为不再是perfect tree，所以需要在每层第一个节点出现时设head,以及设置prev变量，每次出现node.left或node.right时，与prev相连.
 
+[863. All Nodes Distance K in Binary Tree](https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/)`先将tree化为graph，再从target出发，bfs找到第k层`\
 
+[2458. Height of Binary Tree After Subtree Removal Queries](https://leetcode.com/problems/height-of-binary-tree-after-subtree-removal-queries/)
+> 1)先用dfs产生每点的depth和height. 2)总结depthMap = {depth:[node.val依照height逆序排列} 3)对于query点，找到其depth, 对处于height[depth]的第一个，则代表为height最高的点，则返回第二高的height + depth; 否则不影响原来最大身高。
+> depth 为自根结点开始向下数，height 则为从叶节点开始向上数。
 
 
 
@@ -91,6 +101,8 @@ def preOrderTraverse(root):
 [530. Minimum Absolute Difference in BST](https://leetcode.com/problems/minimum-absolute-difference-in-bst/)`can be solved by DFS, but easier to be solved iteratively`\
 [230. Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/)`can be solved by DFS, but easier to be solved iteratively`\
 [98. Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/)`can be solved by DFS, but easier to be solved iteratively`\
+[173. Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator/)\
+[426. Convert Binary Search Tree to Sorted Doubly Linked List](https://leetcode.com/problems/convert-binary-search-tree-to-sorted-doubly-linked-list/)\
 
 ### 4. Solved by Divide & Conquer
 [105. Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/)`由preorder第一个元素为root， idx = inorder.index(root), 将inorder 分为左右两部分`\
@@ -179,9 +191,6 @@ not hard, but need to remember set the left tree to be NULL.
 
 [construct-binary-tree-from-preorder-and-postorder-traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-postorder-traversal/)
 > the tree constructed is not unique.
-
-[all-nodes-distance-k-in-binary-tree](https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/)
->Do again!! find level of target for each node, if smaller than K, add N-K level of the nodes in the other branch. 
 
 [find-duplicate-subtrees]https://leetcode.com/problems/find-duplicate-subtrees/)
 > Serialize the tree when traversing, compare the node serialization with the hashed value.
