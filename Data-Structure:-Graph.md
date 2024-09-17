@@ -100,3 +100,74 @@ The fastest approach is Dijkstra's algo, which keeps a priority_queue with the u
 * **BellFord** \
 A slower classic algo is Bellford, where V - 1 iteration is run, each time, for each node, its adjacent node is updated by val(adjacent node) = min(val(adjacent node), val(node) + edge(node, adjacent node)).  It's more commonly used when the graph has negative edges. run time O(V * E).
 
+## Problems
+#### 2.1 Graph BFS level order Traversal
+
+
+
+#### 2.2 Connected Compoenent
+
+[Clone Graph](https://leetcode.com/explore/interview/card/microsoft/31/trees-and-graphs/210/)
+Solved the hash the mapping from original node to new node and dfs.
+
+[bus-routes](https://leetcode.com/problems/bus-routes/)
+>建立stop->bus map, 再以stop为queue element, bfs.
+
+[shortest-bridge](https://leetcode.com/problems/shortest-bridge/)
+> 先用dfs 找到一个岛， mark visited, 再用bfs, 找到连到1的unvisited的最短路径。
+
+#### 2.3 Topological Sort
+** Kahn algo(recommended)
+** DFS
+
+[Course Schedule](https://leetcode.com/explore/interview/card/top-interview-questions-hard/118/trees-and-graphs/847/)
+Keep on visited boolean list, and a current visited boolean list to keep track of nodes visited on the current search in DFS if visit a node already visited in the current path, then there is a cycle.
+
+[Course Schedule II](https://leetcode.com/problems/course-schedule-ii/description/)
+Similarly, use a visited boolean vector to keep track of nodes visited, and a current boolean vector to record the nodes on path. If meet the node on curr path during DFS, then a cycle is found. Otherwise, add node to the result when no adjacent visited hasn't not been visited;
+
+This can also be solved via Kahn's algo, by only adding the nodes with no incoming nodes.
+
+[Longest Increasing Path in a Matrix](https://leetcode.com/problems/longest-increasing-path-in-a-matrix/description/)
+Go through each element find the shortest path starting from it and memorize it. 
+
+[Alien Dictionary](https://leetcode.com/problems/alien-dictionary/description/)
+Create node graph by comparing the character order of adjacent words, including node precede itself. Then simply apply topo sort on the created graph.// 首先全部出现的char都需要有入度，防止后面一一对应的时候不能访问到. // 最后判断result和degree长度是否相同，说明其中有矛盾的节点出现。
+
+[Minimum Height Tree](https://leetcode.com/problems/minimum-height-trees/description/)
+
+[sequence-reconstruction](https://leetcode.com/problems/sequence-reconstruction/)
+> Can treat the consecutive subsequence as a dependency relationship. Lots of corner cases, takes me a while.
+
+#### 2.4.1 Shortest Path Without Edge
+
+[Open the Lock](https://leetcode.com/problems/open-the-lock/description/)
+
+[Word Ladder](https://leetcode.com/explore/interview/card/top-interview-questions-hard/118/trees-and-graphs/842/)
+
+[Word Ladder II](https://leetcode.com/problems/word-ladder-ii/description/) 
+>BFS find the shortest length first and record the length of each node to destination, and then use DFS to construct the path.
+[minimum-genetic-mutation](https://leetcode.com/problems/minimum-genetic-mutation/)
+>晚期的word ladder题， 记住给不要给每个字母创建邻居， 而是在bfs的搜素中，每个字符用26个字母replace， 看是否存在于候选中。
+
+[the-maze](https://leetcode.com/problems/the-maze/)Simply find shortest path between two edges.
+
+[Sliding Puzzle](https://leetcode.com/problems/sliding-puzzle/)
+> The trick is serialize each pattern, and predefine the possible swaps for each 0 position, and then apply the traditional BFS.
+[cut-off-trees-for-golf-event](https://leetcode.com/problems/cut-off-trees-for-golf-event/)
+> 将树排序，每次用bfs找到下一棵树的距离。
+
+#### 2.4.2 Shortest Path With Edge Length:
+    * Dijistra
+    * BellFord
+
+[Network Delay Time](https://leetcode.com/problems/network-delay-time/description/)
+
+[k-similar-strings](https://leetcode.com/problems/k-similar-strings/)(需要optimize neighbour)
+
+[the-maze-ii](https://leetcode.com/problems/the-maze-ii/)
+>The naive BFS will timeout, need a heap to pop out the node with min distance from the start each time.
+
+[Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/)
+> Can be solved with both BellFord and Dijistra, For Dijistra, the difficult past is the city pop out each may have a different stops, i.e. the cheapest cost is uniquely determinied by the (dest, stops), not just by destination. So we need a minCost table use (dest, stops) as the key.
+> A follow up question from AirBnb, to output the shortest path, this is through maintain a precedent table, again, , the key is (dest, stops) pair for both Dijistra and bellford(I haven't think of a better way for bellford).
