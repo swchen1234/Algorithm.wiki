@@ -16,9 +16,10 @@ while q:
 常见应用：
 主要分为两类：图的遍历 和 简单图最短路径。 
 ### 1. 图的遍历
-#### 1.1. LevelOrderTraversal
-#### 1.2. Connected Component
-#### 1.3. Topological Sort
+#### 1.1. DFS Traversal
+#### 1.2. BFS LevelOrderTraversal
+#### 1.3. Connected Component
+#### 1.4. Topological Sort
    * 求所有拓扑排序 -> DFS
    * 求是否唯一拓扑排序 -> BFS queue中最多只有一个节点， 更易实现
 
@@ -95,20 +96,19 @@ while(!start.empty()){
 
 #### 2.2 With Edge Length            
 * **Dijistra** \
-The fastest approach is Dijkstra's algo, which keeps a priority_queue with the unvisited cloeset node at top. Each time, pop out the top one, update the length of its adjacent nodes, and push all of them into the queue, marked the poped out node visited. time O(E + V * logV).
+    - 最快
+    - 用heap存放已经访问过的点（距离，label)， 每次pop出最短点，更新其邻居的最短距离，放入heap中，知道访问到终点。 time O(E + V * logV).
 
 * **BellFord** \
 A slower classic algo is Bellford, where V - 1 iteration is run, each time, for each node, its adjacent node is updated by val(adjacent node) = min(val(adjacent node), val(node) + edge(node, adjacent node)).  It's more commonly used when the graph has negative edges. run time O(V * E).
 
 ## Problems
-#### 2.1 Graph BFS level order Traversal
+#### 2.1 DFS DFS traversal
+[133. Clone Graph](https://leetcode.com/problems/clone-graph/)`dfs(node)返回clone后的node，同时将clone.neighbor = clone(n.neighbor). bfs也可以实现`\
 
+#### 2.2 BFS level order Traversal
 
-
-#### 2.2 Connected Compoenent
-
-[Clone Graph](https://leetcode.com/explore/interview/card/microsoft/31/trees-and-graphs/210/)
-Solved the hash the mapping from original node to new node and dfs.
+#### 2.3 Connected Compoenent
 
 [bus-routes](https://leetcode.com/problems/bus-routes/)
 >建立stop->bus map, 再以stop为queue element, bfs.
@@ -139,7 +139,7 @@ Create node graph by comparing the character order of adjacent words, including 
 [sequence-reconstruction](https://leetcode.com/problems/sequence-reconstruction/)
 > Can treat the consecutive subsequence as a dependency relationship. Lots of corner cases, takes me a while.
 
-#### 2.4.1 Shortest Path Without Edge
+#### 2.1 Shortest Path Without Edge
 
 [Open the Lock](https://leetcode.com/problems/open-the-lock/description/)
 
@@ -157,9 +157,12 @@ Create node graph by comparing the character order of adjacent words, including 
 [cut-off-trees-for-golf-event](https://leetcode.com/problems/cut-off-trees-for-golf-event/)
 > 将树排序，每次用bfs找到下一棵树的距离。
 
-#### 2.4.2 Shortest Path With Edge Length:
+#### 2.2 Shortest Path With Edge Length:
     * Dijistra
     * BellFord
+
+[2812. Find the Safest Path in a Grid](https://leetcode.com/problems/find-the-safest-path-in-a-grid/)`1)用bfs找到每点到小偷的最短距离 2）值域二分法+BFS肯会导致TLE => 解决方法：dijistra， 用max heap记录Maxsafeness以及位置，同时仍用visited记录访问记录。`\
+
 
 [Network Delay Time](https://leetcode.com/problems/network-delay-time/description/)
 
