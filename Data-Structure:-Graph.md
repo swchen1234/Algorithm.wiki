@@ -1,7 +1,7 @@
 ## 理论
 * 图的 BFS 时间复杂度： O（n + m) // n 为点数， m 为边数
 * 矩阵的 BFS 时间复杂度： O(RC) // RC个点，2RC条边
-模版（图的遍历）
+* 模版（图的遍历）
 ```
 q.append(node)
 visited.add(node)
@@ -22,7 +22,7 @@ while q:
    * 求所有拓扑排序 -> DFS
    * 求是否唯一拓扑排序 -> BFS queue中最多只有一个节点， 更易实现
 
-   * 模版
+   * 模版（拓扑排序）
 ```
         outcoming = {i: [] for i in range(numCourses)}
         indegree = [0] * numCourses
@@ -43,12 +43,12 @@ while q:
 ```
 
 
-### 2. #简单图最短路径
+### 2. 简单图最短路径
 #### 2.1 Without Edge Length            
  * 最短路径 -> BFS, DP
  * 最长路径 -> DFS, DP
 
-模版（若要添加path）:
+ * 模版（若要添加path）:
 ```
 precedent= {}
 ...
@@ -66,8 +66,8 @@ while prev != board:
 ```
 
  * 加快速度 -> **bi-directional graph**
-_1. Node that use two sets instead of queue, because it is easier for us to check if one node in one set is present in the other._
-_2. One trick is always search the smaller set by swapping the two sets._
+     * 1. Node that use two sets instead of queue, because it is easier for us to check if one node in one set is present in the other._
+     * 2. One trick is always search the smaller set by swapping the two sets._
 
 ```C++
 set<> start, end;
@@ -94,9 +94,9 @@ while(!start.empty()){
 ```
 
 #### 2.2 With Edge Length            
-* **Dijistra**
+* **Dijistra** \
 The fastest approach is Dijkstra's algo, which keeps a priority_queue with the unvisited cloeset node at top. Each time, pop out the top one, update the length of its adjacent nodes, and push all of them into the queue, marked the poped out node visited. time O(E + V * logV).
 
-* **BellFord**
+* **BellFord** \
 A slower classic algo is Bellford, where V - 1 iteration is run, each time, for each node, its adjacent node is updated by val(adjacent node) = min(val(adjacent node), val(node) + edge(node, adjacent node)).  It's more commonly used when the graph has negative edges. run time O(V * E).
 
