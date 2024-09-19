@@ -1,4 +1,5 @@
 ## 理论
+* 图和树的区别：在于图中是否存在“环” => 要用hash map记录已访问过的点
 * 图的 BFS 时间复杂度： O（n + m) // n 为点数， m 为边数
 * 矩阵的 BFS 时间复杂度： O(RC) // RC个点，2RC条边
 * 模版（图的遍历）
@@ -18,12 +19,11 @@ while q:
 ### 1. 图的遍历
 #### 1.1. DFS Traversal
 #### 1.2. BFS LevelOrderTraversal
-#### 1.3. Connected Component
-#### 1.4. Topological Sort
+#### 1.3. Topological Sort
    * 求所有拓扑排序 -> DFS
    * 求是否唯一拓扑排序 -> BFS queue中最多只有一个节点， 更易实现
 
-   * 模版（拓扑排序）
+   * 模版（拓扑排序, Kahn algo, BFS）
 ```
         outcoming = {i: [] for i in range(numCourses)}
         indegree = [0] * numCourses
@@ -66,13 +66,13 @@ while prev != board:
     print prev
 ```
 
- * 加快速度 -> **bi-directional graph**
+ * 加快速度1. -> **bi-directional graph**
      * 1. Node that use two sets instead of queue, because it is easier for us to check if one node in one set is present in the other._
      * 2. One trick is always search the smaller set by swapping the two sets._
 
 ```C++
-set<> start, end;
-set<> visited;
+set<>start, end;
+set<>visited;
 start.insert(root);
 end.insert(target);
 visited[root] = true;
@@ -94,68 +94,79 @@ while(!start.empty()){
 }
 ```
 
+
+ * 加快速度2. -> **A Star Search**
+
+The A* star algorithm is another path-finding algorithm. For every node at position (r, c), we have some \
+
+estimated cost = actual distance from (sr, sc) to (r, c) + heuristic (guess) of the distance from (r, c) to (tr, tc) \
+
+常见heuristic guess 可以为曼哈顿距离： node.h = abs(r-tr) + abs(c-tc). Dijkstra's是A* Search 是的一个特例，Dijkstra's中估计距离为0.
+
+用min heap来决定接下来要找的点。 We can prove that if we find the target node, we must have traveled the lowest possible distance node.g. By considering the last time when two backward paths are the same, without loss of generality we could suppose the penultimate square of the two paths are different, and then in this case node.f = node.g + 1, showing the path with less actual distance travelled is expanded first as desired.
+
+
+
 #### 2.2 With Edge Length            
-* **Dijistra** \
+* **Dijistra** 
     - 最快
     - 用heap存放已经访问过的点（距离，label)， 每次pop出最短点，更新其邻居的最短距离，放入heap中，知道访问到终点。 time O(E + V * logV).
 
 * **BellFord** \
 A slower classic algo is Bellford, where V - 1 iteration is run, each time, for each node, its adjacent node is updated by val(adjacent node) = min(val(adjacent node), val(node) + edge(node, adjacent node)).  It's more commonly used when the graph has negative edges. run time O(V * E).
 
+
+### 3. 最长路径， 所有路径
+* DFS
+
+
+
 ## Problems
-#### 2.1 DFS DFS traversal
+
+### 1. 遍历问题
+#### 1.1 DFS DFS traversal
 [133. Clone Graph](https://leetcode.com/problems/clone-graph/)`dfs(node)返回clone后的node，同时将clone.neighbor = clone(n.neighbor). bfs也可以实现`\
 
-#### 2.2 BFS level order Traversal
+#### 1.2 BFS level order Traversal
 
-#### 2.3 Connected Compoenent
-
-[bus-routes](https://leetcode.com/problems/bus-routes/)
->建立stop->bus map, 再以stop为queue element, bfs.
-
-[shortest-bridge](https://leetcode.com/problems/shortest-bridge/)
-> 先用dfs 找到一个岛， mark visited, 再用bfs, 找到连到1的unvisited的最短路径。
-
-#### 2.3 Topological Sort
-** Kahn algo(recommended)
+#### 1.3 Topological Sort
+** BFS(i.e. Kahn algo, recommended)
 ** DFS
 
-[Course Schedule](https://leetcode.com/explore/interview/card/top-interview-questions-hard/118/trees-and-graphs/847/)
-Keep on visited boolean list, and a current visited boolean list to keep track of nodes visited on the current search in DFS if visit a node already visited in the current path, then there is a cycle.
+[207. Course Schedule](https://leetcode.com/problems/course-schedule/)`bfs, 最后判断已学课程？=课程总数`\
 
-[Course Schedule II](https://leetcode.com/problems/course-schedule-ii/description/)
-Similarly, use a visited boolean vector to keep track of nodes visited, and a current boolean vector to record the nodes on path. If meet the node on curr path during DFS, then a cycle is found. Otherwise, add node to the result when no adjacent visited hasn't not been visited;
+[210. Course Schedule II](https://leetcode.com/problems/course-schedule-ii/)`bfs, 最后len(已学课程)？=课程总数`\
 
-This can also be solved via Kahn's algo, by only adding the nodes with no incoming nodes.
+[269. Alien Dictionary](https://leetcode.com/problems/alien-dictionary/)`通过比较相邻单词，建立char dependency map, 和indegree[c]. 同时建立set装所有出现过的字母，拓扑排序。tips：1）全部出现的char都需要有入度，防止后面一一对应的时候不能访问到. 2） 最后判断result和degree长度是否相同，说明其中有矛盾的节点出现。`\
 
-[Longest Increasing Path in a Matrix](https://leetcode.com/problems/longest-increasing-path-in-a-matrix/description/)
-Go through each element find the shortest path starting from it and memorize it. 
+[310. Minimum Height Trees](https://leetcode.com/problems/minimum-height-trees/)`**Onion Peeling**: 本质是拓扑排序， 从edge只有1的节点出发，逐层删除，直至只剩下2个以下的点(可证明根结点至多2个）`\
 
-[Alien Dictionary](https://leetcode.com/problems/alien-dictionary/description/)
-Create node graph by comparing the character order of adjacent words, including node precede itself. Then simply apply topo sort on the created graph.// 首先全部出现的char都需要有入度，防止后面一一对应的时候不能访问到. // 最后判断result和degree长度是否相同，说明其中有矛盾的节点出现。
+[444. Sequence Reconstruction](https://leetcode.com/problems/sequence-reconstruction/)`拓扑排序，对于每条sequence, 只需对相邻点s[i], s[i+1]构建,无需s[i], s[j](j >> i)`\
 
-[Minimum Height Tree](https://leetcode.com/problems/minimum-height-trees/description/)
-
-[sequence-reconstruction](https://leetcode.com/problems/sequence-reconstruction/)
-> Can treat the consecutive subsequence as a dependency relationship. Lots of corner cases, takes me a while.
-
+### 2. 最短路径
 #### 2.1 Shortest Path Without Edge
 
-[Open the Lock](https://leetcode.com/problems/open-the-lock/description/)
+[815. Bus Routes](https://leetcode.com/problems/bus-routes/)`若建立stop的neighbor map， 并在queue中放stop， 会TLE. 所以要用bus为element. 方法一：建立stop->bus map, 再以bus为queue element, bfs，每次pop出bus, 遍历其所有站点会停的bus，若没有visited, 加入.方法二：建立bus->bus map,bfs所有bus.`\
 
-[Word Ladder](https://leetcode.com/explore/interview/card/top-interview-questions-hard/118/trees-and-graphs/842/)
+[934. Shortest Bridge](https://leetcode.com/problems/shortest-bridge/)`先用dfs/bfs找到一个岛，放入s1中（或改变原来的值为2), 再用bfs, 找到连到1的且不再s1中的最短路径。`\
 
-[Word Ladder II](https://leetcode.com/problems/word-ladder-ii/description/) 
->BFS find the shortest length first and record the length of each node to destination, and then use DFS to construct the path.
-[minimum-genetic-mutation](https://leetcode.com/problems/minimum-genetic-mutation/)
->晚期的word ladder题， 记住给不要给每个字母创建邻居， 而是在bfs的搜素中，每个字符用26个字母replace， 看是否存在于候选中。
+[752. Open the Lock](https://leetcode.com/problems/open-the-lock/)`bfs, 以4位数str密码为节点，每次尝试s[:i]+str(int(s[i])+-1)+s[i+1:]`\
 
-[the-maze](https://leetcode.com/problems/the-maze/)Simply find shortest path between two edges.
+[127. Word Ladder](https://leetcode.com/problems/word-ladder/)`建立dependency graph, newWord = word[:i] + chr(ord('a') + k) + word[i + 1:],若newWord在wordSet中，则添加至graph`\
+                    
+[126. Word Ladder II](https://leetcode.com/problems/word-ladder-ii/)`1）用bfs从endWord开始向startWord, 记录在dist[word]；2）dfs:从startWord开始，在其neighbor中找到离endWord最近的词，不断搭建`\
 
-[Sliding Puzzle](https://leetcode.com/problems/sliding-puzzle/)
-> The trick is serialize each pattern, and predefine the possible swaps for each 0 position, and then apply the traditional BFS.
+[433. Minimum Genetic Mutation](https://leetcode.com/problems/minimum-genetic-mutation/)`晚期的word ladder题， 不需要要给每个字母创建邻居， 而是在bfs的搜素中，每个字符用26个字母replace， 看是否存在于候选中。`\
+
+[490. The Maze](https://leetcode.com/problems/the-maze/)`对于每个方向，继续向前走，直到碰壁，若没访问过，存有q`\
+
+[773. Sliding Puzzle](https://leetcode.com/problems/sliding-puzzle/)`将grid值化为tuple, 作为queue的state, queue中存（state, 0的值）`\
+
 [cut-off-trees-for-golf-event](https://leetcode.com/problems/cut-off-trees-for-golf-event/)
 > 将树排序，每次用bfs找到下一棵树的距离。
+
+* A* Algo
+[675. Cut Off Trees for Golf Event](https://leetcode.com/problems/cut-off-trees-for-golf-event/)`将树由低到高排列，以此处理，对于dist += bfs(每棵树, 下一棵树），其中bfs可以替换为astar加快速度`\
 
 #### 2.2 Shortest Path With Edge Length:
     * Dijistra
@@ -174,3 +185,7 @@ Create node graph by comparing the character order of adjacent words, including 
 [Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/)
 > Can be solved with both BellFord and Dijistra, For Dijistra, the difficult past is the city pop out each may have a different stops, i.e. the cheapest cost is uniquely determinied by the (dest, stops), not just by destination. So we need a minCost table use (dest, stops) as the key.
 > A follow up question from AirBnb, to output the shortest path, this is through maintain a precedent table, again, , the key is (dest, stops) pair for both Dijistra and bellford(I haven't think of a better way for bellford).
+
+### 3. 最长路径， 所有路径
+
+[329. Longest Increasing Path in a Matrix](https://leetcode.com/problems/longest-increasing-path-in-a-matrix/)`dfs + memo, O(mn)`\
