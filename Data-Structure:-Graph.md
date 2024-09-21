@@ -97,24 +97,36 @@ while(!start.empty()){
 
  * 加快速度2. -> **A Star Search**
 
-The A* star algorithm is another path-finding algorithm. For every node at position (r, c), we have some \
-
+The A* star algorithm is another path-finding algorithm. For every node at position (r, c), we have \
 estimated cost = actual distance from (sr, sc) to (r, c) + heuristic (guess) of the distance from (r, c) to (tr, tc) \
-
 常见heuristic guess 可以为曼哈顿距离： node.h = abs(r-tr) + abs(c-tc). Dijkstra's是A* Search 是的一个特例，Dijkstra's中估计距离为0.
 
 用min heap来决定接下来要找的点。 We can prove that if we find the target node, we must have traveled the lowest possible distance node.g. By considering the last time when two backward paths are the same, without loss of generality we could suppose the penultimate square of the two paths are different, and then in this case node.f = node.g + 1, showing the path with less actual distance travelled is expanded first as desired.
 
 
 
-#### 2.2 With Edge Length            
+#### 2.2 With Edge Length       
 * **Dijistra** 
-    - 最快
-    - 用heap存放已经访问过的点（距离，label)， 每次pop出最短点，更新其邻居的最短距离，放入heap中，知道访问到终点。 time O(E + V * logV).
+    - 最快。有路径长度的图也可以通过bfs/dfs实现，但这里的方法用了greedy algo, 每次只算最有可能的点，并提前终止。
+    - 用heap存放已经访问过的点（距离，label)， 每次pop出最短点，更新其邻居的最短距离，放入heap中，知道访问到终点。 time O(E + V * logV), 其中 edges E， vertices V。
+        ```
+        hq = [(0, k)]
+        p2t = {k: 0}
+        while hq:
+            time, p = heapq.heappop(hq)
+            if p == destination:
+                 return
+            for nei, d in graph[p]:
+                if nei not in p2t or d + time < p2t[nei]:
+                    p2t[nei] = d + time
+                    heapq.heappush(hq, (d + time, nei))
+        ```
 
 * **BellFord** \
-A slower classic algo is Bellford, where V - 1 iteration is run, each time, for each node, its adjacent node is updated by val(adjacent node) = min(val(adjacent node), val(node) + edge(node, adjacent node)).  It's more commonly used when the graph has negative edges. run time O(V * E).
-
+    - 比Dijistra慢。
+    - 可以处理边长为“负值”的情况。
+    - run time O(V * E).
+    - For each node, its adjacent node is updated by val(adjacent node) = min(val(adjacent node), val(node) + edge(node, adjacent node)).
 
 ### 3. 最长路径， 所有路径
 * DFS
@@ -143,6 +155,7 @@ A slower classic algo is Bellford, where V - 1 iteration is run, each time, for 
 
 [444. Sequence Reconstruction](https://leetcode.com/problems/sequence-reconstruction/)`拓扑排序，对于每条sequence, 只需对相邻点s[i], s[i+1]构建,无需s[i], s[j](j >> i)`\
 
+
 ### 2. 最短路径
 #### 2.1 Shortest Path Without Edge
 
@@ -162,8 +175,8 @@ A slower classic algo is Bellford, where V - 1 iteration is run, each time, for 
 
 [773. Sliding Puzzle](https://leetcode.com/problems/sliding-puzzle/)`将grid值化为tuple, 作为queue的state, queue中存（state, 0的值）`\
 
-[cut-off-trees-for-golf-event](https://leetcode.com/problems/cut-off-trees-for-golf-event/)
-> 将树排序，每次用bfs找到下一棵树的距离。
+[854. K-Similar Strings](https://leetcode.com/problems/k-similar-strings/)(需要optimize neighbour:找到s2和newWord第一个不同的字母i, 遍历j= i+1,...，找到word[j]==s2[i], 将其与w[i]交换，这样可以缩小candidates的范围)\
+
 
 * A* Algo
 [675. Cut Off Trees for Golf Event](https://leetcode.com/problems/cut-off-trees-for-golf-event/)`将树由低到高排列，以此处理，对于dist += bfs(每棵树, 下一棵树），其中bfs可以替换为astar加快速度`\
@@ -174,15 +187,11 @@ A slower classic algo is Bellford, where V - 1 iteration is run, each time, for 
 
 [2812. Find the Safest Path in a Grid](https://leetcode.com/problems/find-the-safest-path-in-a-grid/)`1)用bfs找到每点到小偷的最短距离 2）值域二分法+BFS肯会导致TLE => 解决方法：dijistra， 用max heap记录Maxsafeness以及位置，同时仍用visited记录访问记录。`\
 
+[743. Network Delay Time](https://leetcode.com/problems/network-delay-time/)
 
-[Network Delay Time](https://leetcode.com/problems/network-delay-time/description/)
+[505. The Maze II](https://leetcode.com/problems/the-maze-ii/)`因为每次球移动的距离不等，所以等价于一个有边长最短路径题->dijistra·\
 
-[k-similar-strings](https://leetcode.com/problems/k-similar-strings/)(需要optimize neighbour)
-
-[the-maze-ii](https://leetcode.com/problems/the-maze-ii/)
->The naive BFS will timeout, need a heap to pop out the node with min distance from the start each time.
-
-[Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/)
+[787. Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/)
 > Can be solved with both BellFord and Dijistra, For Dijistra, the difficult past is the city pop out each may have a different stops, i.e. the cheapest cost is uniquely determinied by the (dest, stops), not just by destination. So we need a minCost table use (dest, stops) as the key.
 > A follow up question from AirBnb, to output the shortest path, this is through maintain a precedent table, again, , the key is (dest, stops) pair for both Dijistra and bellford(I haven't think of a better way for bellford).
 
