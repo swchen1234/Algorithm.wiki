@@ -148,11 +148,13 @@ estimated cost = actual distance from (sr, sc) to (r, c) + heuristic (guess) of 
 
 #### 1.3 Topological Sort
 ** BFS(i.e. Kahn algo, recommended)
+     * 检查环 -> 记录已访问个数n，若exit while loop后，n!=N， 则说明有环。
 ** DFS
 
 [207. Course Schedule](https://leetcode.com/problems/course-schedule/)`bfs, 最后判断已学课程？=课程总数`\
 
 [210. Course Schedule II](https://leetcode.com/problems/course-schedule-ii/)`bfs, 返回所修科目的顺序`\
+[1136. Parallel Courses](https://leetcode.com/problems/parallel-courses/)`bfs，每次for循环，semester+=1, 同时需要记录已经taken的课程数，最后返回semester`\
 [2050. Parallel Courses III](https://leetcode.com/problems/parallel-courses-iii/)`每次学一门课i，更新maxTime[nei] = max(maxTime[nei], maxTime[i] + time[nei]，O(V+E)，也可以用min heap，存（finished time, courseId)，O(VlgV+E),但因为没有遍历每条边并更新，反而更快。`\
 
 [269. Alien Dictionary](https://leetcode.com/problems/alien-dictionary/)`通过比较相邻单词，建立char dependency map, 和indegree[c]. 同时建立set装所有出现过的字母，拓扑排序。tips：1）全部出现的char都需要有入度，防止后面一一对应的时候不能访问到. 2） 最后判断result和degree长度是否相同，说明其中有矛盾的节点出现。`\
@@ -166,8 +168,6 @@ estimated cost = actual distance from (sr, sc) to (r, c) + heuristic (guess) of 
 #### 2.1 Shortest Path Without Edge
 
 [815. Bus Routes](https://leetcode.com/problems/bus-routes/)`若建立stop的neighbor map， 并在queue中放stop， 会TLE. 所以要用bus为element. 方法一：建立stop->bus map, 再以bus为queue element, bfs，每次pop出bus, 遍历其所有站点会停的bus，若没有visited, 加入.方法二：建立bus->bus map,bfs所有bus.`\
-
-[934. Shortest Bridge](https://leetcode.com/problems/shortest-bridge/)`先用dfs/bfs找到一个岛，放入s1中（或改变原来的值为2), 再用bfs, 找到连到1的且不再s1中的最短路径。`\
 
 [752. Open the Lock](https://leetcode.com/problems/open-the-lock/)`bfs, 以4位数str密码为节点，每次尝试s[:i]+str(int(s[i])+-1)+s[i+1:]`\
 
@@ -186,6 +186,8 @@ estimated cost = actual distance from (sr, sc) to (r, c) + heuristic (guess) of 
 [847. Shortest Path Visiting All Nodes](https://leetcode.com/problems/shortest-path-visiting-all-nodes/)`status为（endPoint, bitmask存已访问的点)`\
 [864. Shortest Path to Get All Keys](https://leetcode.com/problems/shortest-path-to-get-all-keys/)`status为（endPoint, bitmask存已拿到的钥匙)`\
 
+[1091. Shortest Path in Binary Matrix](https://leetcode.com/problems/shortest-path-in-binary-matrix/)
+[1926. Nearest Exit from Entrance in Maze](https://leetcode.com/problems/nearest-exit-from-entrance-in-maze/)
 
 * **A-star Algo**
 [675. Cut Off Trees for Golf Event](https://leetcode.com/problems/cut-off-trees-for-golf-event/)`将树由低到高排列，以此处理，对于dist += bfs(每棵树, 下一棵树），其中bfs可以替换为astar加快速度`\
