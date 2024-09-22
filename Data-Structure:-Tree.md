@@ -66,7 +66,12 @@ def preOrderTraverse(root):
 1. Use dummy node to hold the head of each level.
 2. It is better to use treeNote *prev as the starting previous node, instead of INT_MIN, INT_MAX, otherwise, you will easily ends up writing long code fixing bugs.
 
-
+### 常见题型：
+1. BST Solved By Recursion/DFS
+2. non-BST Solved By Recursion/DFS
+3. Solved By Queue/BFS
+4. Solved By Iteration
+5. Morris Traversal
 
 ## Problems
 
@@ -124,7 +129,7 @@ def preOrderTraverse(root):
 
 [117. Populating Next Right Pointers in Each Node II](https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/)
 > 因为不再是perfect tree，所以需要在每层第一个节点出现时设head,以及设置prev变量，每次出现node.left或node.right时，与prev相连.
-
+[199. Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/)`bfs/dfs均可`\
 [863. All Nodes Distance K in Binary Tree](https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/)`先将tree化为graph，再从target出发，bfs找到第k层`\
 [742. Closest Leaf in a Binary Tree](https://leetcode.com/problems/closest-leaf-in-a-binary-tree/)`同863，先将tree化为graph，再从target出发，bfs找到最先的叶节点`\
 
@@ -136,7 +141,7 @@ def preOrderTraverse(root):
 [337. House Robber III](https://leetcode.com/problems/house-robber-iii/)`dfs返回include,notInclude, 其中notInclude=左边最大值（可以include,也可以不include) + 右边`\
 [662. Maximum Width of Binary Tree](https://leetcode.com/problems/maximum-width-of-binary-tree/)
 `bfs, 怎么判断宽度？queue中存（node, idx), left child of A[i] = A[i] * 2, right child of A[i] = A[i] * 2 + 1, 这样宽度即为q[-1].index-q[0].index+1`\
-
+[1161. Maximum Level Sum of a Binary Tree](https://leetcode.com/problems/maximum-level-sum-of-a-binary-tree/)
 
 ### 4. Solved By Iteration
 Since the concept of recursion winding/unwinding is based on a stack, there is a thumb rule that every recursive solution can be converted to an iterative approach by using a stack.
