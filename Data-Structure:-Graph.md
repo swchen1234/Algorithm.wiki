@@ -65,7 +65,12 @@ while prev != board:
     prev = prec[prev]
     print prev
 ```
-
+ * visited set 中存status:status 的常见表示方法：
+     * 用node的数字编号
+     * 若需考虑已访问哪些点 -> bitmask
+     * 若需考虑已访问哪些点 + 现在所在点 -> (endPosition, bitmask)
+     * 若需考虑整个2d matrix的状态 -> 化为1d array的tuple，作为status
+ 
  * 加快速度1. -> **bi-directional graph**
      * 1. Node that use two sets instead of queue, because it is easier for us to check if one node in one set is present in the other._
      * 2. One trick is always search the smaller set by swapping the two sets._
@@ -147,7 +152,8 @@ estimated cost = actual distance from (sr, sc) to (r, c) + heuristic (guess) of 
 
 [207. Course Schedule](https://leetcode.com/problems/course-schedule/)`bfs, 最后判断已学课程？=课程总数`\
 
-[210. Course Schedule II](https://leetcode.com/problems/course-schedule-ii/)`bfs, 最后len(已学课程)？=课程总数`\
+[210. Course Schedule II](https://leetcode.com/problems/course-schedule-ii/)`bfs, 返回所修科目的顺序`\
+[2050. Parallel Courses III](https://leetcode.com/problems/parallel-courses-iii/)`每次学一门课i，更新maxTime[nei] = max(maxTime[nei], maxTime[i] + time[nei]，O(V+E)，也可以用min heap，存（finished time, courseId)，O(VlgV+E),但因为没有遍历每条边并更新，反而更快。`\
 
 [269. Alien Dictionary](https://leetcode.com/problems/alien-dictionary/)`通过比较相邻单词，建立char dependency map, 和indegree[c]. 同时建立set装所有出现过的字母，拓扑排序。tips：1）全部出现的char都需要有入度，防止后面一一对应的时候不能访问到. 2） 最后判断result和degree长度是否相同，说明其中有矛盾的节点出现。`\
 
@@ -177,8 +183,11 @@ estimated cost = actual distance from (sr, sc) to (r, c) + heuristic (guess) of 
 
 [854. K-Similar Strings](https://leetcode.com/problems/k-similar-strings/)(需要optimize neighbour:找到s2和newWord第一个不同的字母i, 遍历j= i+1,...，找到word[j]==s2[i], 将其与w[i]交换，这样可以缩小candidates的范围)\
 
+[847. Shortest Path Visiting All Nodes](https://leetcode.com/problems/shortest-path-visiting-all-nodes/)`status为（endPoint, bitmask存已访问的点)`\
+[864. Shortest Path to Get All Keys](https://leetcode.com/problems/shortest-path-to-get-all-keys/)`status为（endPoint, bitmask存已拿到的钥匙)`\
 
-* A* Algo
+
+* **A-star Algo**
 [675. Cut Off Trees for Golf Event](https://leetcode.com/problems/cut-off-trees-for-golf-event/)`将树由低到高排列，以此处理，对于dist += bfs(每棵树, 下一棵树），其中bfs可以替换为astar加快速度`\
 
 #### 2.2 Shortest Path With Edge Length:
