@@ -78,6 +78,7 @@ def preOrderTraverse(root):
 ### 1. BST Solved By Recursion/DFS
 利用到了BST的性质，每次找在左子树或右子树查找，O(lgn)
 详见dfs
+[95. Unique Binary Search Trees II](https://leetcode.com/problems/unique-binary-search-trees-ii/)`左右子树分别由dfs建立，for l in leftSubTrees: for r in rightSubTrees: n = TreeNode(val, left = l, right = r)`\
 [938. Range Sum of BST](https://leetcode.com/problems/range-sum-of-bst/)`基础`\
 [270. Closest Binary Search Tree Value](https://leetcode.com/problems/closest-binary-search-tree-value/)`都不需要递归，while loop即可`\
 [285. Inorder Successor in BST](https://leetcode.com/problems/inorder-successor-in-bst/)
