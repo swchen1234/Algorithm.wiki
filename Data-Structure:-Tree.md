@@ -80,6 +80,8 @@ def preOrderTraverse(root):
 详见dfs
 [95. Unique Binary Search Trees II](https://leetcode.com/problems/unique-binary-search-trees-ii/)`左右子树分别由dfs建立，for l in leftSubTrees: for r in rightSubTrees: n = TreeNode(val, left = l, right = r)`\
 [938. Range Sum of BST](https://leetcode.com/problems/range-sum-of-bst/)`基础`\
+[235. Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/)`比较p,q,root.val来判断去哪颗子树dfs还是返回root`\
+
 [270. Closest Binary Search Tree Value](https://leetcode.com/problems/closest-binary-search-tree-value/)`都不需要递归，while loop即可`\
 [285. Inorder Successor in BST](https://leetcode.com/problems/inorder-successor-in-bst/)
 > 也可以用iterator找，但没有利用到bst的性质, O(n)。 recursion利用到了次性质，O（lgn), 分为三种情况：
@@ -97,6 +99,7 @@ def preOrderTraverse(root):
 [129. Sum Root to Leaf Numbers](https://leetcode.com/problems/sum-root-to-leaf-numbers/)\
 [222. Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes/)\
 [236. Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/)\
+[314. Binary Tree Vertical Order Traversal](https://leetcode.com/problems/binary-tree-vertical-order-traversal/)`因为最后需要按照从高到低，从左到右输出，故存于res[pos][h]，依照h排序后输出`\
 [450. Delete Node in a BST](https://leetcode.com/problems/delete-node-in-a-bst/)
 ```
 分三种情况：
@@ -106,21 +109,31 @@ def preOrderTraverse(root):
 ```
 [105. Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/)`由preorder第一个元素为root， idx = inorder.index(root), 将inorder 分为左右两部分`\
 [106. Construct Binary Tree from Inorder and Postorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/)`同上`\
+
+[112. Path Sum](https://leetcode.com/problems/path-sum/)`基础`\
+[113. Path Sum II](https://leetcode.com/problems/path-sum-ii/)`基础`\
+[437. Path Sum III](https://leetcode.com/problems/path-sum-iii/)`记录memo[cumsum]=从根开始的路径的个数， dfs`\
+
 [124. Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/)`返回包含node的最大path值，同时更新res = max(res, max(0, leftGain)+max(0, rightGain)+node.val)`\
 
 [156. Binary Tree Upside Down](https://leetcode.com/problems/binary-tree-upside-down/)`不是很看得懂题目`\
+[236. Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/)`recursion, 若左右都有返回值，则返回母节点，否则左/右/空`\
 [250. Count Univalue Subtrees](https://leetcode.com/problems/count-univalue-subtrees/)`方法类似lca`\
+[261. Graph Valid Tree](https://leetcode.com/problems/graph-valid-tree/)`从0开始dfs，若有已经visited的点，说明存在环。最后判断是否所有点已被访问`\
 [333. Largest BST Subtree](https://leetcode.com/problems/largest-bst-subtree/)`dfs, 返回bstSize, minBST, maxBST`\
 [366. Find Leaves of Binary Tree](https://leetcode.com/problems/find-leaves-of-binary-tree/)`用求height一样的方法解，因为添加到res的顺序都是从最底层开始，所以res可以为数组，res[i]代表第高度i + 1层，无需排序`\
 [545. Boundary of Binary Tree](https://leetcode.com/problems/boundary-of-binary-tree/)[545. Boundary of Binary Tree](https://leetcode.com/problems/boundary-of-binary-tree/)`dfs()中遍历所有点，若为叶节点加入，若有左子树,左边界为[root.val]+dfs(左子树）返回的左边界，有边界可以共享dfs`\
 [652. Find Duplicate Subtrees](https://leetcode.com/problems/find-duplicate-subtrees/)`Serialize the tree when traversing, compare the node serialization with the hashed value.`\
-
+[872. Leaf-Similar Trees](https://leetcode.com/problems/leaf-similar-trees/)`dfs分别得到两树的leaf list，比较`\    
 [979. Distribute Coins in Binary Tree](https://leetcode.com/problems/distribute-coins-in-binary-tree/)`从根结点无法判断应该如何分配，可以从叶节点自下而上分配 -> dfs, 每个节点的excess = current.val + 从左子树来的多余的coin + 从右子树来的多余的coin - 1`\
-
+[1110. Delete Nodes And Return Forest](https://leetcode.com/problems/delete-nodes-and-return-forest/)`自下而上：先dfs左右子树，再决定node是否删除；若是其更新的左右子树添加至res；若dfs在添加之后再做，则难以解决其子树仍需要删除的情况`\
+[1372. Longest ZigZag Path in a Binary Tree](https://leetcode.com/problems/longest-zigzag-path-in-a-binary-tree/)`dfs(node, left/right flag, 以及目前zigzag 长度`\
+[298. Binary Tree Longest Consecutive Sequence](https://leetcode.com/problems/binary-tree-longest-consecutive-sequence/)`类似于298，传参包含该点的最长连续路径`\
 [2458. Height of Binary Tree After Subtree Removal Queries](https://leetcode.com/problems/height-of-binary-tree-after-subtree-removal-queries/)
 > 1)先用dfs产生每点的depth和height. 2)总结depthMap = {depth:[node.val依照height逆序排列} 3)对于query点，找到其depth, 对处于height[depth]的第一个，则代表为height最高的点，则返回第二高的height + depth; 否则不影响原来最大身高。
 > depth 为自根结点开始向下数，height 则为从叶节点开始向上数。
 
+[1448. Count Good Nodes in Binary Tree](https://leetcode.com/problems/count-good-nodes-in-binary-tree/)
 
 
 ### 3. Solved By Queue/BFS
@@ -137,8 +150,6 @@ def preOrderTraverse(root):
 [102. Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/)`Use a queue to keep track of the nodes each level.若按height order(由下自上），则需要用dfs`\
 [103. Binary Tree Zigzag Level Order Traversal](https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/)`类似102, 设置levelCnt, 奇数时顺序加，偶数时逆序加`\
 
-[112. Path Sum](https://leetcode.com/problems/path-sum/)`基础`\
-[113. Path Sum II](https://leetcode.com/problems/path-sum-ii/)`基础`\
 [337. House Robber III](https://leetcode.com/problems/house-robber-iii/)`dfs返回include,notInclude, 其中notInclude=左边最大值（可以include,也可以不include) + 右边`\
 [662. Maximum Width of Binary Tree](https://leetcode.com/problems/maximum-width-of-binary-tree/)
 `bfs, 怎么判断宽度？queue中存（node, idx), left child of A[i] = A[i] * 2, right child of A[i] = A[i] * 2 + 1, 这样宽度即为q[-1].index-q[0].index+1`\
@@ -147,7 +158,7 @@ def preOrderTraverse(root):
 ### 4. Solved By Iteration
 Since the concept of recursion winding/unwinding is based on a stack, there is a thumb rule that every recursive solution can be converted to an iterative approach by using a stack.
 
-
+[99. Recover Binary Search Tree](https://leetcode.com/problems/recover-binary-search-tree/)`dfs/iteration, 记录变了pred, x, y, inordertraverse，当第一次node.val < pred.val时，设x=pred,y=node, 第二次出现时y=node，break；由morris traversal只用O（1）空间`\
 [530. Minimum Absolute Difference in BST](https://leetcode.com/problems/minimum-absolute-difference-in-bst/)`can be solved by DFS, but easier to be solved iteratively`\
 [230. Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/)`can be solved by DFS, but easier to be solved iteratively`\
 [98. Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/)`can be solved by DFS, but easier to be solved iteratively`\
@@ -181,6 +192,7 @@ void inorderMorrisTraversal(TreeNode *root) {
 ```
 
 [114. Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/)`利用morris traversal,不断的将现在节点的左孩子 设为现在节点的右孩子， 现在节点原来的右孩子连接到原来左子树的最右。`\
+[99. Recover Binary Search Tree](https://leetcode.com/problems/recover-binary-search-tree/)
 
 
 ### 6. Solved By others
