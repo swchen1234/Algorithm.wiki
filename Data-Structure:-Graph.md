@@ -143,6 +143,7 @@ estimated cost = actual distance from (sr, sc) to (r, c) + heuristic (guess) of 
 ### 1. 遍历问题
 #### 1.1 DFS DFS traversal
 [133. Clone Graph](https://leetcode.com/problems/clone-graph/)`dfs(node)返回clone后的node，同时将clone.neighbor = clone(n.neighbor). bfs也可以实现`\
+[1466. Reorder Routes to Make All Paths Lead to the City Zero](https://leetcode.com/problems/reorder-routes-to-make-all-paths-lead-to-the-city-zero/)`调整路径方向，用map[a][b]=1表示从a到b， 从0开始找邻居，若方向反， cnt+=1, dfs`\
 
 #### 1.2 BFS level order Traversal
 
