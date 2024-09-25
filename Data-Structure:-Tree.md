@@ -100,6 +100,7 @@ def preOrderTraverse(root):
 [222. Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes/)\
 [236. Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/)\
 [314. Binary Tree Vertical Order Traversal](https://leetcode.com/problems/binary-tree-vertical-order-traversal/)`因为最后需要按照从高到低，从左到右输出，故存于res[pos][h]，依照h排序后输出`\
+[987. Vertical Order Traversal of a Binary Tree](https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/)`和314的唯一区别在于对于同样高度和列的值需要按照value排序`\
 [450. Delete Node in a BST](https://leetcode.com/problems/delete-node-in-a-bst/)
 ```
 分三种情况：
@@ -120,9 +121,13 @@ def preOrderTraverse(root):
 [236. Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/)`recursion, 若左右都有返回值，则返回母节点，否则左/右/空`\
 [250. Count Univalue Subtrees](https://leetcode.com/problems/count-univalue-subtrees/)`方法类似lca`\
 [261. Graph Valid Tree](https://leetcode.com/problems/graph-valid-tree/)`从0开始dfs，若有已经visited的点，说明存在环。最后判断是否所有点已被访问`\
+[297. Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/)`用bfs/dfs均可；dfs， pre-order traversal, 时传递data 指数idx，(或作为全局变量,或每次pop出data处理过的值，传参data)`\
+[536. Construct Binary Tree from String](https://leetcode.com/problems/construct-binary-tree-from-string/)`类似于297， 传递idx，并返回`\
 [333. Largest BST Subtree](https://leetcode.com/problems/largest-bst-subtree/)`dfs, 返回bstSize, minBST, maxBST`\
 [366. Find Leaves of Binary Tree](https://leetcode.com/problems/find-leaves-of-binary-tree/)`用求height一样的方法解，因为添加到res的顺序都是从最底层开始，所以res可以为数组，res[i]代表第高度i + 1层，无需排序`\
+[543. Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/)`dfs, res = max(res, leftDepth + rightDepth)`\
 [545. Boundary of Binary Tree](https://leetcode.com/problems/boundary-of-binary-tree/)[545. Boundary of Binary Tree](https://leetcode.com/problems/boundary-of-binary-tree/)`dfs()中遍历所有点，若为叶节点加入，若有左子树,左边界为[root.val]+dfs(左子树）返回的左边界，有边界可以共享dfs`\
+[606. Construct String from Binary Tree](https://leetcode.com/problems/construct-string-from-binary-tree/)
 [652. Find Duplicate Subtrees](https://leetcode.com/problems/find-duplicate-subtrees/)`Serialize the tree when traversing, compare the node serialization with the hashed value.`\
 [872. Leaf-Similar Trees](https://leetcode.com/problems/leaf-similar-trees/)`dfs分别得到两树的leaf list，比较`\    
 [979. Distribute Coins in Binary Tree](https://leetcode.com/problems/distribute-coins-in-binary-tree/)`从根结点无法判断应该如何分配，可以从叶节点自下而上分配 -> dfs, 每个节点的excess = current.val + 从左子树来的多余的coin + 从右子树来的多余的coin - 1`\
@@ -134,7 +139,7 @@ def preOrderTraverse(root):
 > depth 为自根结点开始向下数，height 则为从叶节点开始向上数。
 
 [1448. Count Good Nodes in Binary Tree](https://leetcode.com/problems/count-good-nodes-in-binary-tree/)
-
+[1457. Pseudo-Palindromic Paths in a Binary Tree](https://leetcode.com/problems/pseudo-palindromic-paths-in-a-binary-tree/)`由path^(1<<node.val)来调整奇偶；由path&(path-1)==0来判断是不是只有一个奇数；A&(A-1)常被用来消除最后一个1`\
 
 ### 3. Solved By Queue/BFS
 [116. Populating Next Right Pointers in Each Node](https://leetcode.com/problems/populating-next-right-pointers-in-each-node/) and [117. Populating Next Right Pointers in Each Node II](https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/)`都可以由queue结局，但可以更简化。`\
@@ -149,7 +154,6 @@ def preOrderTraverse(root):
 
 [102. Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/)`Use a queue to keep track of the nodes each level.若按height order(由下自上），则需要用dfs`\
 [103. Binary Tree Zigzag Level Order Traversal](https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/)`类似102, 设置levelCnt, 奇数时顺序加，偶数时逆序加`\
-
 [337. House Robber III](https://leetcode.com/problems/house-robber-iii/)`dfs返回include,notInclude, 其中notInclude=左边最大值（可以include,也可以不include) + 右边`\
 [662. Maximum Width of Binary Tree](https://leetcode.com/problems/maximum-width-of-binary-tree/)
 `bfs, 怎么判断宽度？queue中存（node, idx), left child of A[i] = A[i] * 2, right child of A[i] = A[i] * 2 + 1, 这样宽度即为q[-1].index-q[0].index+1`\
