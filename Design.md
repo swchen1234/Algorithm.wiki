@@ -86,3 +86,4 @@ It takes me a while to understand the question, as the I am not familiar with th
 [all-oone-data-structure](https://leetcode.com/problems/all-oone-data-structure/)
 > Use a doubly linked list to attain O(1), insert and delete. and Use a hash map to store the key to the node in LL.
 
+[631. Design Excel Sum Formula](https://leetcode.com/problems/design-excel-sum-formula/)`set()时O（1）操作，cell[i][j]中存val或list of dependency; get时，若cell[i][j]中存有list，则对每个元素分别用get; dependency在sum时设置`\
