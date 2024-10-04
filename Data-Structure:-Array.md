@@ -124,7 +124,7 @@ This is said to be equivalent to next_permutation(a STL function). I originally 
 ### Others
 [66. Plus One](https://leetcode.com/problems/plus-one/)`从最后位开始往前直至digits[i] != 9`
 
-
+[2870. Minimum Number of Operations to Make Array Empty](https://leetcode.com/problems/minimum-number-of-operations-to-make-array-empty/)`用counter统计好后，对每个字母的count进行判断`\
 [238. Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/)
 Each value corresponding to the product of its left accumulative and right accumulative, so one forward and one back ward pass is enough.
 
