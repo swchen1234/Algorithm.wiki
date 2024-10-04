@@ -137,3 +137,4 @@ Each value corresponding to the product of its left accumulative and right accum
 [640. Solve the Equation](https://leetcode.com/problems/solve-the-equation/)`左右分别统计x的个数和constant, 再化简；在统计单侧时，系数用string积累，遇到+-x 后再化为整数，若默认系数为0，且使用coef*10+int(c)的方法，会与系数=0无法分辨`\
 
 [1657. Determine if Two Strings Are Close](https://leetcode.com/problems/determine-if-two-strings-are-close/)
+[1755. Closest Subsequence Sum](https://leetcode.com/problems/closest-subsequence-sum/)`Meet in the middle：切为两半，对于每半找到所以可能的subset sum， 对于first half的每一个subset sum, 在second half的subset sum用二分法查找`\
