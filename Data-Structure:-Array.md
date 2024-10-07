@@ -138,3 +138,4 @@ Each value corresponding to the product of its left accumulative and right accum
 
 [1657. Determine if Two Strings Are Close](https://leetcode.com/problems/determine-if-two-strings-are-close/)
 [1755. Closest Subsequence Sum](https://leetcode.com/problems/closest-subsequence-sum/)`Meet in the middle：切为两半，对于每半找到所以可能的subset sum， 对于first half的每一个subset sum, 在second half的subset sum用二分法查找`\
+[2035. Partition Array Into Two Arrays to Minimize Sum Difference](https://leetcode.com/problems/partition-array-into-two-arrays-to-minimize-sum-difference/)`1735的延伸，分为左右两半后，分别记录subsetSum = {...}, 对于每个k以及subsetSum[k]中的每个sum, 找到右边subsetSum[n/2-k]中离total/2-左边[k],sum最接近sum)`\
