@@ -99,7 +99,7 @@ def preOrderTraverse(root):
 [129. Sum Root to Leaf Numbers](https://leetcode.com/problems/sum-root-to-leaf-numbers/)\
 [222. Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes/)\
 [236. Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/)\
-[314. Binary Tree Vertical Order Traversal](https://leetcode.com/problems/binary-tree-vertical-order-traversal/)`因为最后需要按照从高到低，从左到右输出，故存于res[pos][h]，依照h排序后输出`\
+[314. Binary Tree Vertical Order Traversal](https://leetcode.com/problems/binary-tree-vertical-order-traversal/)`因为最后需要按照从高到低，从左到右输出，故存于res[pos][h]，依照h排序后输出;用bfs因为不用记录row, 且自然是由左向右，更容易，结果存于memo[col]=list中，设minCol, maxCol可优化为O（n)`\
 [987. Vertical Order Traversal of a Binary Tree](https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/)`和314的唯一区别在于对于同样高度和列的值需要按照value排序`\
 [450. Delete Node in a BST](https://leetcode.com/problems/delete-node-in-a-bst/)
 ```
