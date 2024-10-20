@@ -66,6 +66,7 @@ One thing to keep in mind is every time we compare <= instead of <, because we d
 
 
 [763. Partition Labels](https://leetcode.com/problems/partition-labels/)`用last[c]记录每个字母最右出现的位置，遍历字符串，若i > end, 则添加至答案，否则衍生end.` \
+[926. Flip String to Monotone Increasing](https://leetcode.com/problems/flip-string-to-monotone-increasing/)`把数组分为左右两部分，希望左边都是0， 右边都是1，则flips = left ones + right zeros， 一开始cutoff在数组最左边,逐个移动cutoff， 根据为1还是0, 决定flip的变化`\
 
 ## 4. Rotation Problems
 
