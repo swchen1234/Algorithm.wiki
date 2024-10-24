@@ -55,7 +55,7 @@ Kadane Algorithm（dynamic programming)
 [54. Spiral Matrix](https://leetcode.com/problems/spiral-matrix/)
 `Four position boundary are used, top, down, left, right. First iterator outside circle, then second outside circle and so on. until top < down || left > right.`
 [794. Valid Tic-Tac-Toe State](https://leetcode.com/problems/valid-tic-tac-toe-state/)`根据X和O的个数以及输赢状况结合出多种invalid case`\
-
+[2043. Simple Bank System](https://leetcode.com/problems/simple-bank-system/)`看似很简单，但有陷阱：transfer时，如果withdraw成功而deposit失败，那么需要将withdraw的放回；为了方便执行，最好的办法是在每次withdraw/deposit执行之前先确保valid,再开始交易`\
 ## 4. Smart One Pass
 [121. Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/)`track minPrice, 每次更新res` \
 [Best Time to Buy and Sell Stock II](https://leetcode.com/explore/interview/card/top-interview-questions-easy/92/array/564/)`Just add the increments.` \
