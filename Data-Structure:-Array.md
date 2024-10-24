@@ -40,8 +40,7 @@ Kadane Algorithm（dynamic programming)
 ## 2. Solved By Hashing
 
 ## 3. Simulation
-[755. Pour Water](https://leetcode.com/problems/pour-water/)
-> while A[i-1]<=A[i]{往左,同时若A[i-1]<A[i],则更新write 指针}, 向右同理操作
+[755. Pour Water](https://leetcode.com/problems/pour-water/)`无论往左往右，水只会落在最后次下降的位置，while A[i-1]<=A[i]{往左,同时若A[i-1]<A[i],则更新write 指针}, 向右同理操作`\
 
 [799. Champagne Tower](https://leetcode.com/problems/champagne-tower/)
 > Use water[i][j] to represent the water should be poured over glass at ith-row, jth-glass. 从上至下遍历，若杯子水量q>1,则(q - 1)/2 的水流至下层的左右两杯子
