@@ -127,7 +127,7 @@ This is said to be equivalent to next_permutation(a STL function). I originally 
 
 ### Others
 [66. Plus One](https://leetcode.com/problems/plus-one/)`从最后位开始往前直至digits[i] != 9`
-
+[1257. Smallest Common Region](https://leetcode.com/problems/smallest-common-region/)`类似于lowest common ancestor, 但是不需要build two paths；先建立graph， 从region1开始向上走直到root，放入ancestorSet中，然后从region2开始向上，直到和ancestorSet有交集`\
 [2870. Minimum Number of Operations to Make Array Empty](https://leetcode.com/problems/minimum-number-of-operations-to-make-array-empty/)`用counter统计好后，对每个字母的count进行判断`\
 [238. Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/)
 Each value corresponding to the product of its left accumulative and right accumulative, so one forward and one back ward pass is enough.
