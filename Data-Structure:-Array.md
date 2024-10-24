@@ -40,6 +40,8 @@ Kadane Algorithm（dynamic programming)
 ## 2. Solved By Hashing
 
 ## 3. Simulation
+[68. Text Justification](https://leetcode.com/problems/text-justification/)`case 1: 遍历word, 当currLen + wordCnt + len(word) > maxWidth时，word之前的单词成行，空格, extraSpace = divmod(spaceTotalLen, wordCnt）得到；case2: 一个单词组成一行；case 3:最后行`\
+[251. Flatten 2D Vector](https://leetcode.com/problems/flatten-2d-vector/)`共同调用advance_to_next()函数：若j==len(vec[i]）,则将指针移至下一行`\
 [755. Pour Water](https://leetcode.com/problems/pour-water/)`无论往左往右，水只会落在最后次下降的位置，while A[i-1]<=A[i]{往左,同时若A[i-1]<A[i],则更新write 指针}, 向右同理操作`\
 
 [799. Champagne Tower](https://leetcode.com/problems/champagne-tower/)
