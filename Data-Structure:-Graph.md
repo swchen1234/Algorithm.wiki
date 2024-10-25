@@ -158,7 +158,7 @@ estimated cost = actual distance from (sr, sc) to (r, c) + heuristic (guess) of 
 [1136. Parallel Courses](https://leetcode.com/problems/parallel-courses/)`bfs，每次for循环，semester+=1, 同时需要记录已经taken的课程数，最后返回semester`\
 [2050. Parallel Courses III](https://leetcode.com/problems/parallel-courses-iii/)`每次学一门课i，更新maxTime[nei] = max(maxTime[nei], maxTime[i] + time[nei]，O(V+E)，也可以用min heap，存（finished time, courseId)，O(VlgV+E),但因为没有遍历每条边并更新，反而更快。`\
 
-[269. Alien Dictionary](https://leetcode.com/problems/alien-dictionary/)`通过比较相邻单词，建立char dependency map, 和indegree[c]. 同时建立set装所有出现过的字母，拓扑排序。tips：1）全部出现的char都需要有入度，防止后面一一对应的时候不能访问到. 2） 最后判断result和degree长度是否相同，说明其中有矛盾的节点出现。`\
+[269. Alien Dictionary](https://leetcode.com/problems/alien-dictionary/)`通过比较相邻单词，建立char dependency map, 和indegree[c]. 同时建立set装所有出现过的字母，拓扑排序。tips：1）全部出现的char都需要有入度，防止后面一一对应的时候不能访问到. 2)若w1和w2重合部分相同，且len(w1)> len(w2),则说明有矛盾 3） 最后判断result和degree长度是否相同，说明其中有矛盾的节点出现。`\
 
 [310. Minimum Height Trees](https://leetcode.com/problems/minimum-height-trees/)`**Onion Peeling**: 本质是拓扑排序， 从edge只有1的节点出发，逐层删除，直至只剩下2个以下的点(可证明根结点至多2个）`\
 
