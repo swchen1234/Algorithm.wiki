@@ -57,6 +57,7 @@ Kadane Algorithm（dynamic programming)
 `Four position boundary are used, top, down, left, right. First iterator outside circle, then second outside circle and so on. until top < down || left > right.`
 [794. Valid Tic-Tac-Toe State](https://leetcode.com/problems/valid-tic-tac-toe-state/)`根据X和O的个数以及输赢状况结合出多种invalid case`\
 [2043. Simple Bank System](https://leetcode.com/problems/simple-bank-system/)`看似很简单，但有陷阱：transfer时，如果withdraw成功而deposit失败，那么需要将withdraw的放回；为了方便执行，最好的办法是在每次withdraw/deposit执行之前先确保valid,再开始交易`\
+
 ## 4. Smart One Pass
 [121. Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/)`track minPrice, 每次更新res` \
 [Best Time to Buy and Sell Stock II](https://leetcode.com/explore/interview/card/top-interview-questions-easy/92/array/564/)`Just add the increments.` \
@@ -71,6 +72,7 @@ One thing to keep in mind is every time we compare <= instead of <, because we d
 [926. Flip String to Monotone Increasing](https://leetcode.com/problems/flip-string-to-monotone-increasing/)`把数组分为左右两部分，希望左边都是0， 右边都是1，则flips = left ones + right zeros， 一开始cutoff在数组最左边,逐个移动cutoff， 根据为1还是0, 决定flip的变化`\
 
 [1351. Count Negative Numbers in a Sorted Matrix](https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/)`从右上开始向左找到第一个>0的指数j， 在往下`\
+[2938. Separate Black and White Balls](https://leetcode.com/problems/separate-black-and-white-balls/)`遍历一次，记录当前指针i左边有多少黑球，若读到白球，则需要与左边所有黑球交换，res += blackBalls`\
 
 ## 4. Rotation Problems
 
