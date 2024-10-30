@@ -139,6 +139,7 @@ Each value corresponding to the product of its left accumulative and right accum
 [14. Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/)`多种解法，horizontal scan, vertical scan, Divide & Conquer, Binary Search, Trie. ` \
 
 [161. One Edit Distance](https://leetcode.com/problems/one-edit-distance/)`递增i，j直至s[i] != t[j], 判断剩下的字串是否满足三种情况之一。`\
+[179. Largest Number](https://leetcode.com/problems/largest-number/)`化为str来比较，sorted(tmp, key = cmp_to_key(lt)), lt中，通过s1+s2<s1+s2来比较s1, s2`\
 [722. Remove Comments](https://leetcode.com/problems/remove-comments/)`设置in_block变量，遍历每行，仅当temp不为空且not in block时，将temp加入res`\
 [468. Validate IP Address](https://leetcode.com/problems/validate-ip-address/)`根据split(':')和spplit('.')来决定verify IP4还是IP8`\
 [640. Solve the Equation](https://leetcode.com/problems/solve-the-equation/)`左右分别统计x的个数和constant, 再化简；在统计单侧时，系数用string积累，遇到+-x 后再化为整数，若默认系数为0，且使用coef*10+int(c)的方法，会与系数=0无法分辨`\
