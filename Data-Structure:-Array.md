@@ -119,7 +119,7 @@ This is said to be equivalent to next_permutation(a STL function). I originally 
 `This can be solved 1) DP 2).find longest palindrom around each center(i = 1,... n).`
 
 [336. Palindrome Pairs](https://leetcode.com/problems/palindrome-pairs/)
-`分为三种情况：1. word==word[::-1] 2. word1=TAC, word2=xxxxxCAT 3.word1=TACxxxxx word2=CAT`
+`分为三种情况：1. word==word[::-1] 2. word1=TAC, word2=xxxxxCAT 3.word1=TACxxxxx word2=CAT; case2, case3处理时可能会漏了左右palindrom为空的情况，窍门是当中的那部分palindrom不可以为空，否则就成了case 1`
 
 [564. Find the Closest Palindrome](https://leetcode.com/problems/find-the-closest-palindrome/)
 `三种特殊情况：1.10^n或<10 2.100001 3.99999. 除此之外，找到左半部分left， 分别-1得small, +1得big, 找到left+left[::-1], small+small[:-1]和big+big[::-1]中离target最近的`
