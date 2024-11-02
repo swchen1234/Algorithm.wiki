@@ -118,6 +118,8 @@ This is said to be equivalent to next_permutation(a STL function). I originally 
 [5. Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/)
 `This can be solved 1) DP 2).find longest palindrom around each center(i = 1,... n).`
 
+[415. Add Strings](https://leetcode.com/problems/add-strings/)`设i1, i2分别指向num1, num2尾部，用carry逆向相加，添加至res, 最后res翻转`\
+
 [336. Palindrome Pairs](https://leetcode.com/problems/palindrome-pairs/)
 `分为三种情况：1. word==word[::-1] 2. word1=TAC, word2=xxxxxCAT 3.word1=TACxxxxx word2=CAT; case2, case3处理时可能会漏了左右palindrom为空的情况，窍门是当中的那部分palindrom不可以为空，否则就成了case 1`
 
