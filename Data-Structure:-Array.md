@@ -58,6 +58,8 @@ Kadane Algorithm（dynamic programming)
 [794. Valid Tic-Tac-Toe State](https://leetcode.com/problems/valid-tic-tac-toe-state/)`根据X和O的个数以及输赢状况结合出多种invalid case`\
 [2043. Simple Bank System](https://leetcode.com/problems/simple-bank-system/)`看似很简单，但有陷阱：transfer时，如果withdraw成功而deposit失败，那么需要将withdraw的放回；为了方便执行，最好的办法是在每次withdraw/deposit执行之前先确保valid,再开始交易`\
 
+[1041. Robot Bounded In Circle](https://leetcode.com/problems/robot-bounded-in-circle/)`di表示dirs的指针，按照指令执行，当最终返回（0，0）或者方向不指向北，则可能成环`\
+
 ## 4. Smart One Pass
 [121. Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/)`track minPrice, 每次更新res` \
 [Best Time to Buy and Sell Stock II](https://leetcode.com/explore/interview/card/top-interview-questions-easy/92/array/564/)`Just add the increments.` \
