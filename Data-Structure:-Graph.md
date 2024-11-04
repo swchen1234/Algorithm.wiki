@@ -163,6 +163,7 @@ estimated cost = actual distance from (sr, sc) to (r, c) + heuristic (guess) of 
 [310. Minimum Height Trees](https://leetcode.com/problems/minimum-height-trees/)`**Onion Peeling**: 本质是拓扑排序， 从edge只有1的节点出发，逐层删除，直至只剩下2个以下的点(可证明根结点至多2个）`\
 
 [444. Sequence Reconstruction](https://leetcode.com/problems/sequence-reconstruction/)`拓扑排序，对于每条sequence, 只需对相邻点s[i], s[i+1]构建,无需s[i], s[j](j >> i)`\
+[1557. Minimum Number of Vertices to Reach All Nodes](https://leetcode.com/problems/minimum-number-of-vertices-to-reach-all-nodes/)`只需考虑没有入度的点`\
 
 
 ### 2. 最短路径
