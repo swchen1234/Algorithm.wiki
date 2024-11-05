@@ -63,7 +63,7 @@ Kadane Algorithm（dynamic programming)
 ## 4. Smart One Pass
 [121. Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/)`track minPrice, 每次更新res` \
 [Best Time to Buy and Sell Stock II](https://leetcode.com/explore/interview/card/top-interview-questions-easy/92/array/564/)`Just add the increments.` \
-
+[299. Bulls and Cows](https://leetcode.com/problems/bulls-and-cows/)`用h[c]记录guess和secret目前为止出现过字母的平衡，h[c]<0代表secret出现的更多，h[c]>0代表guess出现的更多，若完全match不影响h[]`\
 [334. Increasing Triplet Subsequence](https://leetcode.com/problems/increasing-triplet-subsequence/)
 > Maintain two varialbe which always maintain the lowest and second lowest element seen so far. if an element is smaller than the lowest, just update it without change the second lowest element. Because when we decide if there is a qualified answer or not, we only compare it with the second lowest. The lowest is updated only to update the second lowest. 方法同[300. Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/)
 
