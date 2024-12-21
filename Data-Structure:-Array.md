@@ -36,6 +36,7 @@ Kadane Algorithm（dynamic programming)
 [560. Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/)`one pass, 同时将cum存入hash中`\
 [918. Maximum Sum Circular Subarray](https://leetcode.com/problems/maximum-sum-circular-subarray/)`化为max(max_subarray_sum， total - min_subarray_sum) => Kadane's algo)` \
 [152. Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/)`完全同918`\
+[3356. Zero Array Transformation II](https://leetcode.com/problems/zero-array-transformation-ii/)`遍历每个val, 若不足以被覆盖，则增加query， 结合diff[query_l] += 1, diff[query_r + 1] -= 1的方法，可以优化至O(n+m)`
 
 ## 2. Solved By Hashing
 
