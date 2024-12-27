@@ -154,3 +154,4 @@ Each value corresponding to the product of its left accumulative and right accum
 [2035. Partition Array Into Two Arrays to Minimize Sum Difference](https://leetcode.com/problems/partition-array-into-two-arrays-to-minimize-sum-difference/)`1735的延伸，分为左右两半后，分别记录subsetSum = {...}, 对于每个k以及subsetSum[k]中的每个sum, 找到右边subsetSum[n/2-k]中离total/2-左边[k],sum最接近sum)`\
 
 [767. Reorganize String](https://leetcode.com/problems/reorganize-string/)`法一：yong heap存cnt, 每次pop出出现最多的字母，若与之前字母相同，再pop出下一个次高频字母， O(nlgk)。 法二：for letter，cnt in Counter(s): 间隔地放入相同字母,O(n)`\
+[2094. Finding 3-Digit Even Numbers](https://leetcode.com/problems/finding-3-digit-even-numbers/)`遍历百、十、个位数， 判断所组成的Counter([i,j,k])是否<=Counter(nums)`\
