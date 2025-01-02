@@ -42,7 +42,7 @@ while q:
                     queue.append(outnode)
             lst.append(noincoming)
 ```
-
+#### 1.4. Detect Cycle - Trajan's Algo
 
 ### 2. 简单图最短路径
 #### 2.1 Without Edge Length            
@@ -164,6 +164,11 @@ estimated cost = actual distance from (sr, sc) to (r, c) + heuristic (guess) of 
 
 [444. Sequence Reconstruction](https://leetcode.com/problems/sequence-reconstruction/)`拓扑排序，对于每条sequence, 只需对相邻点s[i], s[i+1]构建,无需s[i], s[j](j >> i)`\
 [1557. Minimum Number of Vertices to Reach All Nodes](https://leetcode.com/problems/minimum-number-of-vertices-to-reach-all-nodes/)`只需考虑没有入度的点`\
+
+#### 1.4. Cycle Detection
+* Trajan's Algo
+dfs给每个node标上rank， 若有环，返回最小rank， 删除所有沿途比rank大的边
+[1192. Critical Connections in a Network](https://leetcode.com/problems/critical-connections-in-a-network/)
 
 
 ### 2. 最短路径
