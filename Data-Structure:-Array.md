@@ -131,7 +131,9 @@ This is said to be equivalent to next_permutation(a STL function). I originally 
 
 [214. Shortest Palindrome](https://leetcode.com/problems/shortest-palindrome/)
 > This is a hard problem, but can be solved in O(n) with KMP algo. The problem can be converted to find the longest palindrome starting from index 0, and add the reverse of the remaining to the front. How to find the longest palindrome? once we find the longest matching prefix of s and suffix of reverse s ending at the last element, then that is a palindrome. It can be solved by construct s + '#' + reverse_s, and use the KMP algo to construct the suffix/prefix matching table.
+[2663. Lexicographically Smallest Beautiful String](https://leetcode.com/problems/lexicographically-smallest-beautiful-string/)`从最后字符开始，若+1 后1）仍为前k个字母，2）与前两个字母不同，则符合条件，s[i]+=1， s[i+1:]之后的字符从a开始正序组成，仍采用相同的条件1）2）构成`\
 
+### Others
 [859. Buddy Strings](https://leetcode.com/problems/buddy-strings/)`三种情况：1.长度不一致 2.s==g：是否有重复字符 3.s!=g时遍历zip(s,g)`\
 
 [66. Plus One](https://leetcode.com/problems/plus-one/)`从最后位开始往前直至digits[i] != 9`
