@@ -158,6 +158,7 @@ def preOrderTraverse(root):
 [662. Maximum Width of Binary Tree](https://leetcode.com/problems/maximum-width-of-binary-tree/)
 `bfs, 怎么判断宽度？queue中存（node, idx), left child of A[i] = A[i] * 2, right child of A[i] = A[i] * 2 + 1, 这样宽度即为q[-1].index-q[0].index+1`\
 [1161. Maximum Level Sum of a Binary Tree](https://leetcode.com/problems/maximum-level-sum-of-a-binary-tree/)
+[2641. Cousins in Binary Tree II](https://leetcode.com/problems/cousins-in-binary-tree-ii/)`q中pop出node时，计算下一层所有node的总和，以及该node的孩子和sibiling_sum,提前令node.left.val = -1 * sibiling_sum,压入queue中`\
 
 ### 4. Solved By Iteration
 Since the concept of recursion winding/unwinding is based on a stack, there is a thumb rule that every recursive solution can be converted to an iterative approach by using a stack.
