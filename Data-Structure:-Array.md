@@ -38,6 +38,8 @@ Kadane Algorithm（dynamic programming)
 [152. Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/)`完全同918`\
 [3356. Zero Array Transformation II](https://leetcode.com/problems/zero-array-transformation-ii/)`遍历每个val, 若不足以被覆盖，则增加query， 结合diff[query_l] += 1, diff[query_r + 1] -= 1的方法，可以优化至O(n+m)`
 [1769. Minimum Number of Operations to Move All Balls to Each Box](https://leetcode.com/problems/minimum-number-of-operations-to-move-all-balls-to-each-box/)`从左至右遍历，res[i] += leftSteps, 若遇到1,leftCount+1, leftSteps += leftCount;同理从右至左遍历`\
+[3410. Maximize Subarray Sum After Removing All Occurrences of One Element](https://leetcode.com/problems/maximize-subarray-sum-after-removing-all-occurrences-of-one-element/)`Kadane Algo变种：用pre[num]记录删除num及其之前的左区间所能达到的最小值， pre[0]表示左边区间最小值，minVal = min(pre[0], pre[num]), 则以num+1为右端点所能达到的最大值为cum - minVal`\
+
 
 ## 2. Solved By Hashing
 
