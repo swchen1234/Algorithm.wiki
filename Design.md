@@ -89,3 +89,5 @@ It takes me a while to understand the question, as the I am not familiar with th
 [631. Design Excel Sum Formula](https://leetcode.com/problems/design-excel-sum-formula/)`set()时O（1）操作，cell[i][j]中存val或list of dependency; get时，若cell[i][j]中存有list，则对每个元素分别用get; dependency在sum时设置`\
 
 [1472. Design Browser History](https://leetcode.com/problems/design-browser-history/)`dynamic array, 设置指针curr_idx, last_idx`\
+
+[3408. Design Task Manager](https://leetcode.com/problems/design-task-manager/)`heap; Lazy Removal`\
