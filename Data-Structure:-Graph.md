@@ -136,6 +136,10 @@ estimated cost = actual distance from (sr, sc) to (r, c) + heuristic (guess) of 
 ### 3. 最长路径， 所有路径
 * DFS
 
+### 4. 最小生成树(Minimum Spanning Tree)
+**Prim's Algo**[ref](https://www.geeksforgeeks.org/prims-minimum-spanning-tree-mst-greedy-algo-5/)
+从Set = {0}点出发，不断添加连接Set和rem之间最小边（用heap实现），直至所有点被加入
+
 
 
 ## Problems
@@ -218,3 +222,6 @@ dfs给每个node标上rank， 若有环，返回最小rank， 删除所有沿途
 ### 3. 最长路径， 所有路径
 
 [329. Longest Increasing Path in a Matrix](https://leetcode.com/problems/longest-increasing-path-in-a-matrix/)`dfs + memo, O(mn)`\
+
+### 4. 最小生成树(Minimum Spanning Tree)
+[3419. Minimize the Maximum Edge Weight of Graph](https://leetcode.com/problems/minimize-the-maximum-edge-weight-of-graph/)`建立reverse edge Graph + Prims`\
