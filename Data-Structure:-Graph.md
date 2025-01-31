@@ -21,7 +21,7 @@ while q:
 #### 1.2. BFS LevelOrderTraversal
 #### 1.3. Topological Sort
    * 求所有拓扑排序 -> DFS
-   * 求是否唯一拓扑排序 -> BFS queue中最多只有一个节点， 更易实现
+   * 求是否唯一拓扑排序 -> BFS queue中最多只有一个节点， 更易实现. O(V+E)
 
    * 模版（拓扑排序, Kahn algo, BFS）
 ```
